@@ -1,0 +1,1010 @@
+  1 | 514824 | 2026-12-29 | morluto/rea | TypeScript | agent-skills,ai,android,blood,claude-code,cli
+     Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg
+  2 | 331347 | 2026-12-29 | affaan-m/ECC | JavaScript | ai-agents,anthropic,claude,claude-code,developer-tools,llm
+     The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod
+  3 | 277097 | 2026-12-29 | NousResearch/hermes-agent | Python | ai,ai-agent,ai-agents,anthropic,chatgpt,claude
+     The agent that grows with you
+  4 | 243780 | 2026-04-20 | multica-ai/andrej-karpathy-skills | - | 
+     A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
+  5 | 221590 | 2026-12-29 | stablyai/orca | TypeScript | ade,agent-ide,ai-agents,automation,bot,claude-code
+     Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+  6 | 221493 | 2026-12-14 | DietrichGebert/ponytail | JavaScript | agent-skills,ai-agents,claude,claude-code,claude-code-plugin,cursor-rules
+     Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+  7 | 213319 | 2026-12-22 | anthropics/skills | Python | agent-skills
+     Public repository for Agent Skills
+  8 | 175260 | 2026-12-29 | nextlevelbuilder/ui-ux-pro-max-skill | Python | ai-skills,antigravity,claude,claude-code,codex,command-line
+     An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+  9 | 166176 | 2026-12-28 | Graphify-Labs/graphify | Python | ai-agents,antigravity,ast,claude-code,code-analysis,code-search
+     Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, 
+ 10 | 164880 | 2026-12-29 | farion1231/cc-switch | Rust | ai-tools,claude-code,codex,deepseek-harness,desktop-app,grok
+     A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+ 11 | 163920 | 2026-12-29 | langgenius/dify | Python | agent,agentic-ai,agentic-framework,agentic-workflow,ai,automation
+     Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so t
+ 12 | 160028 | 2026-12-28 | Snailclimb/JavaGuide | JavaScript | agent,ai,context-engineering,deepseek,interview,java
+     从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。
+ 13 | 149865 | 2026-12-28 | Shubhamsaboo/awesome-llm-apps | Python | agents,llms,python,rag
+     100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+ 14 | 146312 | 2026-12-29 | garrytan/gstack | TypeScript | agent-skills,ai-agents,claude-code,code-review,codex
+     Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding
+ 15 | 134797 | 2026-12-28 | Leonxlnx/taste-skill | JavaScript | agent-skills,ai-agents,anti-slop,claude-code,codex,cursor
+     Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+ 16 | 132410 | 2026-12-29 | pbakaus/impeccable | Rust | agent-skills,ai,anti-slop,design,slop
+     The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+ 17 | 129413 | 2026-12-28 | Panniantong/Agent-Reach | Python | agent-infrastructure,ai-agent,ai-search,automation,bilibili,claude-code
+     Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+ 18 | 129330 | 2026-12-28 | JuliusBrussee/caveman | Go | ai,anthropic,caveman,claude,claude-code,llm
+     why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
+ 19 | 127302 | 2026-12-23 | addyosmani/agent-skills | JavaScript | agent-skills,antigravity,claude-code,codex,cursor,skills
+     Production-grade engineering skills for AI coding agents.
+ 20 | 125117 | 2026-12-29 | paperclipai/paperclip | TypeScript | acpx,agent-orchestration,agent-skills,agentic-ai,ai-agents,ai-engineering
+     The open-source app everyone uses to manage agents at work
+ 21 | 124487 | 2026-12-29 | thedotmack/claude-mem | TypeScript | ai,ai-agents,ai-memory,anthropic,artificial-intelligence,chromadb
+     Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant
+ 22 | 116127 | 2026-12-29 | pingdotgg/t3code | TypeScript | agent-orchestration,agents,ai,chatgpt,claude,claude-code
+     The best way to control Claude Code, Codex and more from any computer or phone
+ 23 | 115959 | 2026-12-29 | heygen-com/hyperframes | TypeScript | agent-skills,ai,ai-agents,ai-video,ai-video-editor,animation
+     Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4.
+ 24 | 115186 | 2026-12-29 | tt-a1i/archify | JavaScript | agent-skills,ai-agents,architecture-diagram,claude-code,claude-skills,code-analysis
+     Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthro
+ 25 | 113938 | 2026-12-29 | nexu-io/open-design | TypeScript | agent-skills,ai-design,byok,claude-code-for-design,claude-design,codex-design
+     The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, im
+ 26 | 110755 | 2026-12-29 | ruvnet/RuView | Rust | claude,claude-code,esp32,firmware,home-assistant,home-automation
+     π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel 
+ 27 |  98172 | 2026-12-27 | KnowifyLab/Understand-Anything | TypeScript | antigravity-skills,business-knowledge,claude-code,claude-skills,codebase-analysis,codex
+     Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works wit
+ 28 |  97508 | 2026-12-29 | cheaper-inference/OmniRoute | TypeScript | a2a,ai-agents,ai-gateway,anthropic,claude,claude-code
+     ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, 
+ 29 |  91611 | 2026-12-28 | rtk-ai/rtk | Rust | agentic-coding,ai-coding,anthropic,claude-code,cli,command-line-tool
+     CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+ 30 |  91452 | 2026-12-29 | career-ops-hq/career-ops | JavaScript | agent-skills,ai-agent,ai-job-search,ats,career-ops,claude-code
+     Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores
+ 31 |  88581 | 2026-12-29 | mvanhorn/last30days-skill | Python | agent-skills,ai-agent,artificial-intelligence,automation,claude-code-plugin,claude-code-skills
+     The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+ 32 |  87005 | 2026-12-29 | lobehub/lobehub | TypeScript | agent,agent-collaboration,agent-harness,loop-engineering,mcp,personal-assistant
+     🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
+ 33 |  85584 | 2026-12-29 | ruvnet/ruflo | TypeScript | agent-memory,agent-orchestration,agentic-ai,agentic-workflow,ai-agents,autonomous-agents
+     🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features a
+ 34 |  85557 | 2026-12-28 | blader/humanizer | - | agent-skills,ai-humanizer,ai-writing,chatgpt,claude,claude-code
+     Agent skill that removes signs of AI-generated writing from text
+ 35 |  84624 | 2026-12-28 | cathrynlavery/diagram-design | HTML | agent-skills,claude-code,codex,data-visualization,diagrams,drawio
+     Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No
+ 36 |  82726 | 2026-12-28 | headroomlabs-ai/headroom | Python | agent,ai,anthropic,claude-code,compression,context-engineering
+     Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same a
+ 37 |  82435 | 2026-09-18 | ComposioHQ/awesome-claude-skills | Python | agent-skills,ai-agents,antigravity,automation,claude,claude-code
+     A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
+ 38 |  82161 | 2026-11-15 | shareAI-lab/learn-claude-code | Python | agent,agent-development,ai-agent,claude,claude-code,educational
+     Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
+ 39 |  77337 | 2026-12-29 | ai-job-search-dev/ai-job-search | Python | ai,ai-agents,career,claude-code,cover-letter,cv
+     The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep 
+ 40 |  76798 | 2026-12-29 | shanraisshan/claude-code-best-practice | HTML | agentic-ai,agentic-coding,agentic-engineering,agentic-workflow,ai,ai-agents
+     from vibe coding to agentic engineering - practice makes claude perfect
+ 41 |  75544 | 2026-12-27 | asgeirtj/system_prompts_leaks | JavaScript | ai,ai-agents,ai-prompts,anthropic,chatbot,chatgpt
+     Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. A
+ 42 |  73523 | 2026-11-11 | Nutlope/hallmark | CSS | 
+     Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+ 43 |  71667 | 2026-12-29 | code-yeongyu/oh-my-openagent | TypeScript | ai,ai-agents,anthropic,chatgpt,claude,claude-skills
+     OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
+ 44 |  69232 | 2026-12-29 | coreyhaines31/marketingskills | JavaScript | agent-skills,ai-agents,ai-seo,claude,claude-code,claude-code-plugin
+     Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+ 45 |  69072 | 2026-12-28 | emilkowalski/skills | Markdown | agent-skills,animation,claude-code,codex,cursor,design-engineering
+     Skills for Designers and Engineers.
+ 46 |  68103 | 2026-12-10 | ayghri/i-have-adhd | Python | adhd,claude-,claude-code-plugin,claude-skills,developer-tools,productivity
+     A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+ 47 |  67405 | 2026-12-27 | Gathin23/cleanyourtv | Python | adb,adblock,android-tv,android-tv-launcher,apple-tv,bloatware-removal
+     Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+ 48 |  63990 | 2026-05-31 | gsd-build/get-shit-done | JavaScript | claude-code,context-engineering,meta-prompting,spec-driven-development
+     A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.
+ 49 |  62305 | 2026-12-29 | alibaba/open-code-review | Go | agent,agent-skills,code-review,code-review-assistant,harness,repository-level-context
+     Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-lev
+ 50 |  62097 | 2026-12-28 | K-Dense-AI/scientific-agent-skills | Python | agent-skills,ai-scientist,bioinformatics,chemoinformatics,claude,claude-skills
+     Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ski
+ 51 |  62090 | 2026-12-28 | Imbad0202/academic-research-skills | Python | academic-pipeline,academic-writing,ai-research,claude,claude-code,literature-review
+     Academic Research Skills for Claude Code: research → write → review → revise → finalize
+ 52 |  61472 | 2026-12-28 | router-for-me/CLIProxyAPI | Go | antigravity,claude,claude-code,codex,devin,gemini
+     Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to en
+ 53 |  61005 | 2026-12-29 | hesreallyhim/awesome-claude-code | Python | agent-skills,agentic-code,agentic-coding,ai-workflow-optimization,ai-workflows,anthropic
+     A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from th
+ 54 |  60200 | 2026-12-14 | obsidianmd/obsidian-skills | Shell | agents,agentskills,bases,chatgpt,claude,claude-code
+     Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+ 55 |  57703 | 2026-12-23 | zylon-ai/private-gpt | Python | ai,ai-tools,on-premise
+     Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible infer
+ 56 |  56806 | 2026-12-05 | herdrdev/herdr | Rust | agent,agent-orchestration,ai,ai-agents,claude-code,cli
+     the runtime your coding agents live on
+ 57 |  55865 | 2026-12-29 | sickn33/agentic-awesome-skills | Python | agent-skills,agentic-skills,ai-agent-skills,ai-agents,ai-coding,ai-workflows
+     4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan p
+ 58 |  54929 | 2026-12-29 | CherryHQ/cherry-studio | TypeScript | agent-skills,agent-workspace,ai-assistant,ai-automation,ai-chat,ai-workspace
+     Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
+ 59 |  54510 | 2026-12-21 | VoltAgent/awesome-openclaw-skills | - | agent-skills,awesome,awesome-list,awesome-lists,clawd,clawdbot
+     A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞
+ 60 |  53235 | 2026-12-29 | yetone/magpie | Go | ai-agents,chatgpt,claude,claude-code,codex,deepseek
+     Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude De
+ 61 |  50881 | 2026-12-25 | anthropics/claude-plugins-official | Python | claude-code,mcp,skills
+     Official, Anthropic-managed directory of high quality Claude Code Plugins.
+ 62 |  50449 | 2026-12-27 | DeusData/codebase-memory-mcp | C | aider,ast,claude-code,code-analysis,code-intelligence,codex
+     Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent int
+ 63 |  48924 | 2026-12-02 | jeecgboot/JeecgBoot | Java | activiti,agent,ai,antd,claude-code,cli
+     一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台
+ 64 |  48720 | 2026-12-29 | LibreChat-AI/LibreChat | TypeScript | agentic-ai,ai,ai-agents,anthropic,artificial-intelligence,claude
+     The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Sk
+ 65 |  48576 | 2026-12-29 | zhayujie/CowAgent | Python | ai,ai-agent,ai-agents,chatgpt-on-wechat,claude,claude-code
+     Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-mode
+ 66 |  48323 | 2026-12-29 | Wei-Shaw/sub2api | Go | 2api,antigravity2api,cc2api,claude,claude-code,codex
+     Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
+ 67 |  48174 | 2026-12-26 | luongnv89/claude-howto | Python | claude-code,guide,tutorial
+     A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
+ 68 |  47036 | 2026-12-29 | reactive-resume/reactive-resume | TypeScript | agent-skills,ai,dsh-plugin,hacktoberfest,javascript,mcp-server
+     A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out to
+ 69 |  46984 | 2026-12-20 | zhaoxuya520/reverse-skill | PowerShell | 
+     Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Se
+ 70 |  45110 | 2026-12-29 | mksglu/context-mode | JavaScript | antigravity,claude,claude-code,claude-code-hooks,claude-code-plugins,claude-code-skill
+     Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works
+ 71 |  44968 | 2026-11-09 | Donchitos/Claude-Code-Game-Studios | Shell | ai-agents,ai-assisted-development,anthropic,claude,claude-code,game-design
+     Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
+ 72 |  44242 | 2026-12-29 | volcengine/OpenViking | Python | agent-context,agent-memory,agent-plugins,agentic-rag,context-database,dsh-plugin
+     Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
+ 73 |  44233 | 2026-12-28 | wshobson/agents | Python | agent-skills,agentic-ai,ai-agents,ai-tools,antigravity,claude
+     Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Ma
+ 74 |  42896 | 2026-12-26 | chatboxai/chatbox | TypeScript | assistant,chatbot,chatgpt,claude,claude-code,copilot
+     Powerful AI Client
+ 75 |  42532 | 2026-12-29 | github/awesome-copilot | JavaScript | agent-skills,agents,ai,awesome,custom-agents,github-copilot
+     Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
+ 76 |  41623 | 2026-12-29 | JCodesMore/ai-website-cloner-template | TypeScript | ai,ai-agents,ai-tools,automation,boilerplate,claude
+     Clone any website with one command using AI coding agents
+ 77 |  41550 | 2026-12-28 | alchaincyf/nuwa-skill | Python | agent-skills,ai-agents,claude-code,claude-code-skills,claude-skills,codex
+     你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
+ 78 |  41462 | 2026-12-29 | Yeachan-Heo/oh-my-claudecode | JavaScript | agentic-coding,ai-agents,automation,claude,claude-code,multi-agent-systems
+     Teams-first Multi-agent orchestration for Claude Code
+ 79 |  41278 | 2026-12-29 | elementalsouls/Claude-BugHunter | Python | ai-security,anthropic,application-security,bug-bounty,bugbounty,bugcrowd
+     A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 
+ 80 |  41228 | 2026-12-28 | virgiliojr94/book-to-skill | Python | agent-skills,ai-agents,book-to-skill,context-engineering,document-processing,edtech
+     Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
+ 81 |  39178 | 2026-12-29 | langfuse/langfuse | TypeScript | ai-gateway,analytics,evaluation,gateway,langchain,large-language-models
+     🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform 
+ 82 |  38819 | 2026-12-29 | agentscope-ai/QwenPaw | Python | agent,agent-harness,agentscope,ai-agent,ai-agents,chatbot
+     Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabiliti
+ 83 |  38688 | 2026-12-27 | VoltAgent/claude-code-skills | - | agent-skills,ai-agents,awesome-list,claude-code,claude-code-skills,claude-skills
+     Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini C
+ 84 |  38332 | 2026-12-28 | mukul975/Anthropic-Cybersecurity-Skills | Python | ai-agents,claude-code,cloud-security,cybersecurity,devsecops,ethical-hacking
+     817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (F
+ 85 |  37760 | 2026-12-29 | DayuanJiang/next-ai-draw-io | TypeScript | ai,architecture-diagram,claude-code,deepseek-harness,diagram-generator,diagrams
+     Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
+ 86 |  37205 | 2026-12-28 | AgriciDaniel/claude-seo | Python | ai,ai-seo,claude-code,claude-code-skill,marketing-automation,open-source
+     Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agent
+ 87 |  35302 | 2026-12-29 | davila7/claude-code-templates | Python | agent-skills,ai-agents,anthropic,anthropic-claude,claude,claude-code
+     Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
+ 88 |  35262 | 2026-06-23 | zarazhangrui/frontend-slides | JavaScript | ai-slides,anthropic,claude,claude-code,claude-skill,generative-ui
+     Create beautiful slides on the web using a coding agent's frontend skills
+ 89 |  35076 | 2026-11-05 | iOfficeAI/AionUi | TypeScript | acp,agent-team,ai,ai-agent,chat,chatbot
+     Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star 
+ 90 |  35013 | 2026-12-26 | heydamir/unslop | JavaScript | 
+     A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+ 91 |  34376 | 2026-12-29 | iOfficeAI/OfficeCLI | C# | agent,ai,claude-code,cli,codex,docx
+     OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-so
+ 92 |  34282 | 2026-11-26 | lemomo-ai/lemo-opuscar | JavaScript | agent-skills,ai-agents,ai-short-film,ai-video,animation,canvas
+     A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in c
+ 93 |  34279 | 2026-12-28 | topoteretes/cognee | Python | agent-memory,agent-skills,ai,ai-agents,ai-memory,cognitive-architecture
+     Cognee: AI Memory for Agents
+ 94 |  33924 | 2026-12-23 | jackwener/OpenCLI | JavaScript | agent-browser,ai-agent,ai-agents,ai-tools,automation,browser-automation
+     Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser pri
+ 95 |  33743 | 2026-12-22 | decolua/9router | JavaScript | ai-agents,ai-gateway,anthropic,chatgpt,claude,claude-code
+     Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, 
+ 96 |  33620 | 2026-12-29 | alibaba/nacos | Java | a2a-registry,agent,ai-registry,configuration-management,distributed-configuration,dubbo
+     an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.
+ 97 |  33510 | 2026-12-29 | milind-soni/OpenMausBot | TypeScript | ai-agents,claude-code,codex,computer-use,docker,electron
+     Open-source Grok Bot alternative with a virtual machine that bots can use
+ 98 |  33326 | 2026-12-28 | tirth8205/code-review-graph | Python | ai-coding,claude,claude-code,code-review,graphrag,incremental
+     Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmar
+ 99 |  33145 | 2026-12-29 | atuinsh/atuin | Rust | ai-agents,bash,claude-code,codex,fish,history
+     ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
+100 |  33002 | 2026-12-29 | alchaincyf/huashu-design | HTML | agent-skills,ai-design,animation,claude-code,claude-code-skills,claude-skills
+     Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-nati
+101 |  32958 | 2026-12-15 | googleworkspace/cli | Rust | agent-skills,ai-agent,automation,cli,discovery-api,gemini-cli-extension
+      Community CLI for Google Workspace APIs.
+102 |  32603 | 2026-12-28 | oraios/serena | Python | agent,ai,ai-coding,claude,claude-code,codex
+     A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
+103 |  31859 | 2026-10-30 | op7418/guizang-ppt-skill | HTML | ai-agent,claude-code,codex,html-deck,image-generation,ppt
+     AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power pre
+104 |  31741 | 2026-12-29 | TencentCloud/TencentDB-Agent-Memory | TypeScript | agent,ai-agent,embedding,llm,local-first,long-term-memory
+     TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory,
+105 |  31736 | 2026-12-05 | alirezarezvani/claude-skills | Python | agent-plugins,agent-skills,agentic-ai,ai-coding-agent,anthropic-claude,claude-ai
+     410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, G
+106 |  31666 | 2026-12-29 | QwenLM/qwen-code | TypeScript | agentic,ai,ai-agent,ai-coding,cli,coding-agent
+     Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
+107 |  31373 | 2026-12-21 | yikart/AiToEarn | TypeScript | agent-skills,auto-publish,codex-skills,douyin,douyin-api,dsh-plugin
+     Let's use AI to Earn!
+108 |  31364 | 2026-12-29 | nanocoai/nanoclaw | TypeScript | ai-agents,ai-assistant,claude-code,claude-skills,codex,cursor
+     Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choos
+109 |  31088 | 2026-12-28 | NVIDIA/SkillSpector | Python | agent-security,agent-skills,agentic-ai,ai-security,claude-code,mcp
+     Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chai
+110 |  30881 | 2026-10-28 | openai/skills | Python | 
+     Skills Catalog for Codex
+111 |  30328 | 2026-12-29 | citrolabs/ego-lite | JavaScript | agent-skills,ai-agent,automation,browser,browser-automation,claude-code
+     The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude 
+112 |  29932 | 2026-12-29 | gastownhall/beads | Go | agents,claude-code,coding
+     Beads - A memory upgrade for your coding agent
+113 |  29735 | 2026-12-29 | Vincentwei1021/video-shotcraft | TypeScript | agent-skills,ai-agents,ai-video,claude-code,claude-code-skills,claude-skills
+     AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, soun
+114 |  29452 | 2026-12-17 | jarrodwatts/claude-hud | JavaScript | anthropic,claude,claude-code,cli,plugin,statusline
+     A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress
+115 |  29338 | 2026-12-29 | manaflow-ai/cmux | Swift | amp,claude-code,cli,codex,coding-agents,gemini
+     Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programm
+116 |  29164 | 2026-12-29 | getpaseo/paseo | TypeScript | ade,agents,android,claude-code,codex,copilot
+     Orchestrate multiple coding agents from desktop and mobile
+117 |  29101 | 2026-11-08 | phuryn/pm-skills | - | agent-skill-repository,agent-skills,agentic-skills,claude-code-marketplace,claude-code-plugins,claude-cowork-plugin
+     PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
+118 |  28857 | 2026-12-28 | OthmanAdi/planning-with-files | Python | agent-skills,autonomous-agents,claude,claude-code,claude-code-skills,claude-skills
+     Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and recor
+119 |  28817 | 2026-11-20 | JimLiu/baoyu-skills | TypeScript | agent-skills,claude-skills,codex-skills,openclaw-skills
+     
+120 |  28791 | 2026-12-27 | onlook-dev/onlook | TypeScript | ai,astryx,claude-code,codex,cursor,design
+     The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most ag
+121 |  28611 | 2026-12-29 | google/elephant-goldfish-model | Python | agent-skills,ai-agents,antigravity,claude-code,claude-code-plugin,claude-skills
+     Open-source plugin for designing and reviewing software with agents
+122 |  28515 | 2026-11-04 | agentskills/agentskills | Python | agent-skills
+     Specification and documentation for Agent Skills
+123 |  28058 | 2026-12-29 | xerj-org/xerj | Rust | agent-memory,ai-agents,bm25,claude-code,cli,code-search
+     AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybri
+124 |  27522 | 2026-10-13 | titanwings/distilly | Python | agent-skills,agentic-ai,ai-agent,ai-agents,ai-assistants,ai-persona
+     Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
+125 |  27061 | 2026-12-28 | pascalorg/editor | TypeScript | 3d,3d-scanning,aec,agent-skills,ai-agents,bim
+     Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
+126 |  25863 | 2026-09-23 | op7418/Humanizer-zh | Python | 
+     Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
+127 |  25599 | 2026-12-29 | zhouxiaoka/autoclip | Python | ai-agent,ai-video-editor,claude-code,content-repurposing,desktop-app,douyin
+     AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视
+128 |  25228 | 2026-12-29 | slopus/happy | Swift | agent-orchestration,ai-agents,claude-code,claude-desktop,codex,codex-cli
+     Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.
+129 |  25193 | 2026-12-28 | flipped-aurora/gin-vue-admin | Go | admin,ai,casbin,claw,element-ui,gin
+     🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，企业级业务AI+开发解决方案，内置mcp辅助服务，内置skills管理，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显隐可控组件、分页封装、多点登录拦截、资源权限、上传下载、代码生成器、表单生成器和可配置的导入导出等开发必备功能
+130 |  25079 | 2026-12-21 | latent-spaces/brag | Python | agent-skills,claude-code,claude-skills,hyperframes,launch-video,video-generation
+     You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.
+131 |  24939 | 2026-12-26 | KKKKhazix/khazix-skills | Python | agent-skills,ai-agents,claude,claude-code,codex,developer-tools
+     数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+132 |  24168 | 2026-12-29 | img2threejs/img2threejs | Python | 3d,ai-agents,claude-code,computer-graphics,generative,image-to-3d
+     Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.
+133 |  23963 | 2026-12-29 | steipete/CodexBar | Swift | ai,claude-code,codex,swift
+     Show usage stats for OpenAI Codex and Claude Code, without having to login.
+134 |  23283 | 2026-12-18 | liyupi/ai-guide | JavaScript | ai,ai-agent,artificial-intelligence,chatgpt,claude,claude-code
+     程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / 
+135 |  22999 | 2026-12-25 | jnMetaCode/agency-agents-zh | Shell | agency-orchestrator,agent-definitions,ai-agents,ai-roles,chinese,claude
+     🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestr
+136 |  22686 | 2026-12-28 | JuneYaooo/rea-video | Python | agent-skills,ai-video,aigc-detection,claude-code,codex,ffmpeg
+     Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的
+137 |  22497 | 2026-11-06 | winfunc/opcode | TypeScript | anthropic,anthropic-claude,claude,claude-4,claude-4-opus,claude-4-sonnet
+     A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more
+138 |  21861 | 2026-12-29 | eclipse-theia/theia | TypeScript | agent-skills,agentic-ai,ai,ai-agents,ai-harness,ai-native
+     Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harne
+139 |  21449 | 2026-12-29 | wanshuiyin/Auto-claude-code-research-in-sleep | Python | ai-research,ai-tools,aris,autonomous-agent,claude,claude-code
+     ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experime
+140 |  21338 | 2026-12-29 | nexu-io/openmotion | TypeScript | agent-skills,ai,ai-agents,animation,claude-code,codex
+     The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube,
+141 |  20984 | 2026-12-29 | kortix-ai/CompanyOS | TypeScript | agent-orchestration,agent-platform,agentic-ai,ai,ai-agents,ai-assistant
+     Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, m
+142 |  20676 | 2026-12-27 | teng-lin/notebooklm-py | Python | agentic-skill,claude-skills,gemini-notebook,gemini-notebook-api,gemini-notebook-skill,google-notebooklm
+     Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the 
+143 |  20630 | 2026-07-29 | greensock/gsap-skills | - | 
+     Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, c
+144 |  20385 | 2026-12-29 | microsoft/SkillOpt | Python | agent-skills,agentopt,ai-agents,llm-agents,prompt-optimization,self-evolving-agents
+     SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gate
+145 |  20026 | 2026-09-09 | tanweai/pua | Python | agency,agent,pip,pua
+     你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Min
+146 |  19143 | 2026-12-22 | google-labs-code/stitch-skills | TypeScript | 
+     A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with codin
+147 |  19068 | 2026-12-27 | gamedev-skills/awesome-gamedev-agent-skills | Python | agent-skills,awesome-list,bevy,claude-code,codex,cursor
+     Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and
+148 |  19066 | 2026-12-29 | kajisho5/ffmpeg-skill | Rust | agent-skills,ai-agents,audio-processing,captions,claude-code,codex
+     Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out
+149 |  18693 | 2026-12-29 | erkamyaman/rust-anything | Rust | agent-skills,claude-code,cli,code-migration,codex,ffi
+     Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PH
+150 |  18523 | 2026-12-25 | larksuite/cli | Go | 
+     The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Do
+151 |  17909 | 2026-11-27 | dreammis/social-auto-upload | Python | agent-skills,bilibili,douyin,tiktok,xiaohongshu,youtube
+     自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
+152 |  17887 | 2026-12-29 | backnotprop/plannotator | TypeScript | agents,claude-code,code-review,codex,decision-inbox,obsidian
+     The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback
+153 |  17700 | 2026-07-26 | composio-community/awesome-codex-skills | Python | awesome,awesome-lists,awesome-resources,codex,codex-cli,codex-skills
+     A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
+154 |  17549 | 2026-12-11 | nidhinjs/prompt-master | - | claude-ai,claude-skills,llm,prompt-engineering
+     A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention
+155 |  17389 | 2026-12-24 | AgriciDaniel/claude-obsidian | Python | agent-skills,ai-note-taking,ai-second-brain,claude-code,claude-code-skill,claude-memory
+     Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph o
+156 |  17257 | 2026-12-13 | ConardLi/garden-skills | JavaScript | agent,claude,gpt-image-2,rag,skills,web-design
+     ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
+157 |  17110 | 2026-07-15 | kubesphere/kubesphere | Go | agent-skills,ai,cloud-native,cncf,devops,ebpf
+     The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️
+158 |  16668 | 2026-12-29 | wasp-lang/open-saas | TypeScript | ai,authentication,aws-s3,boilerplate,chatgpt,full-stack
+     A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs
+159 |  16374 | 2026-12-29 | alibaba/zvec | C++ | agent-skills,db,embedded,faiss,fts,fulltext-search
+     A lightweight, lightning-fast, in-process vector database
+160 |  16288 | 2026-12-29 | OrchestratorInc/agent-orchestrator | TypeScript | agent-fleet,agent-ide,agent-orchestration,agent-swarm,agentic-coding,ai-agents
+     Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex
+161 |  16241 | 2026-12-28 | Imbad0202/academic-research-skills-codex | Python | academic-pipeline,academic-research,academic-writing,ai-research,codex,literature-review
+     Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows
+162 |  16225 | 2026-04-28 | travisvn/awesome-claude-skills | - | agentic-coding,anthropic,awesome,awesome-list,awesome-lists,claude
+     A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
+163 |  16143 | 2026-12-29 | genspark-ai/genoffice | TypeScript | ai,ai-agent,claude-code,cli,codex,cursor
+     Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent ski
+164 |  16089 | 2026-12-29 | eigent-ai/eigent | TypeScript | agent-framework,agent-skills,agentic-ai,agentic-workflow,claude-cowork,claude-cowork-alternative
+     Eigent: The Open Source and Free Alternative to Claude Cowork
+165 |  15950 | 2026-12-29 | NanmiCoder/cc-haha | TypeScript | agent,ai,ai-agent,anthropic,claude,claude-code
+     本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI 
+166 |  15572 | 2026-12-16 | yusufkaraaslan/Skill_Seekers | Python | ai-tools,ast-parser,automation,claude-ai,claude-skills,code-analysis
+     Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
+167 |  15516 | 2026-10-11 | Orchestra-Research/AI-Research-SKILLs | TeX | ai,ai-research,claude,claude-code,claude-skills,codex
+     Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent w
+168 |  15473 | 2026-12-26 | Leonxlnx/cinetic | TypeScript | agent-skills,claude-code,claude-skills,launch-video,motion-design,remotion
+     Cinematic launch films and motion design from code, directed by your coding agent.
+169 |  15345 | 2026-12-28 | doorlessai/stickman-video-director | Python | agent-skills,ai-animation-generator,ai-video-production,animation,claude-code,claude-skills
+     AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voice
+170 |  15217 | 2026-12-29 | krillinai/OpenCreator | TypeScript | agent-skills,codex-cli,deskop-app,dubbing,image-generation,localization
+     Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, v
+171 |  14775 | 2026-09-13 | Jakeschincariol/instagram-agent-skill | Python | 
+     Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Fr
+172 |  14699 | 2026-12-29 | NevaMind-AI/memU | Python | agent-memory,claude-skills,harness,loop-engineering,mcp,memory
+     Personal memory across agents
+173 |  14621 | 2026-12-28 | lsdefine/GenericAgent | Python | ai-agent,automation,autonomous-agent,browser-automation,claude,computer-control
+     Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption
+174 |  14553 | 2026-12-21 | MengTo/Skills | HTML | 
+     Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to b
+175 |  14486 | 2026-11-13 | patch-gg/pixelfx | JavaScript | agent-skills,animation,canvas,claude-code-plugin,gamedev,pixel-art
+     244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
+176 |  14226 | 2026-12-29 | EverMind-AI/EverOS | Python | agent-memory,agentic-ai,ai-agents,claude-code,codex,context-engineering
+     Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.
+177 |  13723 | 2026-10-20 | Jakeschincariol/day-trader-skill | Python | backtesting,claude,claude-skills,day-trading,stock-market
+     11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a
+178 |  13699 | 2026-11-17 | SnailSploit/Claude-Red | Python | claude-ai,claude-pt,claude-skills,redteam,redteam-tools,skills
+     claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that prim
+179 |  13693 | 2026-12-15 | helloianneo/ian-xiaohei-illustrations | - | ai-agent,chinese,codex-skill,handdrawn,illustration,image-generation
+     中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill
+180 |  13206 | 2026-10-03 | Jakeschincariol/replica-skill | Python | agent,agent-skills,app-clone,claude,claude-code,claude-skills
+     Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
+181 |  13194 | 2026-12-03 | Ryze-AI-Adgent/open-seo-mcp-claude-skills | Shell | ai-seo,ai-visibility,backlinks,claude,claude-code,claude-skills
+     Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
+182 |  12999 | 2026-12-26 | tw93/Kami | HTML | agent-skills,ai-agents,claude-code,codex,document-design,pdf
+     👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
+183 |  12835 | 2026-12-23 | Jeffallan/claude-skills | Python | ai-agents,claude,claude-code,claude-marketplace,claude-skills
+     71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.
+184 |  12724 | 2026-12-29 | MemTensor/MemOS | TypeScript | agent,agentic-ai,ai,ai-agents,chatgpt,claude
+     Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and Deep
+185 |  12698 | 2026-12-29 | PopostAI/popost | TypeScript | agent-skills,ai-agents,ai-video,carousel-generator,claude-code,codex
+     Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 2
+186 |  12577 | 2026-12-29 | zubair-trabzada/geo-seo-claude | Python | 
+     GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, 
+187 |  12393 | 2026-12-26 | mjmirza/app-store-compliance | Shell | accessibility,ai-agents,android,app-review-guidelines,app-store,app-store-connect
+     Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy ma
+188 |  12359 | 2026-09-16 | Jakeschincariol/youtube-agent-skill | Python | 
+     Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit d
+189 |  12167 | 2026-12-13 | AgriciDaniel/claude-ads | Python | agent-skills,ai,ai-marketing,claude-code,claude-code-skill,google-ads
+     Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Re
+190 |  12135 | 2026-11-06 | chuspeeism/dashi-ppt-skill | JavaScript | agent-skill,ai-agent,ai-ppt,claude,claude-code,dashial
+     An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.
+191 |  12031 | 2026-12-28 | miqdadbadjuber/anti-slop | Python | accessibility,agent-skills,ai-agents,ai-coding-agent,ai-slop,anti-slop
+     Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+192 |  11813 | 2026-12-28 | 0x0funky/agent-sprite-forge | Python | agent-skills,antigravity,claude-code,codex,gemini,grok
+     Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+193 |  11670 | 2026-12-26 | mobile-next/mobile-mcp | TypeScript | agent,android,android-automation,appium-alternative,claude-code,codex
+     Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Curso
+194 |  11533 | 2026-12-29 | Agents365-ai/drawio-skill | Python | agent-skills,architecture,architecture-diagram,asyncapi,bpmn,c4-model
+     Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable
+195 |  11381 | 2026-12-29 | tradermonty/claude-trading-skills | Python | agent-skills,backtesting,claude-code,claude-skills,risk-management,trading
+     Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy develop
+196 |  11257 | 2026-12-11 | aden-hive/hive | Python | agent,agent-framework,agent-skills,anthropic,automation,autonomous-agents
+     Multi-Agent Harness for Production AI
+197 |  11114 | 2026-12-29 | mcp-use/mcp-use | TypeScript | agent-plugins,agentic-framework,ai,apps-sdk,chatgpt,claude-code
+     The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.
+198 |  10965 | 2026-12-22 | alchaincyf/zhangxuefeng-skill | - | agent-skills,career-planning,claude-code,claude-code-skills,claude-skills,codex
+     张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
+199 |  10954 | 2026-12-29 | mutonby/openshorts | Python | agent-skills,ai-clip-generator,ai-clipping,ai-video-editor,auto-reframe,clip-generator
+     Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free
+200 |  10884 | 2026-09-17 | x-hw/amazing-qr | Python | amazing,gif,mcp,picture,qr,qr-code
+     💮 amazing QRCode generator (supporting animated gif) - amazing 二维码生成器（支持 gif 动态图片二维码）
+201 |  10854 | 2026-12-29 | anbeime/skill | Python | agent-skills,claude-skills,codex,deepseek,deepseek-harness,developer-tools
+     收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequentl
+202 |  10850 | 2026-01-18 | numman-ali/openskills | TypeScript | 
+     Universal skills loader for AI coding agents - npm i -g openskills
+203 |  10593 | 2026-11-02 | BehiSecc/awesome-claude-skills | - | 
+     A curated list of Claude Skills.
+204 |  10471 | 2026-09-25 | ykdojo/claude-code-tips | HTML | agentic,agentic-ai,agentic-coding,agentic-workflow,ai,claude
+     45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a c
+205 |  10397 | 2026-12-29 | rehan-remade/universal-modder | Python | age-of-empires,claude-code,claude-code-plugin,fal,game-assets,game-modding
+     Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated
+206 |  10359 | 2026-11-01 | qiye45/wechatDownload | HTML | download,downloader,wechat
+     微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用
+207 |  10341 | 2026-12-11 | ScrapeCreators/social-media-research-skills | Python | agent-skills,ai-agents,claude-code,claude-skills,competitor-analysis,content-marketing
+     AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTub
+208 |  10263 | 2026-12-23 | Ryze-AI-Adgent/marketing-engineering-skills | JavaScript | ai-visibility,claude-code,claude-desktop,claude-marketing-skills,claude-plugin,claude-skills
+     Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads M
+209 |  10256 | 2026-12-07 | kaankiziltug/logo-design-skill | HTML | agent-skills,branding,claude,claude-skills,codex,gemini-cli
+     A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo r
+210 |  10182 | 2026-12-28 | arjun988/blender-skills | TypeScript | 3d-models,agent,agent-skills,blender,blender-addon,blender-mcp
+     94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+211 |  10165 | 2026-12-23 | dickwu/apple-design-skill | JavaScript | apple-hig,claude-code,codex,cursor,design-system,electron
+     Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex
+212 |  10145 | 2026-12-29 | unoplatform/uno | C# | android,c-sharp,cross-platform,csharp,dotnet,hacktoberfest
+     Open-source platform for building cross-platform native Mobile, Web, Desktop, and Embedded apps from a single C#/XAML codebase. Work from any IDE/CLI 
+213 |  10138 | 2026-12-27 | Gentleman-Programming/gentle-ai | Go | agent-skills,ai-agents,ai-coding,claude-code,code-review,codex
+     Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Drive
+214 |  10066 | 2026-07-13 | diet103/claude-code-infrastructure-showcase | TypeScript | 
+     Examples of my Claude Code infrastructure with skill auto-activation, hooks, and agents
+215 |  10017 | 2026-12-28 | zenstory-ai/oh-story | JavaScript | agent-skills,ai-agent,ai-novel-writing,ai-writing,antigravity,chinese-novel
+     网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels
+216 |   9852 | 2026-12-28 | backnotprop/pstack | TypeScript | agent-skills,agentskills,ai-agents,antigravity,backnotprop,claude-code
+     Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
+217 |   9579 | 2026-10-14 | eze-is/web-access | JavaScript | 
+     给你的本机 Agent（如 Claude Code、Grok Bot 等）装上完整联网能力的 Skill：三层通道调度 + 浏览器 CDP + 并行分治，自动积累站点经验，不断优化联网效率
+218 |   9379 | 2026-12-29 | WenyuChiou/awesome-agentic-ai-zh | Python | agentic-ai,agentic-workflows,ai-agent,ai-agents,awesome-list,chinese-llm
+     A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on exa
+219 |   9294 | 2026-06-23 | Master-cai/Research-Paper-Writing-Skills | - | 
+     Skill package for ML/CV/NLP paper writing, curated and adapted from Prof. Peng Sida's open notes for Codex, Claude Code, and Gemini.
+220 |   9262 | 2026-12-27 | alchaincyf/huashu-art-motion | JavaScript | agent-skills,animation,claude-code,claude-code-skills,claude-skills,codex
+     艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。
+221 |   9258 | 2026-12-23 | sergebulaev/linkedin-skills | Python | agent-skill,agent-skills,ai-agents,ai-content,ai-marketing,anthropic
+     Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your fe
+222 |   9213 | 2026-12-23 | trailofbits/skills | Python | agent-skills
+     Trail of Bits skills for security research, vulnerability detection, and audit workflows
+223 |   9203 | 2026-12-29 | mvschwarz/openrig | TypeScript | agent-harness,agent-orchestration,agent-skills,ai-coding,claude-code,cli
+     Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
+224 |   9173 | 2026-12-02 | Oldcircle/geo-sleuth | Python | agent-skills,ai-agents,claude-code,codex,computer-vision,cursor
+     An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work
+225 |   9045 | 2026-12-27 | gosom/google-maps-scraper | Go | agent-skills,claude-skills,codex-skills,distributed-scraper,distributed-scraping,golang
+     Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it lo
+226 |   9039 | 2026-12-28 | tryatlas/atlas | TypeScript | ai,ai-coding-assistant,claude-code,codex,coding-agents,git
+     Source control for agents. Use multiple coding agents, track their changes and query them in one place
+227 |   9001 | 2026-12-15 | SimoneAvogadro/android-reverse-engineering-skill | Shell | 
+     Claude Code skill to support Android app's reverse engineering
+228 |   8785 | 2026-12-25 | jnMetaCode/superpowers-zh | JavaScript | agent-skills,agentic-coding,ai-coding,chinese,claude-code,code-review
+     🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qo
+229 |   8740 | 2026-11-16 | ningzimu/codex-ppt-skill | Python | agent-skills,ai-ppt,claude-code,codex,gpt-image-2,powerpoint
+     GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents
+230 |   8730 | 2026-12-25 | EvoMap/evolver | JavaScript | a2a,agent-evolution,agent-framework,agent-protocol,ai-agent,auditable-ai
+     The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai
+231 |   8699 | 2026-10-30 | op7418/guizang-social-card-skill | HTML | agent-skill,ai-agent,anthropic,claude-code,claude-skill,codex
+     🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, s
+232 |   8647 | 2026-12-29 | JetBrains/thinkrail | TypeScript | agent,agent-skills,agentic-ai,agentic-workflow,ai-coding,ai-tools
+     ThinkRail is the agentic IDE that gets better every time you use it
+233 |   8525 | 2026-11-04 | automazeio/ccpm | Shell | ai-agents,ai-coding,claude,claude-code,project-management,vibe-coding
+     Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.
+234 |   8498 | 2026-12-11 | deanpeters/Product-Manager-Skills | HTML | ai-agents,ai-product-management,claude-skills,pm-frameworks,product-management
+     Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
+235 |   8423 | 2026-12-24 | EL4CTEO/fast-anything | Rust | agent-skills,ai-agents,benchmark,claude-code,claude-code-plugin,cli
+     Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agen
+236 |   8417 | 2026-12-06 | YaoApp/yao | Go | agent-harness,agent-orchestration,agent-skills,agent-workspaces,ai-agents,ai-native
+     ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self
+237 |   8356 | 2026-12-29 | osaurus-ai/osaurus | Swift | anthropic,apple-foundation-models,apple-intelligence,apple-neural-engine,llm,mcp
+     Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built
+238 |   8319 | 2026-12-25 | xingkongliang/skills-manager | Rust | agent-skills,agent-skills-manager,ai-agents,ai-coding,claude-code,claude-code-skills
+     A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and
+239 |   8274 | 2026-12-29 | GetStream/Agents | Go | agentic-ai,agents,ai,ai-agents,realtime,sovereign-ai
+     Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills
+240 |   8223 | 2026-12-23 | xixu-me/xget | JavaScript | agent-skills,xget
+     Ultra-high-performance, secure, all-in-one acceleration engine for developer resources
+241 |   8183 | 2026-12-24 | AIScientists-Dev/academic-humanizer | - | academic-writing,grant-writing,llm,nih,nsf,research
+     Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code,
+242 |   8143 | 2026-12-29 | ZSeven-W/op-studio | Rust | agent,agent-team,ai,claude,claude-code,codex
+     OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, wit
+243 |   8121 | 2026-12-11 | Tencent/AI-Infra-Guard | Python | agent,agent-security,agentic-ai,ai-infra,ai-red-teaming,ai-safety
+     A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
+244 |   8113 | 2026-12-29 | eternityspring/shuohao-skills | JavaScript | 
+     AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenpla
+245 |   8106 | 2026-12-26 | EL4CTEO/blender-skills | Python | 3d,agent-skills,ai-agents,blender,blender-python,bpy
+     Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animat
+246 |   8040 | 2026-12-28 | gepa-ai/gepa | Jupyter Notebook | agent-skills,coding-agent,discovery,distributed-evolutionary-algorithms,evolutionary-algorithms,genetic-algorithm
+     Optimize prompts, code, and more with AI-powered Reflective Optimization
+247 |   8002 | 2026-12-29 | nexu-io/opengame | TypeScript | agent-skills,ai-agents,ai-game-generator,claude-code,codex,deepseek
+     The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games t
+248 |   7997 | 2026-11-01 | mromidev/claude-animated-shorts | TypeScript | 
+     Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion
+249 |   7988 | 2026-01-23 | WorldFlowAI/everything-claude-code | JavaScript | 
+     Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development
+250 |   7962 | 2026-11-21 | htdt/godogen | Python | agent-skills,antigravity,babylonjs,bevy,claude,claude-code
+     Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well
+251 |   7910 | 2026-12-26 | xerrors/Yuxi | Python | agentic-rag,ai-agents,deepagents,docker,document-ai,fastapi
+     可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge grap
+252 |   7809 | 2026-09-10 | PleasePrompto/notebooklm-skill | Python | 
+     Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-groun
+253 |   7807 | 2026-05-13 | Cocoon-AI/architecture-diagram-generator | HTML | 
+     Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG files. Works as a Claude AI skill.    
+254 |   7802 | 2026-12-28 | FlorianBruniaux/claude-code-ultimate-guide | Python | agentic-coding,ai-assistant,ai-coding,ai-pair-programming,ai-security,anthropic
+     The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
+255 |   7784 | 2026-12-27 | tw93/Waza | Python | agent-skills,ai-agents,claude,claude-code,codex,cursor
+     🥷 Engineering habits you already know, turned into skills AI assistants like Claude Code, Codex and Cursor can run.
+256 |   7729 | 2026-12-20 | danyuchn/asd-ste100-skill | Python | 
+     ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.
+257 |   7647 | 2026-08-13 | LiamGvchi/gc-minimal-zine-poster | - | 
+     Codex skill for generating quiet minimal zine-style editorial poster prompts and images.
+258 |   7635 | 2026-12-24 | Devin-AXIS/iPolloWork | TypeScript | agent-collaboration,agent-skills,ai-agents,ai-work,claude-code,codex
+     An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills,
+259 |   7616 | 2026-12-23 | refly-ai/refly | TypeScript | agent,agent-skills,automation,claude,clawdbot,codex
+     The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot 🦞· APIs for Lovab
+260 |   7609 | 2026-12-29 | doorlessai/explainer-video | HTML | agent-skills,claude-code,claude-skills,code-animation,codex,codex-skill
+     Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — 
+261 |   7513 | 2026-12-24 | alchaincyf/darwin-skill | HTML | agent-skills,ai-agents,autoresearch,claude-code,claude-code-skills,claude-skills
+     达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or 
+262 |   7395 | 2026-12-25 | internet-court/internet-court-skill | TypeScript | a2a,adjudication,agent-payments,agent-skills,agentic-commerce,ai-agents
+     The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution
+263 |   7328 | 2026-12-25 | tech-leads-club/agent-skills | TypeScript | agent,ai,antigravity,claude-code,copilot,cursor
+     The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confid
+264 |   7305 | 2026-10-07 | Jakeschincariol/founder-skill | Python | business-plan,claude-code,claude-skills,startup,subagents,unit-economics
+     Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a co
+265 |   7287 | 2026-11-12 | larashero3-dotcom/lieflat-charts | HTML | agent-skills,charts,claude-code,codex,data-visualization,html
+     Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。
+266 |   7164 | 2026-12-24 | QingYunA/answer-me-with-html | JavaScript | agent-skill,ai-agent,claude-code,claude-code-skill,claude-skill,claude-skills
+     Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
+267 |   7109 | 2026-12-27 | TokenRhythm/opensquilla | Python | agent,ai,ai-agents,deep-learning,foundation-models,llm
+     OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density
+268 |   7101 | 2026-12-29 | conorbronsdon/avoid-ai-writing | JavaScript | agent-skills,ai-detection,ai-writing,antigravity,chatgpt,claude
+     Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Her
+269 |   7062 | 2026-12-22 | s1dashu/ip-as-logo-skill | Python | codex,codex-skill,image-generation,logo-design,mascot-design
+     A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.
+270 |   7004 | 2026-12-29 | vinvcn/mattpocock-skills-zh-CN | JavaScript | ai-agent,chinese,developer-skills,productivity,prompt-engineering,skills
+     Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。
+271 |   6977 | 2026-05-14 | zLanqing/codex-claude-academic-skills | Python | 
+     本仓库包含三个面向学术科研人员的Skills，覆盖从文献阅读、论文写作到科学计算的完整研究工作流。office-academic-skill 负责论文阅读报告与学术 PPT/Word 文档生成；research-writing-skill 提供论文写作、润色与审稿回复辅助；scientific-to
+272 |   6971 | 2026-12-25 | anysearch-ai/anysearch-skill | Python | ai-search,anysearch,hermes,openclaw,skill,skills
+     Unified real-time search engine skill for AI agents. Supports general web search, vertical domain search, parallel batch search, and full-page content
+273 |   6932 | 2026-12-29 | rlaope/oh-my-hermes | Python | agent,ai,ai-agent,ai-tools,claude-code,codex
+     ⚚ The agentic coding framework built for hermes agent
+274 |   6893 | 2026-12-29 | wiltodelta/remove-ai-watermarks | Python | agent-skill,ai-watermark,audio-watermarking,c2pa,comfyui,content-credentials
+     Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, 
+275 |   6846 | 2026-10-26 | twostraws/SwiftUI-Agent-Skill | - | 
+     SwiftUI agent skill for Claude Code, Codex, and other AI tools.
+276 |   6841 | 2026-12-27 | PenglongHuang/chinese-novelist-skill | JavaScript | agent,ai-fiction,ai-novel,ai-writing,chinese,chinese-novel
+     🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill
+277 |   6802 | 2026-12-28 | jacob-bd/gemini-notebook-mcp-cli | Python | 
+     Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.
+278 |   6790 | 2026-09-30 | nateherkai/scroll-craft | JavaScript | accessibility,agent-skills,ai-web-design,anthropic,claude-code,claude-code-plugin
+     An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Cl
+279 |   6762 | 2026-12-29 | kucherenko/jscpd | Rust | ai,cli,clones-detection,code-duplication,code-quality,coding-agents
+     Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.
+280 |   6737 | 2026-10-22 | joeseesun/qiaomu-anything-to-notebooklm | Python | automation,claude,mcp,notebooklm,skill
+     Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT
+281 |   6731 | 2026-12-07 | WUBING2023/PaperSpine | Python | 
+     Open-source AI for Science Skill for research agents. Review literature, run analyses, make scientific figures, and deliver editable papers from chat.
+282 |   6659 | 2026-12-23 | google/agents-cli | Python | adk,agent-development-kit,agents,coding-agent,gemini,gemini-enterprise-agent-platform
+     The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
+283 |   6652 | 2026-12-28 | dotnet/skills | C# | agent-skills
+     Repository for skills to assist AI coding agents with .NET and C#
+284 |   6555 | 2026-12-03 | op7418/CodePilot | TypeScript | ai,anthropic,claude,claude-code,desktop-app,electron
+     A multi-model AI agent desktop client — connect any AI provider, extend with MCP & skills, control from your phone. Built with Electron + Next.js.
+285 |   6543 | 2026-12-28 | heilcheng/awesome-agent-skills | TypeScript | agent-skills,ai-agents,ai-development,anthropic,automation,awesome
+     Tutorials, Guides and Agent Skills Directories
+286 |   6541 | 2026-11-06 | didilili/ai-agents-from-zero | Python | agent,agent-framework,agentic-ai,ai-agent,aigc,coze
+      🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 ·
+287 |   6509 | 2026-11-04 | browser-act/skills | Python | agent-infrastructure,ai-agents,automation,claude-cli,claude-code,claude-code-skills
+     Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task executio
+288 |   6486 | 2026-12-29 | ModelEngine-Group/nexent | Python | agent,agentic-ai,agentic-framework,agentic-rag,agentic-workflow,ai
+     Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, an
+289 |   6485 | 2026-11-21 | Appllama/appllama-skills | - | agent-skills,ai-agents,claude,claude-code,claude-code-skill,claude-skills
+     A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.
+290 |   6482 | 2026-12-28 | ikaijua/Awesome-AITools | Python | agent-skills,agents,ai,ai-tools,artificial-intelligence,awesome
+     This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!
+291 |   6466 | 2026-12-28 | Q00/ouroboros | Python | agent-os,agentic-ai,ai-agent,ai-coding-agent,claude-code,cli
+     Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtim
+292 |   6423 | 2026-12-27 | zenstory-ai/drama-skills | Python | agent-skills,ai-short-drama,ai-video,aigc,claude-code,claude-code-skills
+     AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics
+293 |   6416 | 2026-12-28 | Sylinko/Everywhere | C# | ai,ai-agents,ai-assistant,avalonia,claude,deepseek
+     On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps.
+294 |   6201 | 2026-12-28 | 0xNyk/awesome-hermes-agent | - | agent-skills,ai-agents,ai-tools,awesome,awesome-list,hermes-agent
+     Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
+295 |   6188 | 2026-12-29 | scenario-labs/skills | Python | 3d-models,agent-skills,ai-agents,ai-art,blender,claude-code
+     Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and 
+296 |   5925 | 2026-12-26 | michael-denyer/pstack-claude | JavaScript | agent-plugin,agent-skills,agentic-ai,anthropic,antigravity-skills,chatgpt
+     Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc ver
+297 |   5722 | 2026-12-29 | brycewang-stanford/Auto-Empirical-Research-Skills | Stata | academic-research,agent-skills,ai-agent,awesome-list,communication,copaper
+     🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 79 audited collections, plus a map of 23,000+ skills in 119 
+298 |   5627 | 2026-10-19 | aicodeking/leanrea | Python | 
+     One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper.
+299 |   5617 | 2026-12-25 | mcncarl/yichen-skills | Python | agent-skills,ai-agents,antigravity,automation,claude-code,claude-skills
+     公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving, transcription and publishing
+300 |   5538 | 2026-12-14 | t3dotgg/tstack | Python | 
+     The agent skills I use every day. Works with Claude Code and Codex.
+301 |   5524 | 2026-12-29 | zenbu-labs/terminal-browser | Rust | browser,claude-code,claude-code-plugin,claude-skills,cli,codex
+     A real browser inside your terminal
+302 |   5385 | 2026-12-29 | erkamyaman/unslop-anything | JavaScript | accessibility,agent-skills,agent-skills-tools,agents,agentskills,ai-slop
+     Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites
+303 |   5321 | 2026-12-10 | nickrunning/wechat-selkies | Python | docker,qq,vnc,web,wechat
+     基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。
+304 |   5240 | 2026-12-28 | liustack/modlens | TypeScript | agent-skills,claude-code,claude-skills,codex,cordis,deepseek
+     The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OC
+305 |   5199 | 2026-12-29 | NVIDIA/SkillEvaluator | Python | agent-evaluation,agent-plugins,agent-security,agent-skills,agentic-ai,ai-agents
+     Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap 
+306 |   5151 | 2026-12-26 | KKKKhazix/human-writing | Python | agent-skills,chinese-writing,creative-writing,writing-skill
+     让 AI 写的中文读起来像一个具体的人在说话。通用创作与改稿 Skill，开箱即用。
+307 |   5069 | 2026-12-29 | inkeep/openknowledge | TypeScript | 2nd-brain,agent-skills,claude,codex,company-brain,docs
+     Beautiful, AI-native markdown IDE and LLM wiki
+308 |   5042 | 2026-09-17 | Jakeschincariol/linkedin-agent-skill | Python | agent-skills,ai-humanizer,claude,claude-code,claude-skills,content-marketing
+     Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that
+309 |   4947 | 2026-12-22 | oil-oil/oil-ui | Python | agent-skills,ai-design,claude-code,claude-code-skill,claude-skills,codex
+     UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给
+310 |   4907 | 2026-12-28 | aldegad/sprite-gen | Python | 2d-game,ai-tools,claude-code,codex,game-dev,gamedev
+     Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claud
+311 |   4907 | 2026-12-29 | IvanMurzak/Unity-MCP | C# | ai,ai-integration,anthropic,claude,claude-code,claude-desktop
+     AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# 
+312 |   4851 | 2026-11-05 | benjitaylor/skills | TypeScript | 
+     Skills for AI coding agents.
+313 |   4842 | 2026-11-19 | google-antigravity/antigravity-sdk-python | Python | ai-agents,antigravity,gemini,gemini-api,google,llm-agents
+     A Python library for building AI agents that leverage the full power of Google Antigravity.
+314 |   4781 | 2026-12-19 | Leonxlnx/unlazy | JavaScript | ai-agents,claude,claude-code,llm,productivity,prompt-engineering
+     Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the who
+315 |   4766 | 2026-12-25 | zebbern/claude-code-guide | Python | ai,ai-agent,ai-agent-tools,anthropic-claude,claude,claude-ai
+     Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!
+316 |   4720 | 2026-12-29 | yynxxxxx/Codex-X | Rust | 
+     OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。
+317 |   4704 | 2026-10-21 | isjiamu/gzh-design-skill | HTML | agent-skill,ai-agent,claude-code,codex,cursor,gongzhonghao
+     把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.
+318 |   4658 | 2026-12-28 | NVIDIA/skills | Python | agent-skills,agentic-ai,ai-agents,claude-code,codex,coding-agents
+     Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA
+319 |   4581 | 2026-12-28 | xianyu110/awesome-openclaw-tutorial | Shell | agent-skills,ai-agent,ai-assistant,ai-tools,automation,awesome
+     OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部
+320 |   4562 | 2026-12-25 | wondelai/skills | Shell | agent-plugins,agent-skills,ai-skills,business,claude-code,claude-code-marketplace
+     Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex
+321 |   4481 | 2026-12-18 | expo/skills | Python | 
+     A collection of AI agent skills for working with Expo projects and Expo Application Services
+322 |   4470 | 2026-10-31 | NiazMorshed2007/reanimate | JavaScript | agent-skills,animation,claude-code,claude-skills,frontend,motion
+     A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.
+323 |   4462 | 2026-12-28 | zhuyansen/awesome-claude-video-skills | - | agent-skills,awesome-list,claude-code,claude-skills,codex,hyperframes
+     Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
+324 |   4461 | 2026-12-29 | nowork-studio/notfair-plugin | - | agents,bing-ads,claude-code-plugin,claude-skills,gemini-cli-extension,geo
+     Open-source marketing skills for Claude, Codex and other AI agents. Manage Google Ads, Microsoft Ads, Meta Ads and more with NotFair MCP. Includes SEO
+325 |   4456 | 2026-12-25 | antvis/mcp-server-chart | TypeScript | antv,llm,mcp,mcp-server,skills,visualization
+     🤖 A visualization mcp & skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis.
+326 |   4386 | 2026-12-14 | artemnovitckii/claude-animation-skills | HTML | animation,claude-code,claude-skills,hyperframes,low-poly,motion-graphics
+     Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and m
+327 |   4292 | 2026-12-23 | rebelytics/one-skill-to-rule-them-all | Markdown | agent-skills,ai-skills,augmented-expertise,awesome-skills,claude,claude-code
+     The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflows of your sessions (autonomous
+328 |   4289 | 2026-12-28 | lennney/stop-that-shit | JavaScript | agent-skills,ai-agents,ai-coding,claude-code,codex,codex-cli
+     Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding a
+329 |   4262 | 2026-12-29 | aipoch/open-science | TypeScript | agent-skills,ai-agent,ai-for-science,ai-research,ai-research-workbench,ai-workbench
+     The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP
+330 |   4223 | 2026-06-28 | bergside/awesome-design-skills | - | agent-skills,agentic-ai,agentic-workflow,agents,ai,ai-agents
+     List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools
+331 |   4165 | 2026-12-07 | Nanako0129/sepia | Python | agent-skills,ai-writing,antigravity,claude-code,codex,developer-tools
+     De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigr
+332 |   4163 | 2026-12-28 | Ar9av/obsidian-wiki | Python | agent-memory,agent-skills,brain,claude-code,claude-skills,codex
+     Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
+333 |   4162 | 2026-12-07 | AgenticResourceRegistry/AgenticResourceRegistry | Python | agents,analytics,antigravity,claude-code,cli-tool,codex
+     Share and discover coding agent resources across your team. Self-hosted, Apache 2.0, works with Claude Code, Kiro, Cursor, Codex, Pi and more.
+334 |   4152 | 2026-12-29 | gadievron/raptor | Python | 
+     Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, 
+335 |   4130 | 2026-10-30 | Netw0rkNoob/VulnClaw | Python | ai,ai-agent,ai-tools,ctf,cybersecurity,openclaw
+     基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「信息收集 → 漏洞发现 → 漏洞利用 → 报告生成」全流程。
+336 |   4086 | 2026-12-10 | majidmanzarpour/threejs-game-skills | Python | 
+     Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, an
+337 |   4067 | 2026-11-15 | AlephAITech/WorkBuddyGuide | TypeScript | agent-skills,automation,codex,guide,llm,multi-agent
+     A practical, open-source guide to mastering WorkBuddy through real-world workflows.开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。
+338 |   4023 | 2026-12-29 | evalstate/fast-agent | Python | a2a,acp,agent,agent-framework,agent-skills,cli
+     Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support
+339 |   4020 | 2026-12-04 | HughYau/qiushi-skill | JavaScript | ai-agents,methodology,skills,workflow
+     Qiushi-Skill: Build agents that investigate first, focus on the main contradiction, validate in practice, and keep pushing until the work is actually 
+340 |   4004 | 2026-12-14 | AvdLee/SwiftUI-Agent-Skill | Python | 
+     Add expert SwiftUI Best Practices guidance to your AI coding tool (Agent Skills open format).
+341 |   3999 | 2026-12-24 | gnekt/My-Brain-Is-Full-Crew | Shell | adhd,agent-skills,ai-agents,antigravity,brain-dump,claude-code
+     Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meeti
+342 |   3994 | 2026-12-29 | samugit83/redamon | Python | agentic-ai,ai,ai-penetration-testing,ai-pentesting,autonomous-agents,bug-bounty
+     Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with hu
+343 |   3966 | 2026-11-16 | parcadei/Continuous-Claude-v3 | Python | agents,claude-code,claude-code-cli,claude-code-hooks,claude-code-mcp,claude-code-skills
+     Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with i
+344 |   3935 | 2026-12-10 | alchaincyf/huashu-motion | JavaScript | agent-skills,animation,claude-code,claude-code-skills,claude-skills,codex
+     让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
+345 |   3912 | 2026-12-24 | nanaism/yomiyasu | Python | agent-skills,ai-writing,antigravity,claude-code,codex,cursor
+     AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese
+346 |   3911 | 2026-12-27 | davepoon/buildwithclaude | Python | claude,claude-code,claude-code-commands,claude-skills,cli-tool,commands
+     A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and
+347 |   3896 | 2026-12-22 | foryourhealth111-pixel/Vibe-Skills | Python | agent-framework,agent-skills,agentic-coding,ai-agents,ai-scientist,ai-skills
+     Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.
+348 |   3889 | 2026-12-29 | runkids/skillshare | Go | agent-plugins,ai-agents,claude-code,cli,codex,cross-machine-sync
+     📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
+349 |   3880 | 2026-12-25 | 0xsline/OpenChatCut | TypeScript | agent-skills,agentic-ai,ai-agent,ai-video-editor,capcut,chatcut
+     Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion renderin
+350 |   3879 | 2026-12-25 | geekjourneyx/md2wechat-skill | Go | agent-cli,ai-agent,ai-writing,claude-code,claude-skills,cli
+     面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。
+351 |   3877 | 2026-12-09 | iart-ai/motion-skills | JavaScript | agent-skills,ai-agents,ai-animation,claude-code,claude-skills,codex
+     56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Re
+352 |   3875 | 2026-12-29 | aws/agent-toolkit-for-aws | Python | 
+     Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
+353 |   3870 | 2026-07-31 | FireRedTeam/FireRed-OpenStoryline | Python | agent,chatbot,langchain,mcp,skills,video
+     FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction
+354 |   3801 | 2026-12-28 | UnderleveledBuilder/awesome-short-drama-skills | HTML | agent-skills,ai-drama,ai-short-drama,awesome,awesome-list,claude-code
+     AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI shor
+355 |   3766 | 2026-09-12 | glitternetwork/pinme | TypeScript | ai-tools,claude-code-skill,claude-skills,deployment,deployment-tools,frontend
+     Deploy Your Frontend in a Single Command. Claude Code Skills supported.
+356 |   3711 | 2026-12-27 | wzyn20051216/solidworks-automation-skill | Python | agent-tools,ai-agent,autocad,cad,cad-automation,claude
+     Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.
+357 |   3621 | 2026-12-29 | Natively-AI-assistant/natively-cluely-ai-assistant | JavaScript | ai,ai-agent,ai-assistant,ai-tools,cheating,claude-code
+     Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API
+358 |   3535 | 2026-12-24 | DozenTwelve/Papermorph | JavaScript | ai-agents,ai-education,animation,claude,claude-code,claude-skills
+     An AI skill that turns books into animated, narrated, interactive web experiences
+359 |   3484 | 2026-10-14 | codeaashu/claude-code | TypeScript | aashuu,claude,claude-ai,claude-code,claude-code-leaked,claude-code-skill
+     Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, ex
+360 |   3452 | 2026-12-21 | taishi-i/awesome-ChatGPT-repositories | Python | agent,agent-skills,ai,awesome,awesome-list,chatgpt
+     A curated list of open source GitHub repositories related to ChatGPT, the OpenAI API, and Codex. Searchable via Claude Code  and Codex skills.
+361 |   3449 | 2026-12-05 | oil-oil/oil-motion | Python | agent-skill,agent-skills,ai-video,animation,claude-code,claude-skills
+     Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。
+362 |   3409 | 2026-12-28 | caru-ini/stack-diagram | TypeScript | agent-skills,architecture-diagram,claude-code,claude-skills,codex,diagram
+     Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
+363 |   3407 | 2026-12-28 | snyk/agent-scan | Python | agent,ai,mcp,modelcontextprotocol,security
+     Security scanner for AI agents, MCP servers and agent skills.
+364 |   3402 | 2026-12-28 | giancarloerra/SocratiCode | TypeScript | ai,ai-assistant,ast,claude,claude-code,code-graph
+     Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot depende
+365 |   3394 | 2026-10-02 | openags/paper-search-mcp | Python | ai-scientist,arxiv-papers,mcp-server,paper-search
+     MCP, CLI, Skills for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.
+366 |   3388 | 2026-12-28 | microsoft/skills | TypeScript | agent-skills,agents,azure,foundry,mcp,sdk
+     Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents
+367 |   3382 | 2026-12-24 | plugin87/ux-ui-agent-skills | JavaScript | accessibility,ai-agents,claude,claude-code,claude-skills,component-library
+     Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-fra
+368 |   3378 | 2026-08-24 | addyosmani/web-quality-skills | Shell | accessibility,agent-skills,claude-skills,core-web-vitals,lighthouse,skills
+     Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
+369 |   3320 | 2026-12-24 | signerlabs/ShipSwift | Swift | agent-skills,ai,animation,chart,claude-code,codex
+     Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules your coding
+370 |   3314 | 2026-12-28 | Aaryan1524/Visualize | HTML | 3d,agent-skill,agent-skills,algorithms,animation,claude-code
+     An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains i
+371 |   3011 | 2026-12-29 | jeremylongshore/tons-of-skills-marketplace | Python | agent-skills,ai,ai-agents,anthropic,automation,claude-code
+     Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com
+372 |   2996 | 2026-12-27 | rohitg00/pro-workflow | JavaScript | agent-orchestration,ai-agents,ai-coding,ai-workflow,claude,claude-code
+     Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent team
+373 |   2952 | 2026-12-29 | LearnPrompt/awesome-seedance | JavaScript | agent-skill,ai-video,ai-video-generation,awesome,awesome-list,bytedance
+     🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ ins
+374 |   2947 | 2026-12-24 | rohitg00/awesome-claude-code-toolkit | JavaScript | ai-agents,awesome-list,claude,claude-code,claude-code-hooks,claude-code-plugin
+     A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templa
+375 |   2930 | 2026-12-28 | Mahanaicoach/google-maps-scraper-kit | Python | agent-skills,b2b-leads,claude-code,claude-skills,codex-skills,email-extractor
+     Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Face
+376 |   2929 | 2026-12-29 | andrew-babo/muse4ai | TypeScript | agent-skills,ai-agents,ai-employees,ai-workforce,automation,cli
+     Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and o
+377 |   2802 | 2026-10-14 | Jakeschincariol/trader-skill | Python | 13f,claude,claude-skills,investing,stock-market
+     11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without you
+378 |   2794 | 2026-11-19 | EricJujianZou/rederive | Python | agent-skills,ai-generated-code,claude-code,claude-code-plugin,claude-skills,code-comprehension
+     Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo,
+379 |   2788 | 2026-12-29 | yctimlin/mcp_excalidraw | TypeScript | 
+     MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas
+380 |   2753 | 2026-12-12 | fengyiqicoder/awesome-fable-5.2 | - | ai-games,ai-generated,anthropic,awesome,awesome-list,browser-games
+     Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each wi
+381 |   2731 | 2026-12-29 | video-db/call.md | JavaScript | agentic-ai,agentic-workflow,ai,mcp,meeting,meeting-notes
+     Turn meetings into live agent loops. Record, transcribe, and analyze meetings with real-time AI intelligence — before, during, and after calls.
+382 |   2728 | 2026-12-15 | Illyism/seo-skills | - | agent-skills,ai-agents,ai-seo,antigravity,claude,claude-code
+     32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & back
+383 |   2687 | 2026-12-22 | romainsimon/paperasse | JavaScript | agent-skills,agentic-workflow,bureaucratie,claude,claude-code,claude-skills
+     🇫🇷  Skills pour agents IA spécialisés dans la bureaucratie française : Comptable, Notaire, ...
+384 |   2666 | 2026-12-28 | cbrock84/headcount | Markdown | agent-marketplace,chatgpt-plugin,chatgpt-skills,claude-code,claude-code-plugin,claude-plugin
+     An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that
+385 |   2646 | 2026-12-29 | sixtysevenlf/dsh-blender-plugin | Python | 3d-modeling,ai-agent,automation,blender,bpy,cycles
+     DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用
+386 |   2611 | 2026-12-23 | mankidev/antialgorithm | Python | agent-skills,claude-code,claude-code-plugin,claude-skills,codex,creative-writing
+     Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.
+387 |   2560 | 2026-12-10 | apify/agent-skills | JavaScript | actor,agent-skills,ai-agents,apify,mcp
+     Collection of Apify agent skills
+388 |   2486 | 2026-10-31 | andyhuo520/digital-human-koubo | TypeScript | 
+     AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill fo
+389 |   2482 | 2026-10-19 | DenisSergeevitch/agents-best-practices | - | agent-skill,agent-skills,agentic-workflows,agents,ai-agents,anthropic
+     Provider-neutral Agent Skill for Codex, Claude Code, and agentic harness design.
+390 |   2469 | 2026-12-01 | appeeky/aso-skills | MDX | app-store-analytics,app-store-connect,app-store-live,app-store-optimization,aso,marketing
+     AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claud
+391 |   2461 | 2026-12-22 | Jesseovo/last30days-skill-cn | Python | agent-skills,ai-agent,bilibili,chinese,claude-code,codex
+     给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。
+392 |   2072 | 2026-03-05 | xu-xiang/everything-claude-code-zh | JavaScript | ai-agents,anthropic,claude,claude-code,developer-tools,everything-claude-code
+     everything-claude-code 中文翻译项目：完整的 Claude Code 配置集合（agents, skills, hooks, commands, rules, MCPs）。源自 Anthropic 黑客松获胜者的实战配置，助力中文工程师高效理解与使用 Claude Code。
+393 |   1945 | 2026-07-14 | Prat011/awesome-llm-skills | Python | anthropic,awesome-list,awesome-lists,claude-code,claude-skills,claude-skills-creator
+     A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini
+394 |   1842 | 2026-12-02 | dacnay816y62-hub/cinema-dna-21x9x3 | HTML | agent-skills,ai-director,cinematic,cinematography,claude-code,codex
+     梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film 
+395 |   1662 | 2026-12-29 | brycewang-stanford/Awesome-Journal-Skills | Stata | academic-research,academic-writing,agent-skills,ai-agents,awesome-list,causal-inference
+     Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, iden
+396 |   1617 | 2026-08-27 | datawhalechina/agent-skills-with-anthropic | Python | 
+     本项目围绕吴恩达老师在DeepLearning.AI出品的agent-skills-with-anthropic系列课程，为学习者打造中文翻译与知识整理教程。项目提供课程内容翻译、知识点梳理和示例代码解读等内容，欢迎大家Star!
+397 |   1574 | 2026-12-15 | helloianneo/ian-handdrawn-ppt | - | ai-agent,chinese,codex-skill,handdrawn,image-generation,ppt
+     中文手绘技术 PPT 整页图像生成 Skill | 21:9 封面 + 16:9 正文配图 | PNG 输出
+398 |   1398 | 2026-10-14 | chubbyguan/chubbyskills | Python | agent-skills,ai-agents,bilibili,chinese,claude-code,douyin
+     把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content 
+399 |   1371 | 2026-12-29 | hashgraph-online/awesome-ai-plugins | Python | ai-assistant,ai-plugin,awesome,awesome-list,best-ai-plugins,best-antigravity-plugins
+     A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Gro
+400 |   1312 | 2026-12-29 | Raymondhou0917/speak-human-tw | Python | agent-skills,ai-writing,claude-code,codex,cursor,humanizer
+     「說人話」：繁體中文的去 AI 味改寫 skill。抓 38 種 AI 寫作痕跡，順手校正中國用語與半形標點，給 Claude Code / Codex / Cursor 用。
+401 |   1306 | 2026-04-23 | rohitg00/awesome-claude-design | - | ai-design,anthropic,awesome,awesome-list,claude-code,claude-design
+     Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes.
+402 |   1237 | 2026-12-19 | LifelongLazyLearner/qu-ai-wei | Python | ai-writing,chinese,humanizer,qu-ai-wei,simplified-chinese,writing
+     去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill
+403 |   1235 | 2026-08-28 | Tomsawyerhu/Chinese-WebNovel-Skill | Python | agent,claude-code,codex,design,modules,novel-writing
+     中文网文小说写作skill
+404 |   1117 | 2026-12-23 | maxbogo/awesome-ai-tools-for-ui | - | awesome,awesome-list,claude,codex,cursor,figma
+     Curated list of awesome AI tools to build beautiful UI/UX.
+405 |   1094 | 2026-12-28 | aicodedecode/awesome-muse-skills | Python | agent-skills,ai-agents,ai-agents-automation,ai-skills,awesome,awesome-list
+     3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity
+406 |   1044 | 2026-12-28 | taishi-i/awesome-japanese-nlp-resources | - | agent-skills,awesome,awesome-list,cc0,japanese,japanese-language
+     A curated list of resources for Japanese natural language processing (NLP): Python libraries, LLMs, dictionaries, corpora, and datasets. Includes Clau
+407 |   1035 | 2026-07-27 | new-silvermoon/awesome-android-agent-skills | - | 
+     A collection of standardized Agent Skills to teach GitHub Copilot, Claude, Gemini and Cursor about modern Android development (Kotlin, Jetpack Compose
+408 |    955 | 2026-12-28 | laolaoshiren/claude-code-skills-zh | Python | agent-skills,agents-md,ai-agent,ai-coding,awesome-claude-code,awesome-list
+     中文开发者首选 Claude Code / Codex / Cursor / Gemini CLI Skills 精选集：452+ 核验资源（含公众号/小红书/飞书/企微）+ 22 个一键安装原创中文技能
+409 |    947 | 2026-12-07 | dualface/ste-zh | - | 
+     Agent skill: 按 ASD-STE100 (Simplified Technical English) 原则用中文向用户汇报结果
+410 |    897 | 2026-09-13 | mizzlelover/gongwen-gbt9704-skill | JavaScript | ai-skill,ceb,chinese-official-document,claude-code,cross-platform,document-formatting
+     信息安全提醒：请勿上传企业禁止对外公开的文件；可在本地或企业内网部署大模型后使用。中文公文排版 Skill：按 GB/T 9704-2012 生成可编辑 DOCX。配套 CEB：https://github.com/mizzlelover/CEB
+411 |    694 | 2026-01-23 | vivy-yi/xiaohongshu-skills | - | 
+     139个完整的小红书运营技能 - Claude Code 技能插件系统。覆盖内容创作、账号运营、互动运营、数据分析、电商转化、平台规则、工具生态、营销推广、增长策略9大分类。
+412 |    688 | 2026-12-29 | JackyST0/awesome-agent-skills | JavaScript | agent-skills,ai,awesome,awesome-list,claude,copilot
+     🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具
+413 |    662 | 2026-08-04 | mikiarlo3/awesome-growth-hacking-skills | Shell | 
+     Find agentic growth hacking skills for Claude, ChatGPT, Manus | by enso.bot
+414 |    647 | 2026-12-21 | karanb192/awesome-claude-skills | - | agent-skills,ai,anthropic,anthropic-claude,artifical-intelligence,automation
+     🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git wor
+415 |    647 | 2026-12-02 | LeastBit/Claude_skills_zh-CN | Python | claude,skills,study,translate
+     Anthropics/skills中文学习版本 来自：https://github.com/anthropics/skills
+416 |    614 | 2026-12-28 | devcxl/mattpocock-skills-zh | JavaScript | ai-agent,chinese,prompt-engineering,skills,translation
+     Matt Pocock 技能集的中文翻译版 — 地道中文，原汁原味的技术术语。基于 mattpocock/skills 复刻。每日中午12点钟同步
+417 |    579 | 2026-12-29 | liyupi/awesome-vibe-coding-websites | - | agent-skills,ai,ai-website-builder,awesome,chatgpt,claude
+     Vibe coding library: 1010+ AI website templates, 160+ shadcn React & Tailwind UI components, 140+ 60fps motion & video effects & 80 free DESIGN.md des
+418 |    573 | 2026-07-03 | qdleader/Awesome-AI-Pedia | TypeScript | ai,ai-agents
+     🔥🔥🔥 A Comprehensive Collection of AI/ML Knowledge, Papers, Courses, and Tools. (AI 知识大全，包含skills、claude code、cursor工具和学习路径)
+419 |    562 | 2026-10-30 | Akillll-DuoHe/fy-code-animation | TypeScript | animation,chinese,code-animation,deepseek-harness,dsh-skill,motion-design
+     把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色表演、四案音乐与音效、检查返修。
+420 |    558 | 2026-10-13 | chuspeeism/dashi-animationstyle | HTML | 
+     把一段中文知识口播做成 7 种画风的讲解动画（Claude Code skill）：画面由 Claude 写 HTML/Canvas 代码逐帧画出，不用生图模型
+421 |    552 | 2026-09-03 | hi-nikola/hand-drawn-explainer-video-nikola | Python | chinese,codex-skill,explainer-video,hand-drawn-animation,whiteboard-animation
+     中文手绘知识讲解视频 Codex Skill：逐笔故事、双语义岛、让怪诞小黑动起来与程序动画
+422 |    551 | 2026-09-22 | tizzy916/humanities-writing-companion | Python | academic-writing,bilingual,claude-code,claude-skill,claude-skills,devil-advocate
+     End-to-end humanities writing assistant — an Agent Skill (open SKILL.md format). 11 modes from Socratic research-question sharpening through AI-use di
+423 |    545 | 2026-12-15 | helloianneo/awesome-claude-code-skills | - | ai-agents,awesome,awesome-list,claude,claude-code,cursor
+     Claude Code 最实用的 Skills / Agents / Plugins 精选合集 | 50+ 精选 | 按场景分类 | 带推荐等级 | 复制即装
+424 |    533 | 2026-07-12 | Gostyan/docx-skill-4-cn-paper | Python | 
+     中文论文常用排版格式Skills，适用于课程论文、数模竞赛、毕业论文等场景，让llm agent写word论文或者将.md转.docx时可调用
+425 |    498 | 2026-12-26 | cclank/lanshu-awesome-ai-video-kit | HTML | ai-video,awesome,awesome-list,claude,claude-code,claude-skills
+     做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论
+426 |    495 | 2026-12-28 | UnderleveledBuilder/awesome-social-media-skills | Python | agent-skills,awesome,awesome-list,claude-code,claude-skills,codex
+     自媒体运营 Skill（技能包）精选：小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布和数据，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent s
+427 |    488 | 2026-10-06 | menkesu/awesome-pm-skills | Python | ai,awesome-list,claude,cursor,lenny-rachitsky,pm-skills
+     Product management workflows grounded in Lenny's Podcast, for Claude Code, Codex, and Cursor.
+428 |    472 | 2026-06-18 | GresonKwan/JobOK | Python | 
+     Job OK: 面向中文求职者的证据驱动求职 Agent Skill，支持优势挖掘、岗位匹配、简历优化、面试训练和投递跟踪。
+429 |    461 | 2026-06-29 | peterfei/ai-agent-team | JavaScript | 24886,ai,ai-agents,claude-code,claude-code-skill,drawnotes
+     AI Agent Team-拥有24/7专业AI开发团队：产品经理、前端开发、后端开发、测试工程师、DevOps工程师、技术负责人。一键安装，支持中英文命令，大幅提升开发效率！
+430 |    460 | 2026-09-24 | leter/zh-tech-writing | - | agent-skills,chinese,claude-code,documentation,style-guide,technical-writing
+     写中文技术文档的 Agent Skill，基于阮一峰《中文技术文档的写作规范》：短句、平实、没有 AI 腔
+431 |    451 | 2026-04-14 | vtroisWhite/andrej-karpathy-skills | - | 
+     中文翻译: https://github.com/forrestchang/andrej-karpathy-skills
+432 |    442 | 2026-03-29 | jingtai123/Novel-Control-Station-Skill | PowerShell | 
+     非常强大的中文长篇小说创作技能（支持马拉松模式），使用项目控制机制，文档驱动、动态状态更新、图式回忆辅助，总结名家经验的超级小说创作技能！它是在把 AI 从“会生成故事”升级成“能统筹、能控盘、能维持、能跑完整本中文小说”的创作系统。
+433 |    441 | 2026-02-24 | redbaronyyyyy-eng/humanizer-zh-academic | - | 
+     🎓 降低中文学术写作 AIGC 检测率的 Claude Code Skill | Reduce AIGC detection rate for Chinese academic writing
+434 |    439 | 2026-12-29 | kael-odin/awesome-academic-research-skills | Python | academic-research,academic-writing,agent-skills,ai-agents,awesome-list,claude-code
+     面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库
+435 |    423 | 2026-11-24 | imraywang/rayskills | Python | 
+     Ray 制作的中文 AI Skills：写长文和口播稿、做封面和解说视频、存公众号和 X 草稿。支持 Claude Code、Codex、WorkBuddy。
+436 |    418 | 2026-08-10 | haiou-666/haiou-codex | - | 
+     海鸥 codeX 版 海鸥 codeX 版是一套面向 Codex 的本地增强配置包，通过自定义 AGENTS.md、模块化 Prompt 和专业 Skill，为 Codex 增加更直接的中文技术人格与安全研究工作流。
+437 |    402 | 2026-10-29 | Pluviobyte/claude-ban-clean | Python | 
+     中文优先的 Claude 本机安全清理 Skill：只读审计、备份校验、定向清理，保护对话历史与工具配置
+438 |    395 | 2026-12-14 | w95/awesome-claude-corporate-skills | Python | ai-agents,ai-skills,anthropic,awesome-list,business,claude
+     166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineerin
+439 |    389 | 2026-12-24 | Charliecl-Lau/HireReady | HTML | 
+     An AI agent skill for job seekers: benchmark your resume against documented peers, rewrite it from facts you confirm, and prepare applications you sub
+440 |    381 | 2026-12-29 | frankxai/awesome-motion-design-agent-skills | Python | agent-skills,ai-agents,animation,awesome,awesome-list,claude-code
+     Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude
+441 |    377 | 2026-08-10 | tommyjepsen/awesome-ux-skills | Shell | skills,ux
+     UX & AI Product designs skills for Claude, Codex etc.
+442 |    372 | 2026-10-02 | gnipbao/minimax-h3-video-reverse-skill | Python | 
+     MiniMax H3 视频反推 Skill：真实镜头、首帧与动态提示词、AUTO/T2VA/I2V/DUAL，附中文教程与验证工具。
+443 |    362 | 2026-12-15 | zarockfat/zgg-find-ecommerce-skills | HTML | 
+     张滚滚的电商 AI Skill 导航：按平台与需求发现开源技能，包含中文目录、可安装导航 Skill 和可视化网页。
+444 |    359 | 2026-12-23 | xiaomoBoy/pi-bluebook | JavaScript | agent-harness,agent-skills,ai-agent,chinese,coding-agent,context-engineering
+     Pi Coding Agent 中文学习蓝皮书：从安装与第一个可验收任务开始，逐步掌握 Session、Context、Skill、Extension、Subagent 与长期 Agent 工作流。
+445 |    357 | 2026-12-29 | naodeng/awesome-qa-skills | Python | agent-skills,ai-native-engineering,ai-native-sdlc,ai-testing,claude-code,cursor
+     Bilingual Agent Skills for software testing and QA workflows from requirements through release. Independently installable for Codex, Claude Code, Curs
+446 |    350 | 2026-12-28 | lingxling/awesome-skills-cn | Python | anthropic,antigravity,awesome-list,chinese,claude,claude-skills
+     热门Skills中文cn学习版+教程，提供7000+Skills，集成claude skills (18w+Star) | ui-ux-pro-max-skill (13w+Star)等10余个热门Skill项目
+447 |    336 | 2026-05-01 | fleurytian/awesome-claude-skills | Python | 
+     Claude Skills developed for brain-workers. Dev by Fleury, an Ex-McKinsey and now AI product manager. 小红书/RedNote@如宝｜AI&Anlalytics. Email me @fleurytia
+448 |    335 | 2026-12-28 | khang99kl/claude-skills-zh | Python | ai,claude-skills-zh,cli,open-source,python
+     claude skills 中文 — 中文 Claude Code / Codex / Cursor skills 合集
+449 |    333 | 2026-12-28 | The-Web-Scraping-Insider/awesome-web-scraping-skills | Python | agent-skills,ai-agents,awesome-list,claude,claude-code,scrapeops
+     A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily.
+450 |    320 | 2026-11-17 | hexiaofeier/hehe-industry-research-skill-pack | Python | agent-skills,company-research,financial-analysis,industry-analysis,industry-chain-map,industry-research
+     盒盒原创中文行业与企业研究技能包：1 个总入口协同 13 个专项 Skill，支持完整行业研究或企业研究、以及市场格局、市场规模、企业画像等独立专项模块。
+451 |    315 | 2026-11-19 | hikari0511/awesome-amazon-ec-skills | - | ai-agent,alibaba-1688,amazon,amazon-mcp,amazon-seller,awesome
+     亚马逊跨境电商场景下的 Claude / AI Agent Skills 合集（中文优先，聚焦 Amazon 出海 + 1688 供货上游）
+452 |    312 | 2026-12-29 | JSONbored/awesome-claude | TypeScript | agent-skills,ai-agents,ai-directory,ai-tools,anthropic,artificial-intelligence
+     HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guide
+453 |    307 | 2026-11-15 | AlephAITech/DoubaoWorkGuide | JavaScript | agent-skills,ai-agent,doubao,guide,multi-agent,workflow
+     豆包工作系统化中文实践指南：教程、真实任务、Skills、连接器、自动化与多 Agent 工作流。
+454 |    296 | 2026-12-27 | aronhy/marketing-skill-hub | Shell | 
+     海外营销 Agent Skills (EN + 中文) for Claude, Codex & Cursor: Meta / Google / TikTok ads, multi-angle ad copy, UGC video teardown, campaign reviews, cold em
+455 |    294 | 2026-10-25 | Hyacehila/humanizer-zh-next | Python | agent-skill,ai,chinese,claude,humanizer,writing
+     去除中文文本中 AI 写作痕迹的 Agent Skill（基于 blader/humanizer 与 op7418/humanizer-zh）
+456 |    293 | 2026-12-13 | liangdabiao/glm-image-skills | Python | skill,skills
+     深度复刻图片风格：给 GLM 等视觉大模型的两个看图 Skill：照片视觉身份证（一张图 → 16:9 可视化分析板）+ 图片风格蒸馏（参考图 → 可复用的中文提示词清单板 + 风格档案）。模型看图，脚本画板。
+457 |    288 | 2026-08-09 | seb1n/awesome-ai-agent-skills | Python | agent-skills,ai-agent-skills,ai-agents,awesome-list,claude-code,claude-code-skills
+     103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools.
+458 |    279 | 2026-12-14 | BlockRunAI/awesome-finance-mcp | - | ai-agents,awesome,awesome-list,blockchain,claude,crypto
+     A curated list of MCP servers for AI finance agents
+459 |    266 | 2026-12-29 | biTQ-m/awesome-antigravity-plugins | Python | agent-skills,agy,ai-agents,ai-coding,antigravity,antigravity-ide
+     🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (Englis
+460 |    266 | 2026-08-10 | Kianzzz/book-sales-video | Python | 
+     中文图书带货视频 Agent Skill：飞书取稿、书籍核验、配音、配图、双语字幕与 OpenChatCut 自动剪辑
+461 |    264 | 2026-03-18 | Yezery/aigc-down-skill | - | 
+     AIGC 一键降低，中文学术论文去 AIGC Skill.
+462 |    263 | 2026-12-25 | Mizoreww/awesome-agent-config | Python | 
+     Agent-guided configuration for Claude Code and Codex: shared skills, native plugins, independent instructions and memory, with one conversational setu
+463 |    256 | 2026-12-19 | BioTender-max/awesome-bio-agent-skills | Python | agent-skills,ai-agent,ai-agents,awesome,awesome-list,bioinformatics
+     A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analysis, clinical AI, and protein design.
+464 |    255 | 2026-06-25 | Lling0000/Vibe_coding_guide | JavaScript | agent-workflows,agentic-engineering,ai-agents,ai-assisted-development,ai-coding,bilingual
+     中文优先的 Vibe Coding / AI coding engineering workflow guide: specs, agents, worktrees, skills, CI, and review.
+465 |    253 | 2026-09-29 | tomwong001/qingsheng-skill | Shell | ai-coach,bumble,chat-assistant,chinese-ai,claude-code,claude-code-skill
+     情圣 · Claude Code 中文恋爱教练技能 · 微信/探探/Soul/Bumble/青藤之恋聊天截图分析 · 高情商回复生成 · 7阶段关系推进
+466 |    243 | 2026-03-25 | Fokkyp/claude-skills | - | 
+     自建的产品经理可用的 Claude skills 仓库，Skills 均已在商业环境下测试。竞品分析Skill、需求文档Skill ……
+467 |    242 | 2026-10-10 | houxin0010/distinctive-ai-design | Python | 
+     中文 Codex skill：通过创意探索、独立截图评审与减法精修，建立有辨识度的界面设计。
+468 |    239 | 2026-11-02 | ToseaAI/awesome-html-slide-skills | - | ai-agents,anthropic,awesome,awesome-list,claude,claude-code
+     A curated list of HTML slide generation skills and template libraries for Claude Code, Codex, Cursor, OpenClaw, and Hermes. 精选 HTML 演示文稿 Skill 与模板库。
+469 |    235 | 2026-09-05 | dacnay816y62-hub/fantasy-movie-poster-skill | Python | 
+     中文电影海报生成与设计指导 skill
+470 |    231 | 2026-12-26 | GetBindu/awesome-claude-code-and-skills | - | awesome,awesome-list,claude,claude-skills,claue-code
+     A collection of Claude Skills
+471 |    228 | 2026-07-29 | Ronnie2025/codex-ppt-skill | Python | 
+     面向中文 toB 商业汇报的 Codex PPT 生图、元素重组与 SVG 拆解工作流
+472 |    228 | 2026-05-27 | luoling8192/technical-writing | - | agent-skill,chinese,claude-code,codex,documentation,technical-writing
+     中文内部技术写作的 agent skill，约束设计文档 / 评审稿 / postmortem / 分享稿场景的语气、句法、结构
+473 |    226 | 2026-09-29 | xiuneng0-collab/- | - | 
+     中文核心期刊_skill
+474 |    218 | 2026-11-14 | yzfly/awesome-design-html | HTML | 
+     115 brand-themed HTML designs as a Claude Code skill (93 web + 22 iOS, incl. 20 China showcase). Install in one line, then talk: 'do a Linear-style pa
+475 |    216 | 2026-05-15 | theneoai/awesome-skills | JavaScript | agent,ai,ai-assistant,artificial-intelligence,awesome,awesome-list
+     🌟1000+ Expert AI Skills | CEO, Doctor, Engineer, Scientist & more | Transform AI into any professional | Powered by https://theneoai.github.io/skill-w
+476 |    207 | 2026-01-25 | wuwu119/lenny-pm-skills | - | 
+     Lenny PM Skills 产品经理技能库 - 86个产品管理技能，基于Lenny Rachitsky的洞察，中文翻译版
+477 |    196 | 2026-01-17 | littleben/awesomeAgentskills | JavaScript | agents,claude-code,skills
+     A curated collection of skills for Claude Code and other AI agents | 精选的 Claude Code 和其他 AI 智能体技能集合
+478 |    193 | 2026-03-16 | killvxk/pm-skills-zh | - | 
+     PM Skills Marketplace 简体中文版 - 65个产品经理技能和36个工作流，翻译自 https://github.com/phuryn/pm-skills/
+479 |    185 | 2026-09-13 | beautfulmt/PM-K12--skills | Python | 
+     产品经理从需求调研分析到 PRD、交互原型、功能验收与数据分析的完整工作流 Skill
+480 |    171 | 2026-07-17 | makoMakoGo/fish-claude | Python | agent,awesome,claude,claude-code,codex,gemini
+     Fish's custom settings and tools about claude code, codex, oh-my-pi etc 
+481 |    157 | 2026-12-29 | Chat2AnyLLM/awesome-claude-skills | Python | claude,claude-code,skills
+     A curated list of awesome claude skills
+482 |    154 | 2026-12-24 | taskade/awesome-vibe-coding | - | agentic-ai,ai-app-builder,ai-code-generation,ai-coding,ai-coding-tools,ai-ide
+     Awesome vibe coding: a curated list of tools and resources, with AI app builders, AI coding agents, AI code editors, Claude Code and Codex skills, and
+483 |    147 | 2026-12-28 | O0000-code/awesome-academic-skills | Python | academic,academic-skills,agent-skills,awesome,awesome-list,claude
+     An index of Claude and agent skills for academic work, from literature search to peer review. Organized by where each skill fits in the research lifec
+484 |    144 | 2026-09-22 | GoekeLab/awesome-genomic-skills | - | 
+     A curated list of awesome genomics and bioinformatics agentic skills, MCPs and benchmarks for Claude Code, Copilot, Codex, Cursor, Gemini CLI, etc
+485 |    140 | 2026-03-28 | ithiria894/awesome-claude-code-workflows | - | agents,awesome,awesome-list,claude-code,hooks,mcp
+     Curated workflow recipes that combine hooks, MCP servers, skills, agents, and CLAUDE.md to automate real Claude Code tasks
+486 |    140 | 2026-11-02 | linny006/trending-claude-skills | Python | ai-agents,ai-coding,ai-development,ai-tools,ai-workflow,anthropic
+     Auto-updated leaderboard of trending claude-skills and AI agent repos, refreshed every 15 minutes
+487 |    131 | 2026-12-29 | AIPMAndy/awesome-openclaw-skills-CN | - | agent-skills,ai,ai-agents,awesome,awesome-list,awesome-openclaw
+     OpenClaw Skills 中文精选：2,868 个社区 Skills 分类整理 + 国产模型接入指南（DeepSeek/Qwen/GLM/Moonshot）｜Awesome OpenClaw skills in Chinese ｜ 微信 AIPMAndy · 官网 https://metave
+488 |    130 | 2026-04-25 | subinium/awesome-claude-code | - | 
+     Curated list of tools, skills, plugins, and MCP servers for Claude Code
+489 |    130 | 2026-10-01 | kodustech/awesome-agent-skills | - | agent-framework,agent-skills,ai-agents,ai-skills,autonomous-agents,awesome-list
+     Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor.
+490 |    130 | 2026-12-28 | LinklyAI/awesome-ai-design-skills | - | agent-skills,ai-design,awesome,awesome-list,claude-code,claude-skills
+     Find design skills for Claude Code, Codex and Cursor. Try live demos before you install. 11 categories, updated weekly.
+491 |    119 | 2026-11-09 | Chat2AnyLLM/awesome-claude-plugins | Shell | claude,claude-code,marketplace,marketplaces,plugin,plugins
+     A curated list of awesome claude marketplaces and plugins
+492 |    117 | 2026-12-28 | adriannoes/awesome-agentic-ai | Jupyter Notebook | agentic-ai,ai,ai-agents,ai-coding,ai-tools,awesome-list
+     Agentic AI knowledge hub: 412 Cursor/Claude/Codex skills, 110 papers, 201 ML notebooks, 9 textbooks, 142 curated repos, 5,380 OpenClaw skills. Vendore
+493 |    111 | 2026-12-01 | ABLingss/awesome-agent-loops | HTML | 
+     A practical directory of agent loop skills, workflow automations, and cloud delivery recipes for DSH, Codex, Claude Code, and compatible agents.
+494 |    109 | 2026-12-29 | gongyu0918-debug/chinese-official-writing-skill | Python | agent-skill,docx,gb-t-9704,gongwen,official-document
+     中文公文、政务与职场办公材料全流程写作、审校与 GB/T 9704 国标 Word（.docx）排版。懂行文权责、去 AI 味、零编造（缺项标待补），纯本地离线运行。当用户需要按文种从零起草、散料/速记整稿、润色改实、控字压缩、发前审校核账、公开脱敏、生成红头或规范 Word（含信函、纪要、宽表、版
+495 |    108 | 2026-12-29 | konglong87/superPM | JavaScript | claude,claude-skills,hermes,hermes-skill,openclaw,openclaw-skill
+     专为产品经理设计的 AI工具 Skills技能，一键实现全生命周期的产品管理工作流。skills frame for superPM！
+496 |    107 | 2026-12-29 | michielhdoteth/awesome-ai-agent-tools | JavaScript | agent-orchestration,agent-workflows,ai-agents,ai-coding,automation,awesome
+     AI agent tools for coding assistants: skills, MCP servers, agent loops, subagents, hooks, plugins, and CLI tools. Machine-readable catalogs. Works wit
+497 |    106 | 2026-10-24 | gmh5225/awesome-skills | - | ai-agents,awesome,skills
+     A curated list of Agent Skills, resources, and tools for AI coding agents like Claude Code, Codex, Gemini CLI, GitHub Copilot, and more.
+498 |    100 | 2026-12-28 | SpaceZephyr/awesome-design-for-agents | JavaScript | ai-agents,awesome,awesome-list,claude-code,codex,cursor
+     818 tagged UI & motion design inspirations with bilingual breakdowns, 50 open-source Design Agent Skills, and 97 Design Engineering Tools for Claude C
+499 |     94 | 2026-12-29 | Sagargupta16/awesome-skills | Python | agent-skills,awesome,awesome-list,claude-code,codex,cursor
+     A curated, CI-checked list of Agent Skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI and Copilot
+500 |     94 | 2026-02-24 | ai-for-developers/awesome-claude | - | awesome,awesome-claude,awesome-claude-code,claude,claude-ai,claude-code
+     A curated list of awesome cloud computing resources, services, frameworks, and tools.
+501 |     91 | 2026-12-29 | study8677/architecture-copilot | Python | agents-md,ai-agents,ai-skill,chinese,claude-code,codex
+     🧭 给 Claude Code / Cursor / Codex 用的『架构副驾』skill —— 开新项目时用持续深度提问引导你在写代码前想清楚架构(产出架构图 / ADR / 演进路线)。知识源自 awesome-architecture。中英双语。
+502 |     86 | 2026-09-25 | momozi1996/awesome-chinese-folk-game | JavaScript | aigc,china,chinese,claude,claude-code,codex
+     Awesome Chinese folk game collection — Chinese folk-horror detective game. 9 playable cases, zero dependencies.
+503 |     83 | 2026-12-11 | yzfly/awesome-skills-zh | - | agent-skills,ai,anthropic,awesome,awesome-list,claude
+     🚀 精选 Claude Skills、Agent Skills、LLM Skills 及 AI 智能体开发资源列表（中文）。A curated list of awesome Claude / Agent / LLM Skills.
+504 |     83 | 2026-12-16 | zerakii12/awesome-ai-creative-skills | Python | 3d,ai,awesome,awesome-list,blender,claude
+     Creative AI skills, prompts and effects for video, images, motion graphics and 3D. 中英双语创意资料库 · Claude/Opus · Codex · DeepSeek
+505 |     81 | 2026-03-10 | ZeroLu/awesome-openclaw | - | ai,ai-assistant,automation,awesome-list,chatbot,chatgpt
+     A curated collection of OpenClaw tutorials, skills, and use cases. Learn how to build your personal AI assistant with 5400+ skills, multi-agent routin

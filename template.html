@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 技能库导航 · 小白也能装的 Agent Skills 合集</title>
+<meta name="description" content="面向中文用户的 AI Agent 技能库分类导航：按收藏数排序，提供中文名、一句话介绍、安装命令与小白安装教程。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%A9%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="AI 技能库导航 · 小白也能装的 Agent Skills 合集">
+<meta property="og:description" content="657 个近一年活跃的 AI Agent 技能，按 Star 排序，中文介绍、安装命令与小白教程。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4f46e5">
+<style>
+:root{
+  --bg:#f5f6fb; --card:#ffffff; --ink:#17181f; --sub:#5b6072; --faint:#8b90a3;
+  --line:#e8eaf3; --brand:#4f46e5; --brand-soft:#eef0ff; --brand2:#7c3aed;
+  --green:#059669; --green-soft:#e7f7f0; --amber:#b45309; --amber-soft:#fef3e2;
+  --red:#dc2626; --red-soft:#fdecec; --radius:16px; --shadow:0 6px 24px rgba(23,24,31,.06);
+  --shadow-hover:0 14px 34px rgba(79,70,229,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* 顶部 */
+header.top{position:sticky;top:0;z-index:50;background:rgba(245,246,251,.86);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line)}
+.top-inner{display:flex;align-items:center;gap:12px;height:60px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px;letter-spacing:.2px}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand2));
+  display:grid;place-items:center;color:#fff;font-size:16px}
+.top nav{margin-left:auto;display:flex;gap:18px;font-size:14px;color:var(--sub)}
+.top nav a:hover{color:var(--brand)}
+@media(max-width:720px){.top nav{display:none}}
+
+/* Hero */
+.hero{padding:54px 0 26px;background:
+  radial-gradient(900px 320px at 85% -60px,rgba(124,58,237,.14),transparent 60%),
+  radial-gradient(700px 300px at 8% -40px,rgba(79,70,229,.14),transparent 60%)}
+.hero h1{font-size:clamp(28px,4.4vw,44px);line-height:1.2;font-weight:800;letter-spacing:-.5px}
+.hero h1 .grad{background:linear-gradient(120deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin-top:14px;color:var(--sub);font-size:16px;max-width:760px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);min-width:118px}
+.stat b{display:block;font-size:22px;font-weight:800;color:var(--brand)}
+.stat span{font-size:12.5px;color:var(--faint)}
+.searchbox{margin-top:26px;position:relative;max-width:720px}
+.searchbox input{width:100%;height:54px;border:1px solid var(--line);border-radius:16px;background:var(--card);
+  padding:0 52px 0 50px;font-size:16px;box-shadow:var(--shadow);outline:none;transition:.15s}
+.searchbox input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.searchbox .ic{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--faint);font-size:18px}
+.searchbox .clear{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--faint);font-size:13px;padding:6px 10px;border-radius:8px}
+.searchbox .clear:hover{background:var(--line);color:var(--ink)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.btn-ghost{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 18px;border-radius:12px;
+  background:var(--card);border:1px solid var(--line);color:var(--brand);font-size:14px;font-weight:700;
+  box-shadow:var(--shadow);transition:.15s}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-1px)}
+.btn-primary{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 18px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-weight:700;font-size:14px;
+  box-shadow:0 8px 20px rgba(99,102,241,.28);transition:.15s;cursor:pointer;border:0}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(99,102,241,.36)}
+.btn-primary.active{outline:3px solid rgba(99,102,241,.25)}
+.hero-note{font-size:12.5px;color:var(--faint);margin-top:14px}
+
+/* 分类 */
+.cats{display:flex;flex-wrap:wrap;gap:9px;padding:18px 0 6px}
+.chip{white-space:nowrap;padding:8px 15px;border-radius:999px;background:var(--card);border:1px solid var(--line);
+  color:var(--sub);font-size:14px;font-weight:600;transition:.15s;cursor:pointer}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(79,70,229,.28)}
+.chip .n{opacity:.65;font-weight:500;margin-left:5px;font-size:12px}
+.chip.active .n{opacity:.85}
+
+/* 工具栏 */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 20px}
+.toolbar .spacer{flex:1}
+.sel{display:flex;align-items:center;gap:7px;font-size:13.5px;color:var(--sub)}
+.sel select{height:38px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 10px;
+  color:var(--ink);font-size:13.5px;outline:none;cursor:pointer}
+.toggle{display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;border:1px solid var(--line);
+  border-radius:10px;background:var(--card);font-size:13.5px;color:var(--sub);cursor:pointer;user-select:none}
+.toggle.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700}
+.toggle .dot{width:16px;height:16px;border-radius:50%;border:2px solid #c3c7d6;position:relative}
+.toggle.on .dot{border-color:var(--brand)}
+.toggle.on .dot::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--brand)}
+.result-count{font-size:13px;color:var(--faint);width:100%;margin-top:2px}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+  display:flex;flex-direction:column;gap:11px;box-shadow:var(--shadow);transition:.18s;position:relative}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:#d6d9f0}
+.card.picked{border-color:#c7c9f5;border-left:3px solid var(--brand)}
+.card.picked .title h3{color:#241f6b}
+.card-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.title h3{font-size:16.5px;font-weight:800;line-height:1.35;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.pick-badge{font-size:11px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand2));
+  padding:2px 8px;border-radius:999px;white-space:nowrap}
+.repo{display:inline-block;margin-top:3px;font-size:12.5px;color:var(--brand);word-break:break-all}
+.repo:hover{text-decoration:underline}
+.stars{flex-shrink:0;text-align:right;font-size:13px;font-weight:700;color:var(--amber);white-space:nowrap}
+.stars small{display:block;color:var(--faint);font-weight:500;font-size:11.5px;margin-top:2px}
+.desc{font-size:13.8px;color:#3c4052;line-height:1.6}
+.desc .en{color:var(--faint);font-size:12.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11.5px;color:var(--brand);background:var(--brand-soft);padding:3px 9px;border-radius:999px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--faint)}
+.meta span{display:inline-flex;align-items:center;gap:4px}
+.install{border:1px solid var(--line);border-radius:12px;background:#fafbfe;padding:10px 11px}
+.install-bar{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.itype{font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.itype.generic{background:var(--amber-soft);color:var(--amber)}
+.isrc{font-size:11.5px;color:var(--faint)}
+.cmd{display:flex;align-items:center;gap:8px;background:#10131f;border-radius:9px;padding:9px 10px}
+.cmd code{flex:1;color:#d7dcef;font-size:12px;line-height:1.5;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.copy{flex-shrink:0;font-size:12px;color:#cdd3ea;border:1px solid #2c3147;border-radius:7px;padding:5px 10px;transition:.15s}
+.copy:hover{background:#232842;color:#fff}
+.copy.done{background:var(--green);border-color:var(--green);color:#fff}
+.note{font-size:12.8px;color:#6b5410;background:var(--amber-soft);border-radius:10px;padding:9px 11px;line-height:1.55}
+.note b{color:var(--amber)}
+.card-foot{display:flex;gap:16px;margin-top:auto;padding-top:4px;font-size:13px}
+.card-foot a{color:var(--brand);font-weight:600}
+.card-foot a:hover{text-decoration:underline}
+.archived{font-size:11px;color:var(--red);background:var(--red-soft);padding:2px 8px;border-radius:999px;font-weight:700}
+.kbadge{font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:#eef0f6;color:#5b6072}
+.kbadge.k-skill{background:var(--green-soft);color:var(--green)}
+.kbadge.k-market{background:var(--brand-soft);color:var(--brand)}
+.kbadge.k-tool{background:#eef0f6;color:#5b6072}
+.kbadge.k-guide{background:var(--amber-soft);color:var(--amber)}
+.ncmd{background:#f1f3f9!important;color:var(--sub)!important;font-size:12.5px;border-radius:9px;padding:10px 12px;line-height:1.5}
+
+.empty{text-align:center;padding:70px 20px;color:var(--faint)}
+.empty .big{font-size:44px;margin-bottom:10px}
+.empty button{margin-top:16px;color:var(--brand);font-weight:700;border:1px solid var(--brand);padding:9px 20px;border-radius:10px}
+
+.loadmore{text-align:center;margin:30px 0 10px}
+.loadmore button{background:var(--card);border:1px solid var(--line);color:var(--brand);font-weight:700;
+  padding:11px 34px;border-radius:12px;box-shadow:var(--shadow);font-size:14px}
+.loadmore button:hover{border-color:var(--brand)}
+
+/* 指南 */
+.section{margin:56px 0 10px}
+.section h2{font-size:24px;font-weight:800;letter-spacing:-.3px}
+.section .sub{color:var(--sub);margin-top:6px;font-size:14.5px}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:22px}
+.gstep{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.gstep .no{width:30px;height:30px;border-radius:9px;background:var(--brand-soft);color:var(--brand);font-weight:800;
+  display:grid;place-items:center;margin-bottom:12px}
+.gstep h3{font-size:16px;margin-bottom:8px}
+.gstep p{font-size:13.8px;color:var(--sub)}
+.gstep pre{margin-top:12px;background:#10131f;color:#d7dcef;border-radius:10px;padding:12px 13px;overflow-x:auto;
+  font-size:12.5px;line-height:1.6;font-family:ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-all}
+.gstep .os{font-size:12px;color:var(--faint);margin-top:8px}
+details.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-top:12px;box-shadow:var(--shadow)}
+details.faq summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.faq summary::after{content:"+";color:var(--brand);font-size:20px;font-weight:400}
+details.faq[open] summary::after{content:"−"}
+details.faq .body{padding:0 0 18px;color:var(--sub);font-size:14px}
+.safe{margin-top:22px;background:var(--red-soft);border:1px solid #f3c9c9;border-radius:14px;padding:18px 20px}
+.safe h3{color:var(--red);font-size:15.5px;margin-bottom:8px}
+.safe ul{margin-left:18px;color:#7a3030;font-size:13.8px;line-height:1.9}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.trust .t{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.trust .t b{display:block;margin-bottom:5px;font-size:14.5px}
+.trust .t span{font-size:13px;color:var(--sub)}
+
+footer{margin-top:60px;border-top:1px solid var(--line);padding:30px 0 50px;color:var(--faint);font-size:12.5px;line-height:1.9}
+footer a{color:var(--brand)}
+.totop{position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:18px;box-shadow:0 8px 22px rgba(79,70,229,.4);opacity:0;pointer-events:none;transition:.2s;z-index:60}
+.totop.show{opacity:1;pointer-events:auto}
+@media(max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .hero{padding:38px 0 18px}
+  .stat{min-width:calc(50% - 6px);flex:1}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="logo"><span class="mark">🧩</span>AI 技能库导航</div>
+    <nav>
+      <a href="#catalog">技能清单</a>
+      <a href="#install">安装教程</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>给小白的 <span class="grad">AI Agent 技能库</span> 分类导航</h1>
+    <p class="lead">把 GitHub 近一年仍在更新的热门技能整理成中文清单：107 个精选技能配中文名、一句话用途和安装备注，其余优先展示仓库自带的中文说明；每条标注类型、收藏数与安装方式，默认按 Star 排序，先看精选、再按分类找。</p>
+    <div class="stats" id="stats"></div>
+    <div class="searchbox">
+      <span class="ic">🔍</span>
+      <input id="q" type="text" aria-label="搜索技能" placeholder="搜技能名 / 中文用途 / 标签，例如：小红书、简历、PPT、社群、代码审查…" autocomplete="off">
+      <button class="clear" id="clearQ" style="display:none">清除</button>
+    </div>
+    <div class="hero-actions">
+      <button class="btn-primary" id="quickPicked" type="button">🟢 新手先看中文精选（107）</button>
+      <a class="btn-ghost" href="#install">📖 第一次用？3 步安装指南</a>
+      <a class="btn-ghost" href="#faq">❓ 常见问题</a>
+    </div>
+    <p class="hero-note">数据抓取于 2026-12-29，按 GitHub 收藏数（Star）排序；Star、更新时间与安装命令以仓库实时页面为准。</p>
+  </div>
+</section>
+
+<main class="wrap" id="catalog">
+  <div class="cats" id="cats"></div>
+  <div class="toolbar">
+    <label class="sel">排序
+      <select id="sort">
+        <option value="stars">收藏数（高到低）</option>
+        <option value="updated">最近更新</option>
+        <option value="name">名称 A–Z</option>
+      </select>
+    </label>
+    <label class="sel">安装方式
+      <select id="itype"><option value="">全部方式</option></select>
+    </label>
+    <label class="sel">类型
+      <select id="kind">
+        <option value="">全部类型</option>
+        <option value="单个技能">单个技能</option>
+        <option value="合集/市场">合集 / 市场</option>
+        <option value="工具/平台">工具 / 平台</option>
+        <option value="教程/资源">教程 / 资源</option>
+      </select>
+    </label>
+    <button class="toggle" id="onlyPicked"><span class="dot"></span>只看人工精选</button>
+    <div class="spacer"></div>
+    <div class="result-count" id="count"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">
+    <div class="big">🫥</div>
+    <p>没有找到匹配的技能，换个关键词或清除筛选试试。</p>
+    <button id="reset">重置全部筛选</button>
+  </div>
+  <div class="loadmore" id="loadMoreWrap" style="display:none">
+    <button id="loadMore">加载更多</button>
+  </div>
+</main>
+
+<section class="wrap section" id="install">
+  <h2>小白安装教程：三种方式</h2>
+  <p class="sub">技能（Skill）主要给 Claude Code、Codex、Cursor 等 AI 编程助手使用。不同工具的安装目录和命令略有差异，<b>最稳妥的是先看仓库 README</b>。下面是通用做法。</p>
+  <div class="guide-grid">
+    <div class="gstep">
+      <div class="no">1</div>
+      <h3>插件市场（最推荐）</h3>
+      <p>在 Claude Code 对话里输入下面命令，把作者的技能市场加进来，再安装具体技能。</p>
+      <pre>/plugin marketplace add 作者/仓库名
+/plugin install 技能名</pre>
+      <p class="os">适合带“插件市场 / Marketplace”的合集类仓库。</p>
+    </div>
+    <div class="gstep">
+      <div class="no">2</div>
+      <h3>npx 一键安装</h3>
+      <p>如果 README 给的是 npx 命令，需要先装好 Node.js，然后在终端运行：</p>
+      <pre>npx skills add 作者/仓库名</pre>
+      <p class="os">部分技能支持指定目标工具，按 README 加参数即可。</p>
+    </div>
+    <div class="gstep">
+      <div class="no">3</div>
+      <h3>手动克隆到技能目录</h3>
+      <p>没有一键命令时，把仓库下载到本地技能文件夹。</p>
+      <pre># macOS / Linux
+git clone https://github.com/作者/仓库名.git ~/.claude/skills/仓库名
+
+# Windows（PowerShell）
+git clone https://github.com/作者/仓库名.git "$env:USERPROFILE\.claude\skills\仓库名"</pre>
+      <p class="os">克隆后文件夹名默认就是仓库名，一般不用改；Codex、Cursor 等工具的目录可能不同，请以对应文档为准。</p>
+    </div>
+  </div>
+
+  <div class="trust">
+    <div class="t"><b>⭐ 看收藏数</b><span>Star 越多通常越多人验证，但要结合下面几项一起判断。</span></div>
+    <div class="t"><b>🕒 看最近更新</b><span>长期不更新、Issue 没人回的，可能已不兼容新版工具。</span></div>
+    <div class="t"><b>📄 看 README 与许可证</b><span>确认安装步骤、依赖、是否允许商用，以及是否有明确说明。</span></div>
+    <div class="t"><b>🧪 先小范围试用</b><span>先在测试项目里跑通，再用于重要工作，别一上来授权全部权限。</span></div>
+  </div>
+
+  <div class="safe">
+    <h3>⚠️ 安全提醒（务必看）</h3>
+    <ul>
+      <li>技能本质是一段会被 AI 执行的指令和脚本，可能读取本地文件、运行命令、联网，<b>只安装你信任的来源</b>。</li>
+      <li>安装前先读 README，留意是否要求输入密钥、登录账号、开放目录或执行远程脚本（curl | bash）。</li>
+      <li>不要在含敏感数据、密钥、生产环境的目录里直接运行来源不明的技能。</li>
+      <li>本页面仅做信息整理，不代表对任何第三方仓库的背书；使用风险由使用者自行承担。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap section" id="faq">
+  <h2>常见问题</h2>
+  <details class="faq" open>
+    <summary>什么是 Agent Skill（技能）？</summary>
+    <div class="body">可以理解为给 AI 助手的“专业操作手册 + 配套脚本”。装上后，AI 会在遇到对应任务时按这套方法和工具执行，比如写简历、做 PPT、分析数据、跑代码审查，而不是每次都从零摸索。</div>
+  </details>
+  <details class="faq">
+    <summary>装完怎么用？</summary>
+    <div class="body">多数技能安装后会在新会话里自动生效，也可以用斜杠命令（如 /技能名）手动触发，或直接用自然语言描述任务，让 AI 自动调用。具体触发方式以该仓库 README 为准。</div>
+  </details>
+  <details class="faq">
+    <summary>命令报错、装不上怎么办？</summary>
+    <div class="body">先确认是否装了 Git / Node.js、网络能否访问 GitHub；再复制 README 里的原始命令，不要自行改路径。仍失败时，到仓库 Issues 里搜索报错信息，或把报错贴给 AI 助手排查。</div>
+  </details>
+  <details class="faq">
+    <summary>为什么有些简介是英文？</summary>
+    <div class="body">中文简介来自人工精选或仓库自带中文说明；未人工翻译的仓库保留英文原描述，避免翻译失真。你可以直接把英文简介丢给 AI 翻译。</div>
+  </details>
+  <details class="faq">
+    <summary>数据多久更新一次？</summary>
+    <div class="body">本页数据抓取于 2026-12-29，基于 GitHub 公开搜索的多组关键词，并筛选近一年仍有推送的仓库。Star 数、更新时间、安装命令都可能随时间变化，最终以 GitHub 仓库实时页面为准。</div>
+  </details>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>数据来源：GitHub 公开搜索 API（抓取于 2026-12-29）。本清单为关键词检索结果，并非 GitHub 全量仓库；“近一年活跃”按最近推送时间筛选。</p>
+    <p>页面仅作学习与导航用途，仓库版权与许可证归原作者所有。建议通过 GitHub 官方页面核对最新信息后再安装。</p>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+const CATALOG = __CATALOG_JSON__;
+const PAGE = 48;
+const CAT_ORDER = ["guide","product","content","office","design","data","career","dev"];
+const CAT_ICON = {guide:"🧭",product:"📈",content:"✍️",office:"⚙️",design:"🎨",data:"📊",career:"💼",dev:"💻"};
+const TYPE_LABEL = {
+  "npx 一键":"npx 一键安装",
+  "插件市场":"插件市场添加",
+  "手动克隆":"手动克隆下载",
+  "脚本安装":"一键脚本安装",
+  "Python 包":"Python 包（pip）",
+  "Node 包":"Node 包（npm）",
+  "Homebrew":"Homebrew（Mac）",
+  "查看 README":"查看 README"
+};
+const LICENSE_TIP = {
+  "MIT":"MIT 许可：可免费使用、修改、商用，只需保留原作者版权声明。",
+  "Apache-2.0":"Apache 2.0 许可：可自由使用与商用，含专利授权，需保留声明和修改说明。",
+  "GPL-3.0":"GPL v3：开源传染协议，修改后的版本也必须以相同协议开源。",
+  "AGPL-3.0":"AGPL v3：即使只通过网络提供服务，也需要公开源码。",
+  "CC0-1.0":"CC0：放弃版权、进入公有领域，可任意使用。",
+  "CC-BY-4.0":"CC BY：署名后可自由使用、修改和商用。",
+  "NOASSERTION":"未明确标注许可证，使用前请查看仓库的 LICENSE 文件。",
+  "无":"未声明许可证，默认保留全部权利，商用或二次分发前请先联系作者确认。"
+};
+
+let state = {cat:"all", q:"", sort:"stars", itype:"", kind:"", onlyPicked:false, shown:PAGE};
+
+const $ = s => document.querySelector(s);
+const fmtStar = n => n>=10000 ? (n/10000).toFixed(1).replace(/\.0$/,"")+"w" : n.toLocaleString();
+const fmtDate = d => d ? d : "—";
+function timeAgo(dateStr){
+  if(!dateStr) return "";
+  const d = new Date(dateStr+"T00:00:00"), now = new Date();
+  const days = Math.max(0, Math.round((now-d)/86400000));
+  if(days<30) return days+" 天前更新";
+  if(days<365) return Math.floor(days/30)+" 个月前更新";
+  return Math.floor(days/365)+" 年前更新";
+}
+function esc(s){return (s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+
+function renderStats(){
+  const items = CATALOG.items;
+  const total = items.length, picked = CATALOG.curated_count;
+  const withCmd = items.filter(i=>i.install).length;
+  const cnCount = items.filter(i=>i.desc_cn).length;
+  const cats = Object.keys(CATALOG.cats).length;
+  $("#stats").innerHTML = [
+    [total,"收录仓库"],[picked,"人工精选"],[withCmd,"可复制命令"],[cnCount,"中文简介"],[cats,"分类"]
+  ].map(([a,b])=>`<div class="stat"><b>${a}</b><span>${b}</span></div>`).join("");
+}
+
+function renderCats(){
+  const counts = {};
+  CATALOG.items.forEach(i=>counts[i.cat]=(counts[i.cat]||0)+1);
+  const order = CAT_ORDER.filter(c=>CATALOG.cats[c]);
+  let html = `<button class="chip ${state.cat==="all"?"active":""}" data-cat="all">全部<span class="n">${CATALOG.items.length}</span></button>`;
+  html += order.map(c=>`<button class="chip ${state.cat===c?"active":""}" data-cat="${c}">${CAT_ICON[c]||""} ${CATALOG.cats[c]}<span class="n">${counts[c]||0}</span></button>`).join("");
+  $("#cats").innerHTML = html;
+  $("#cats").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{state.cat=b.dataset.cat;state.shown=PAGE;renderCats();render();});
+}
+
+function renderItypes(){
+  const types = [...new Set(CATALOG.items.map(i=>i.install_type))]
+    .filter(t=>t && t!=="查看 README").sort();
+  $("#itype").innerHTML = `<option value="">全部方式</option>`
+    + `<option value="__cmd__">有可复制命令</option>`
+    + `<option value="__none__">无一键命令（需看说明）</option>`
+    + types.map(t=>`<option value="${esc(t)}">${esc(TYPE_LABEL[t]||t)}</option>`).join("");
+}
+
+function filtered(){
+  const q = state.q.trim().toLowerCase();
+  let list = CATALOG.items.filter(i=>{
+    if(state.cat!=="all" && i.cat!==state.cat) return false;
+    if(state.onlyPicked && !i.curated) return false;
+    if(state.itype==="__cmd__" && !i.install) return false;
+    if(state.itype==="__none__" && i.install) return false;
+    if(state.itype && !state.itype.startsWith("__") && i.install_type!==state.itype) return false;
+    if(state.kind && i.kind!==state.kind) return false;
+    if(q){
+      const hay = [i.repo,i.cn,i.desc,i.desc_cn,(i.tags||[]).join(" "),i.note,i.install_type].join(" ").toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  const sorters = {
+    stars:(a,b)=>b.stars-a.stars,
+    updated:(a,b)=>(b.updated||"").localeCompare(a.updated||""),
+    name:(a,b)=>a.repo.localeCompare(b.repo)
+  };
+  list.sort(sorters[state.sort]);
+  return list;
+}
+
+function cardHTML(i){
+  const title = i.cn ? esc(i.cn) : esc(i.repo.split("/").pop());
+  const desc = i.desc_cn ? esc(i.desc_cn) : (i.desc?`<span class="en">${esc(i.desc)}</span>`:"暂无简介");
+  const tags = (i.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("");
+  const generic = i.install_source==="generic";
+  const kindCls = {"单个技能":"k-skill","合集/市场":"k-market","工具/平台":"k-tool","教程/资源":"k-guide"}[i.kind]||"k-tool";
+  const kindBadge = `<span class="kbadge ${kindCls}" title="类型：这是可直接安装的技能、技能合集/市场，还是独立工具或教程">${esc(i.kind)}</span>`;
+  const note = i.note ? `<div class="note"><b>💡 小白备注：</b>${esc(i.note)}</div>` : "";
+  const arch = i.archived ? `<span class="archived">已归档</span>` : "";
+  const readme = i.url.replace(/\/$/, "")+"/#readme";
+  const noCmdText = {
+    "单个技能":"未自动提取到一键安装命令。可先看 README 确认安装方式，或按下方“手动克隆”方式安装。",
+    "合集/市场":"这是技能合集 / 市场，具体添加与安装命令以 README 为准（通常使用 /plugin marketplace add）。",
+    "工具/平台":"这是独立工具 / 平台，不是可直接克隆的技能，请按官方文档安装与配置。",
+    "教程/资源":"这是教程 / 资源清单，不是可安装的技能，适合先阅读学习。"
+  }[i.kind] || "未提取到安装命令，请查看仓库 README。";
+  return `<article class="card ${i.curated?"picked":""}">
+    <div class="card-head">
+      <div class="title">
+        <h3>${title} ${i.curated?'<span class="pick-badge">精选</span>':""} ${arch}</h3>
+        <a class="repo" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.repo)}</a>
+      </div>
+      <div class="stars">⭐ ${fmtStar(i.stars)}<small>🍴 ${fmtStar(i.forks)} 复刻</small></div>
+    </div>
+    <p class="desc">${desc}</p>
+    ${tags?`<div class="tags">${tags}</div>`:""}
+    <div class="meta">
+      ${kindBadge}
+      <span title="最近一次更新时间">🕒 ${esc(timeAgo(i.updated))||"更新时间未知"}</span>
+      ${i.lang?`<span title="主要开发语言">💻 ${esc(i.lang)}</span>`:""}
+      ${i.license?`<span title="${esc(LICENSE_TIP[i.license]||("开源许可证："+i.license))}">📄 ${esc(i.license)}</span>`:""}
+      <span title="用途分类：按你要做的事归类">📂 ${esc(CATALOG.cats[i.cat]||i.cat)}</span>
+    </div>
+    ${i.install ? `
+    <div class="install">
+      <div class="install-bar">
+        <span class="itype ${generic?"generic":""}">${esc(TYPE_LABEL[i.install_type]||i.install_type)}</span>
+        <span class="isrc">${generic?"通用安装命令，具体以 README 为准":"README 中提取的命令"}</span>
+      </div>
+      <div class="cmd">
+        <code>${esc(i.install)}</code>
+        <button class="copy" data-cmd="${esc(i.install)}">复制</button>
+      </div>
+    </div>` : `
+    <div class="install">
+      <div class="ncmd">${esc(noCmdText)}</div>
+    </div>`}
+    ${note}
+    <div class="card-foot">
+      <a href="${esc(i.url)}" target="_blank" rel="noopener">查看 GitHub 仓库 ↗</a>
+      <a href="${esc(readme)}" target="_blank" rel="noopener">安装说明（README）↗</a>
+    </div>
+  </article>`;
+}
+
+function render(){
+  const list = filtered();
+  $("#count").textContent = `共 ${list.length} 个技能${state.onlyPicked?"（仅精选）":""}${state.q?` · 搜索“${state.q}”`:""}`;
+  const show = list.slice(0,state.shown);
+  $("#grid").innerHTML = show.map(cardHTML).join("");
+  $("#empty").style.display = list.length? "none":"block";
+  $("#loadMoreWrap").style.display = list.length>state.shown? "block":"none";
+  document.querySelectorAll(".copy").forEach(b=>b.onclick=async()=>{
+    const txt=b.dataset.cmd;
+    try{await navigator.clipboard.writeText(txt);}
+    catch(e){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();}
+    const old=b.textContent;b.textContent="已复制 ✓";b.classList.add("done");
+    setTimeout(()=>{b.textContent=old;b.classList.remove("done");},1500);
+  });
+}
+
+let t;
+$("#q").addEventListener("input",e=>{
+  clearTimeout(t);
+  t=setTimeout(()=>{state.q=e.target.value;state.shown=PAGE;$("#clearQ").style.display=state.q?"block":"none";render();},160);
+});
+$("#clearQ").onclick=()=>{$("#q").value="";state.q="";$("#clearQ").style.display="none";state.shown=PAGE;render();};
+$("#sort").onchange=e=>{state.sort=e.target.value;render();};
+$("#itype").onchange=e=>{state.itype=e.target.value;state.shown=PAGE;render();};
+$("#kind").onchange=e=>{state.kind=e.target.value;state.shown=PAGE;render();};
+function syncQuick(){const b=$("#quickPicked");if(b)b.classList.toggle("active",state.onlyPicked);}
+$("#onlyPicked").onclick=()=>{state.onlyPicked=!state.onlyPicked;$("#onlyPicked").classList.toggle("on",state.onlyPicked);state.shown=PAGE;render();syncQuick();};
+$("#quickPicked").onclick=()=>{state.onlyPicked=true;$("#onlyPicked").classList.add("on");state.shown=PAGE;render();syncQuick();document.getElementById("grid").scrollIntoView({behavior:"smooth",block:"start"});};
+$("#loadMore").onclick=()=>{state.shown+=PAGE;render();};
+$("#reset").onclick=()=>{
+  state={cat:"all",q:"",sort:"stars",itype:"",kind:"",onlyPicked:false,shown:PAGE};
+  $("#q").value="";$("#clearQ").style.display="none";$("#sort").value="stars";$("#itype").value="";$("#kind").value="";
+  $("#onlyPicked").classList.remove("on");renderCats();render();syncQuick();
+};
+window.addEventListener("scroll",()=>{$("#toTop").classList.toggle("show",window.scrollY>500);});
+$("#toTop").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+
+renderStats();renderCats();renderItypes();render();
+</script>
+</body>
+</html>

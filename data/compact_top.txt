@@ -1,0 +1,140 @@
+1|514824|2026-12-29|morluto/rea|Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native b
+2|331347|2026-12-29|affaan-m/ECC|The agent harness performance optimization system. Skills, instincts, memory, security, and res
+3|277097|2026-12-29|NousResearch/hermes-agent|The agent that grows with you
+4|243780|2026-04-20|multica-ai/andrej-karpathy-skills|A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observa
+5|221590|2026-12-29|stablyai/orca|Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Code
+6|221493|2026-12-14|DietrichGebert/ponytail|Makes your AI agent think like the laziest senior dev in the room. The best code is the code yo
+7|213319|2026-12-22|anthropics/skills|Public repository for Agent Skills
+8|175260|2026-12-29|nextlevelbuilder/ui-ux-pro-max-skill|An AI skill that provides design intelligence for building professional UI/UX across multiple p
+9|166176|2026-12-28|Graphify-Labs/graphify|Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge gr
+10|164880|2026-12-29|farion1231/cc-switch|A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness
+11|163920|2026-12-29|langgenius/dify|Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborativ
+12|160028|2026-12-28|Snailclimb/JavaGuide|从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。
+13|149865|2026-12-28|Shubhamsaboo/awesome-llm-apps|100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+14|146312|2026-12-29|garrytan/gstack|Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that car
+15|134797|2026-12-28|Leonxlnx/taste-skill|Agent skills that give coding agents taste: art direction, reference images and a browser check
+16|132410|2026-12-29|pbakaus/impeccable|The design vocabulary for your coding agent. Steer with polish and bolder, review with critique
+17|129413|2026-12-28|Panniantong/Agent-Reach|Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, Git
+18|129330|2026-12-28|JuliusBrussee/caveman|why use many token when few token do trick. Skill + local proxy for coding agents: shorter answ
+19|127302|2026-12-23|addyosmani/agent-skills|Production-grade engineering skills for AI coding agents.
+20|125117|2026-12-29|paperclipai/paperclip|The open-source app everyone uses to manage agents at work
+21|124487|2026-12-29|thedotmack/claude-mem|Persistent Context Across Sessions for Every Agent –  Captures everything your agent does durin
+22|116127|2026-12-29|pingdotgg/t3code|The best way to control Claude Code, Codex and more from any computer or phone
+23|115959|2026-12-29|heygen-com/hyperframes|Open-source AI video editor: edit your footage, create and remake any video with Claude Code, C
+24|115186|2026-12-29|tt-a1i/archify|Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram typ
+25|113938|2026-12-29|nexu-io/open-design|The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, pr
+26|110755|2026-12-29|ruvnet/RuView|π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitorin
+27|98172|2026-12-27|KnowifyLab/Understand-Anything|Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you 
+28|97508|2026-12-29|cheaper-inference/OmniRoute|~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-com
+29|91611|2026-12-28|rtk-ai/rtk|CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust bina
+30|91452|2026-12-29|career-ops-hq/career-ops|Open-source AI job search agent and job finder with a shared map of who's hiring: millions of j
+31|88581|2026-12-29|mvanhorn/last30days-skill|The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X,
+32|87005|2026-12-29|lobehub/lobehub|🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.The
+33|85584|2026-12-29|ruvnet/ruflo|🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous wor
+34|85557|2026-12-28|blader/humanizer|Agent skill that removes signs of AI-generated writing from text
+35|84624|2026-12-28|cathrynlavery/diagram-design|Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, 
+36|82726|2026-12-28|headroomlabs-ai/headroom|Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens 
+37|82435|2026-09-18|ComposioHQ/awesome-claude-skills|A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflo
+38|82161|2026-11-15|shareAI-lab/learn-claude-code|Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
+39|77337|2026-12-29|ai-job-search-dev/ai-job-search|The job search that runs on your machine. AI job application framework built on Claude Code: ev
+40|76798|2026-12-29|shanraisshan/claude-code-best-practice|from vibe coding to agentic engineering - practice makes claude perfect
+41|75544|2026-12-27|asgeirtj/system_prompts_leaks|Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every po
+42|73523|2026-11-11|Nutlope/hallmark|Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+43|71667|2026-12-29|code-yeongyu/oh-my-openagent|OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering
+44|69232|2026-12-29|coreyhaines31/marketingskills|Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth en
+45|69072|2026-12-28|emilkowalski/skills|Skills for Designers and Engineers.
+46|68103|2026-12-10|ayghri/i-have-adhd|A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+47|67405|2026-12-27|Gathin23/cleanyourtv|Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+48|63990|2026-05-31|gsd-build/get-shit-done|A light-weight and powerful meta-prompting, context engineering and spec-driven development sys
+49|62305|2026-12-29|alibaba/open-code-review|Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool
+50|62097|2026-12-28|K-Dense-AI/scientific-agent-skills|Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,00
+51|62090|2026-12-28|Imbad0202/academic-research-skills|Academic Research Skills for Claude Code: research → write → review → revise → finalize
+52|61472|2026-12-28|router-for-me/CLIProxyAPI|Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/
+53|61005|2026-12-29|hesreallyhim/awesome-claude-code|A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code
+54|60200|2026-12-14|obsidianmd/obsidian-skills|Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+55|57703|2026-12-23|zylon-ai/private-gpt|Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-t
+56|56806|2026-12-05|herdrdev/herdr|the runtime your coding agents live on
+57|55865|2026-12-29|sickn33/agentic-awesome-skills|4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds lo
+58|54929|2026-12-29|CherryHQ/cherry-studio|Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Ski
+59|54510|2026-12-21|VoltAgent/awesome-openclaw-skills|A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw 
+60|53235|2026-12-29|yetone/magpie|Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — a
+61|50881|2026-12-25|anthropics/claude-plugins-official|Official, Anthropic-managed directory of high quality Claude Code Plugins.
+62|50449|2026-12-27|DeusData/codebase-memory-mcp|Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in 
+63|48924|2026-12-02|jeecgboot/JeecgBoot|一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills
+64|48720|2026-12-29|LibreChat-AI/LibreChat|The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, l
+65|48576|2026-12-29|zhayujie/CowAgent|Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evo
+66|48323|2026-12-29|Wei-Shaw/sub2api|Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
+67|48174|2026-12-26|luongnv89/claude-howto|A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with co
+68|47036|2026-12-29|reactive-resume/reactive-resume|A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable
+69|46984|2026-12-20|zhaoxuya520/reverse-skill|Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-p
+70|45110|2026-12-29|mksglu/context-mode|Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox an
+71|44968|2026-11-09|Donchitos/Claude-Code-Game-Studios|Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete
+72|44242|2026-12-29|volcengine/OpenViking|Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
+73|44233|2026-12-28|wshobson/agents|Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, 
+74|42896|2026-12-26|chatboxai/chatbox|Powerful AI Client
+75|42532|2026-12-29|github/awesome-copilot|Community-contributed instructions, agents, skills, and configurations to help you make the mos
+76|41623|2026-12-29|JCodesMore/ai-website-cloner-template|Clone any website with one command using AI coding agents
+77|41550|2026-12-28|alchaincyf/nuwa-skill|你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
+78|41462|2026-12-29|Yeachan-Heo/oh-my-claudecode|Teams-first Multi-agent orchestration for Claude Code
+79|41278|2026-12-29|elementalsouls/Claude-BugHunter|A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash com
+80|41228|2026-12-28|virgiliojr94/book-to-skill|Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, a
+81|39178|2026-12-29|langfuse/langfuse|🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill
+82|38819|2026-12-29|agentscope-ai/QwenPaw|Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; suppor
+83|38688|2026-12-27|VoltAgent/claude-code-skills|Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the 
+84|38332|2026-12-28|mukul975/Anthropic-Cybersecurity-Skills|817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST 
+85|37760|2026-12-29|DayuanJiang/next-ai-draw-io|Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server 
+86|37205|2026-12-28|AgriciDaniel/claude-seo|Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-
+87|35302|2026-12-29|davila7/claude-code-templates|Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs,
+88|35262|2026-06-23|zarazhangrui/frontend-slides|Create beautiful slides on the web using a coding agent's frontend skills
+89|35076|2026-11-05|iOfficeAI/AionUi|Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI
+90|35013|2026-12-26|heydamir/unslop|A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+91|34376|2026-12-29|iOfficeAI/OfficeCLI|OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and au
+92|34282|2026-11-26|lemomo-ai/lemo-opuscar|A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each styl
+93|34279|2026-12-28|topoteretes/cognee|Cognee: AI Memory for Agents
+94|33924|2026-12-23|jackwener/OpenCLI|Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, 
+95|33743|2026-12-22|decolua/9router|Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FR
+96|33620|2026-12-29|alibaba/nacos|an easy-to-use dynamic service discovery, configuration and service management platform for bui
+97|33510|2026-12-29|milind-soni/OpenMausBot|Open-source Grok Bot alternative with a virtual machine that bots can use
+98|33326|2026-12-28|tirth8205/code-review-graph|Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase s
+99|33145|2026-12-29|atuinsh/atuin|✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
+100|33002|2026-12-29|alchaincyf/huashu-design|Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 
+101|32958|2026-12-15|googleworkspace/cli| Community CLI for Google Workspace APIs.
+102|32603|2026-12-28|oraios/serena|A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the
+103|31859|2026-10-30|op7418/guizang-ppt-skill|AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, 
+104|31741|2026-12-29|TencentCloud/TencentDB-Agent-Memory|TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, 
+105|31736|2026-12-05|alirezarezvani/claude-skills|410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, cus
+106|31666|2026-12-29|QwenLM/qwen-code|Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills
+107|31373|2026-12-21|yikart/AiToEarn|Let's use AI to Earn!
+108|31364|2026-12-29|nanocoai/nanoclaw|Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its 
+109|31088|2026-12-28|NVIDIA/SkillSpector|Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risk
+110|30881|2026-10-28|openai/skills|Skills Catalog for Codex
+111|30328|2026-12-29|citrolabs/ego-lite|The fastest browser for AI agents to run browser automation, built for sharing your logged-in b
+112|29932|2026-12-29|gastownhall/beads|Beads - A memory upgrade for your coding agent
+113|29735|2026-12-29|Vincentwei1021/video-shotcraft|AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 
+114|29452|2026-12-17|jarrodwatts/claude-hud|A Claude Code plugin that shows what's happening - context usage, active tools, running agents,
+115|29338|2026-12-29|manaflow-ai/cmux|Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding age
+116|29164|2026-12-29|getpaseo/paseo|Orchestrate multiple coding agents from desktop and mobile
+117|29101|2026-11-08|phuryn/pm-skills|PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy,
+118|28857|2026-12-28|OthmanAdi/planning-with-files|Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after 
+119|28817|2026-11-20|JimLiu/baoyu-skills|
+120|28791|2026-12-27|onlook-dev/onlook|The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style,
+121|28611|2026-12-29|google/elephant-goldfish-model|Open-source plugin for designing and reviewing software with agents
+122|28515|2026-11-04|agentskills/agentskills|Specification and documentation for Agent Skills
+123|28058|2026-12-29|xerj-org/xerj|AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, 
+124|27522|2026-10-13|titanwings/distilly|Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague
+125|27061|2026-12-28|pascalorg/editor|Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP,
+126|25863|2026-09-23|op7418/Humanizer-zh|Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
+127|25599|2026-12-29|zhouxiaoka/autoclip|AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subs
+128|25228|2026-12-29|slopus/happy|Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you 
+129|25193|2026-12-28|flipped-aurora/gin-vue-admin|🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，企业级业务AI+开发解决方案，内置mcp辅助服务，内置skills管理，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显
+130|25079|2026-12-21|latent-spaces/brag|You built it. Now brag. Turn the project you just created into a short, shareable launch video 
+131|24939|2026-12-26|KKKKhazix/khazix-skills|数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysi
+132|24168|2026-12-29|img2threejs/img2threejs|Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-re
+133|23963|2026-12-29|steipete/CodexBar|Show usage stats for OpenAI Codex and Claude Code, without having to login.
+134|23283|2026-12-18|liyupi/ai-guide|程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / G
+135|22999|2026-12-25|jnMetaCode/agency-agents-zh|🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原
+136|22686|2026-12-28|JuneYaooo/rea-video|Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. 
+137|22497|2026-11-06|winfunc/opcode|A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claud
+138|21861|2026-12-29|eclipse-theia/theia|Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and des
+139|21449|2026-12-29|wanshuiyin/Auto-claude-code-research-in-sleep|ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research:
+140|21338|2026-12-29|nexu-io/openmotion|The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion

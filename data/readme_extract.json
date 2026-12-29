@@ -1,0 +1,1545 @@
+{
+  "morluto/rea": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/morluto/rea/main/README.md",
+    "readme_len": 13425
+  },
+  "stablyai/orca": {
+    "cmds": [
+      "brew install --cask stablyai/orca/orca",
+      "brew install --cask stablyai/orca/orca@rc"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/stablyai/orca/main/README.md",
+    "readme_len": 23312
+  },
+  "NousResearch/hermes-agent": {
+    "cmds": [
+      "curl -fsSL https://hermesagent.com/install.sh | bash"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md",
+    "readme_len": 17912
+  },
+  "anthropics/skills": {
+    "cmds": [
+      "/plugin marketplace add anthropics/skills",
+      "/plugin install document-skills@anthropic-agent-skills",
+      "/plugin install example-skills@anthropic-agent-skills"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/anthropics/skills/main/README.md",
+    "readme_len": 5547
+  },
+  "multica-ai/andrej-karpathy-skills": {
+    "cmds": [
+      "/plugin marketplace add forrestchang/andrej-karpathy-skills",
+      "/plugin install andrej-karpathy-skills@karpathy-skills",
+      "curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md",
+      "curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md >> CLAUDE.md"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/README.md",
+    "readme_len": 6162
+  },
+  "DietrichGebert/ponytail": {
+    "cmds": [
+      "/plugin marketplace add DietrichGebert/ponytail",
+      "/plugin install ponytail@ponytail"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md",
+    "readme_len": 17630
+  },
+  "affaan-m/ECC": {
+    "cmds": [
+      "/plugin marketplace add https://github.com/affaan-m/ECC",
+      "/plugin install ecc@ecc",
+      "git clone https://github.com/affaan-m/ECC.git",
+      "|   |-- marketplace.json    # Marketplace catalog for /plugin marketplace add",
+      "|-- marketplace.json  # Self-hosted marketplace config (for /plugin marketplace add)",
+      "npm install -g ecc-universal@2.2.3",
+      "npm install && bash scripts/sync-ecc-to-codex.sh",
+      "npm install ecc-universal@2.2.3"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/affaan-m/ECC/main/README.md",
+    "readme_len": 120620
+  },
+  "Graphify-Labs/graphify": {
+    "cmds": [
+      "curl -fsSL https://raw.githubusercontent.com/Graphify-Labs/graphify/v1/skills/graphify/skill.md \\"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Graphify-Labs/graphify/main/README.md",
+    "readme_len": 7037
+  },
+  "langgenius/dify": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/langgenius/dify/main/README.md",
+    "readme_len": 9575
+  },
+  "farion1231/cc-switch": {
+    "cmds": [
+      "brew install --cask cc-switch"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/farion1231/cc-switch/main/README.md",
+    "readme_len": 74953
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "cmds": [
+      "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill",
+      "/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+      "npm install -g ui-ux-pro-max-cli",
+      "git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "npm install -g ui-ux-pro-max-cli@latest"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md",
+    "readme_len": 45229
+  },
+  "pbakaus/impeccable": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md",
+    "readme_len": 20781
+  },
+  "Snailclimb/JavaGuide": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/README.md",
+    "readme_len": 21197
+  },
+  "Panniantong/Agent-Reach": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/README.md",
+    "readme_len": 12653
+  },
+  "garrytan/gstack": {
+    "cmds": [
+      "git clone --branch stable --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && GSTACK_UPDATE_CHANNEL=stable ./setup",
+      "git clone --branch stable --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/gstack && cd ~/gstack && GSTACK_UPDATE_CHANNEL=stable ./setup --host codex",
+      "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git /tmp/gstack-bootstrap && bash /tmp/gstack-bootstrap/capy/bootstrap.sh"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/garrytan/gstack/main/README.md",
+    "readme_len": 10421
+  },
+  "Shubhamsaboo/awesome-llm-apps": {
+    "cmds": [
+      "npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard",
+      "git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/README.md",
+    "readme_len": 17868
+  },
+  "Leonxlnx/taste-skill": {
+    "cmds": [
+      "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+      "git clone --depth 1 --branch v2.6.0 --single-branch https://github.com/Leonxlnx/taste-skill.git taste-26",
+      "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+      "/plugin marketplace add Leonxlnx/taste-skill",
+      "/plugin install taste-skill@taste-skill",
+      "npx skills add https://github.com/Leonxlnx/taste-skill-classics --skill \"high-end-visual-design\""
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/README.md",
+    "readme_len": 73191
+  },
+  "heygen-com/hyperframes": {
+    "cmds": [
+      "npx skills add heygen-com/hyperframes     # pick \"Core Skills\" in the picker",
+      "brew install git-lfs",
+      "GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/heygen-com/hyperframes.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
+    "readme_len": 39072
+  },
+  "JuliusBrussee/caveman": {
+    "cmds": [
+      "npx skills add JuliusBrussee/caveman -g",
+      "curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v5.1.0/install.sh | bash",
+      "/plugin marketplace add JuliusBrussee/caveman",
+      "/plugin install caveman@caveman"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/main/README.md",
+    "readme_len": 28161
+  },
+  "addyosmani/agent-skills": {
+    "cmds": [
+      "npx skills add addyosmani/agent-skills            # install all 26 skills",
+      "npx skills add addyosmani/agent-skills --list     # browse before installing",
+      "npx skills add addyosmani/agent-skills --skill code-review-and-quality   # five-axis review before merge",
+      "npx skills add addyosmani/agent-skills --skill interview-me              # requirements interrogation, one question at a time",
+      "npx skills add addyosmani/agent-skills --skill test-driven-development   # red-green-refactor, enforced",
+      "/plugin marketplace add addyosmani/agent-skills",
+      "/plugin install agent-skills@addy-agent-skills",
+      "> /plugin marketplace add https://github.com/addyosmani/agent-skills.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/README.md",
+    "readme_len": 25316
+  },
+  "pingdotgg/t3code": {
+    "cmds": [
+      "curl -fsSL https://t3.codes/install.sh | sh"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/pingdotgg/t3code/main/README.md",
+    "readme_len": 6782
+  },
+  "thedotmack/claude-mem": {
+    "cmds": [
+      "/plugin marketplace add thedotmack/claude-mem",
+      "/plugin install claude-mem",
+      "curl -fsSL https://install.cmem.ai/openclaw.sh | bash"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/thedotmack/claude-mem/main/README.md",
+    "readme_len": 35721
+  },
+  "tt-a1i/archify": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/tt-a1i/archify/main/README.md",
+    "readme_len": 47110
+  },
+  "nexu-io/open-design": {
+    "cmds": [
+      "curl -fsSL https://open-design.ai/install.sh | sh -s <agent>",
+      "git clone https://github.com/nexu-io/open-design.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/nexu-io/open-design/main/README.md",
+    "readme_len": 55847
+  },
+  "KnowifyLab/Understand-Anything": {
+    "cmds": [
+      "/plugin marketplace add KnowifyLab/Understand-Anything",
+      "/plugin install understand-anything",
+      "curl -fsSL https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/install.sh | bash",
+      "curl -fsSL https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/install.sh | bash -s codex",
+      "/plugin install understand-anything@understand-anything",
+      "curl -fsSL https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/install.sh | bash -s kiro"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/README.md",
+    "readme_len": 23510
+  },
+  "ruvnet/RuView": {
+    "cmds": [
+      "pip install ruview                        # or: pip install wifi-densepose",
+      "pip install \"ruview[client]\"              # or: pip install \"wifi-densepose[client]\"",
+      "pip install huggingface_hub",
+      "/plugin marketplace add ruvnet/RuView",
+      "/plugin install ruview@ruview"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/ruvnet/RuView/main/README.md",
+    "readme_len": 76349
+  },
+  "mvanhorn/last30days-skill": {
+    "cmds": [
+      "/plugin marketplace add mvanhorn/last30days-skill",
+      "/plugin install last30days",
+      "npx skills add mvanhorn/last30days-skill -g",
+      "npx skills add mvanhorn/last30days-skill -g -a claude-code",
+      "npx skills add mvanhorn/last30days-skill -g -a codex",
+      "npx skills add mvanhorn/last30days-skill -g -a cursor",
+      "npx skills add mvanhorn/last30days-skill -g -a gemini-cli",
+      "npx skills add mvanhorn/last30days-skill -g -a codex -a cursor"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/README.md",
+    "readme_len": 40702
+  },
+  "cheaper-inference/OmniRoute": {
+    "cmds": [
+      "brew install --cask zoispag/tap/omniroute-tray",
+      "> npm install -g --ignore-scripts --include=optional omniroute",
+      "pnpm add -g omniroute@latest --allow-build=better-sqlite3 --allow-build=@swc/core && omniroute"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/cheaper-inference/OmniRoute/main/README.md",
+    "readme_len": 232645
+  },
+  "lobehub/lobehub": {
+    "cmds": [
+      "$ git clone https://github.com/lobehub/lobehub.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/lobehub/lobehub/main/README.md",
+    "readme_len": 30593
+  },
+  "ruvnet/ruflo": {
+    "cmds": [
+      "/plugin marketplace add ruvnet/ruflo",
+      "/plugin install ruflo-core@ruflo",
+      "/plugin install ruflo-console@ruflo",
+      "/plugin install ruflo-mods@ruflo",
+      "curl -fsSL https://cdn.jsdelivr.net/gh/ruvnet/ruflo@main/scripts/install.sh | bash",
+      "npm install -g ruflo@latest",
+      "/plugin install ruflo-federation@ruflo"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/ruvnet/ruflo/main/README.md",
+    "readme_len": 37150
+  },
+  "career-ops-hq/career-ops": {
+    "cmds": [
+      "git clone https://github.com/career-ops-hq/career-ops.git",
+      "npm i -g @santifer/career-ops"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/career-ops-hq/career-ops/main/README.md",
+    "readme_len": 54055
+  },
+  "blader/humanizer": {
+    "cmds": [
+      "npx skills add blader/humanizer",
+      "/plugin marketplace add blader/humanizer",
+      "/plugin install humanizer@humanizer",
+      "npx skills add blader/humanizer --global --agent codex",
+      "npx skills add blader/humanizer --global --agent cursor",
+      "npx skills add blader/humanizer --global --agent '*'"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/blader/humanizer/main/README.md",
+    "readme_len": 13664
+  },
+  "cathrynlavery/diagram-design": {
+    "cmds": [
+      "npx skills add cathrynlavery/diagram-design",
+      "/plugin marketplace add cathrynlavery/diagram-design",
+      "/plugin install diagram-design@diagram-design",
+      "git clone https://github.com/cathrynlavery/diagram-design.git",
+      "git clone git@github.com:cathrynlavery/diagram-design.git ~/code/diagram-design",
+      "git clone https://github.com/cathrynlavery/diagram-design ~/diagram-design"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/README.md",
+    "readme_len": 68576
+  },
+  "headroomlabs-ai/headroom": {
+    "cmds": [
+      "pip install headroom-ai",
+      "pip install \"headroom-ai[all]\"                    # Python — ships the `headroom` CLI",
+      "npm install headroom-ai                           # TypeScript SDK only — no CLI",
+      "pip install \"headroom-ai[proxy]\"",
+      "pip install \"headroom-ai[all]\"                    # CLI/proxy feature set",
+      "npm install headroom-ai                           # TypeScript SDK (library only)",
+      "brew install python@3.13  # if 3.13 is not already available",
+      "brew install onnxruntime"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/headroomlabs-ai/headroom/main/README.md",
+    "readme_len": 36794
+  },
+  "shareAI-lab/learn-claude-code": {
+    "cmds": [
+      "git clone https://github.com/shareAI-lab/learn-claude-code",
+      "pip install -r requirements.txt",
+      "cd web && npm install && npm run dev   # http://localhost:3000"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/shareAI-lab/learn-claude-code/main/README.md",
+    "readme_len": 25307
+  },
+  "asgeirtj/system_prompts_leaks": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/asgeirtj/system_prompts_leaks/main/README.md",
+    "readme_len": 37169
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/README.md",
+    "readme_len": 75159
+  },
+  "paperclipai/paperclip": {
+    "cmds": [
+      "git clone https://github.com/paperclipai/paperclip.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/paperclipai/paperclip/master/README.md",
+    "readme_len": 35644
+  },
+  "Nutlope/hallmark": {
+    "cmds": [
+      "npx skills add nutlope/hallmark -g"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/README.md",
+    "readme_len": 8731
+  },
+  "coreyhaines31/marketingskills": {
+    "cmds": [
+      "npx skills add coreyhaines31/marketingskills --all",
+      "npx skills add coreyhaines31/marketingskills",
+      "npx skills add coreyhaines31/marketingskills --skill cro copywriting",
+      "npx skills add coreyhaines31/marketingskills --list",
+      "> npx skills add coreyhaines31/marketingskills -a claude-code",
+      "/plugin marketplace add coreyhaines31/marketingskills",
+      "/plugin install marketing-skills",
+      "git clone https://github.com/coreyhaines31/marketingskills.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/README.md",
+    "readme_len": 27818
+  },
+  "emilkowalski/skills": {
+    "cmds": [
+      "/plugin marketplace add emilkowalski/skills",
+      "/plugin install emil@emilkowalski"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/README.md",
+    "readme_len": 7075
+  },
+  "rtk-ai/rtk": {
+    "cmds": [
+      "brew install rtk",
+      "curl -fsSL https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh | sh",
+      "rtk bypass npm install express          # raw npm output",
+      "curl -fsSL .../install.sh | RTK_EDITION=oss sh    # Apache-2.0 edition",
+      "brew install rtk-ai/tap/rtk-oss"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/rtk-ai/rtk/master/README.md",
+    "readme_len": 23817
+  },
+  "ayghri/i-have-adhd": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/ayghri/i-have-adhd/main/README.md",
+    "readme_len": 4485
+  },
+  "Gathin23/cleanyourtv": {
+    "cmds": [
+      "python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt",
+      "python -m venv tools\\venv; tools\\venv\\Scripts\\python.exe -m pip install -r tools\\requirements.txt",
+      "tools/venv/bin/pip install -r tools/requirements-photos.txt"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/README.md",
+    "readme_len": 44340
+  },
+  "ComposioHQ/awesome-claude-skills": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/README.md",
+    "readme_len": 40535
+  },
+  "alibaba/open-code-review": {
+    "cmds": [
+      "npx skills add alibaba/open-code-review",
+      "npm install -g @alibaba-group/open-code-review"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/alibaba/open-code-review/main/README.md",
+    "readme_len": 18087
+  },
+  "gsd-build/get-shit-done": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/gsd-build/get-shit-done/main/README.md",
+    "readme_len": 329
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+    "cmds": [
+      "npx skills add K-Dense-AI/scientific-agent-skills",
+      "git clone https://github.com/K-Dense-AI/scientific-agent-skills.git ~/.agents/skills/scientific-agent-skills   # user-level",
+      "git clone https://github.com/K-Dense-AI/scientific-agent-skills.git .agents/skills/scientific-agent-skills      # project-level",
+      "uv pip install cisco-ai-skill-scanner",
+      "curl -LsSf https://astral.sh/uv/install.sh | sh",
+      "pip install uv"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/main/README.md",
+    "readme_len": 83659
+  },
+  "Imbad0202/academic-research-skills": {
+    "cmds": [
+      "/plugin marketplace add Imbad0202/academic-research-skills",
+      "/plugin install academic-research-skills"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Imbad0202/academic-research-skills/main/README.md",
+    "readme_len": 12729
+  },
+  "router-for-me/CLIProxyAPI": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/router-for-me/CLIProxyAPI/main/README.md",
+    "readme_len": 34330
+  },
+  "hesreallyhim/awesome-claude-code": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/main/README.md",
+    "readme_len": 229341
+  },
+  "ai-job-search-dev/ai-job-search": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/ai-job-search-dev/ai-job-search/master/README.md",
+    "readme_len": 39247
+  },
+  "obsidianmd/obsidian-skills": {
+    "cmds": [
+      "/plugin marketplace add obsidianmd/obsidian-skills",
+      "/plugin install obsidian@obsidian-skills",
+      "npx skills add https://github.com/obsidianmd/obsidian-skills"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/obsidianmd/obsidian-skills/main/README.md",
+    "readme_len": 6114
+  },
+  "zylon-ai/private-gpt": {
+    "cmds": [
+      "brew install private-gpt",
+      "curl -LsSf https://astral.sh/uv/install.sh | sh"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/zylon-ai/private-gpt/main/README.md",
+    "readme_len": 12826
+  },
+  "CherryHQ/cherry-studio": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/main/README.md",
+    "readme_len": 16757
+  },
+  "sickn33/agentic-awesome-skills": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/README.md",
+    "readme_len": 200527
+  },
+  "code-yeongyu/oh-my-openagent": {
+    "cmds": [
+      "curl -fsSL https://get.omo.dev/install.sh | bash"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/master/README.md",
+    "readme_len": 10290
+  },
+  "VoltAgent/awesome-openclaw-skills": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/VoltAgent/awesome-openclaw-skills/main/README.md",
+    "readme_len": 140042
+  },
+  "yetone/magpie": {
+    "cmds": [
+      "curl -fsSL https://usemagpie.ai/install.sh | sh"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/yetone/magpie/main/README.md",
+    "readme_len": 27011
+  },
+  "anthropics/claude-plugins-official": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/README.md",
+    "readme_len": 4865
+  },
+  "Wei-Shaw/sub2api": {
+    "cmds": [
+      "curl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/install.sh | sudo bash",
+      "curl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/install.sh | sudo bash -s -- uninstall -y",
+      "git clone https://github.com/Wei-Shaw/sub2api.git",
+      "npm install -g pnpm"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/README.md",
+    "readme_len": 60473
+  },
+  "DeusData/codebase-memory-mcp": {
+    "cmds": [
+      "curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash",
+      "npm install -g codebase-memory-mcp@next      # npm: the `next` dist-tag",
+      "pip install -U --pre codebase-memory-mcp     # PyPI: pre-releases",
+      "curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh \\",
+      "git clone https://github.com/DeusData/codebase-memory-mcp.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/README.md",
+    "readme_len": 129122
+  },
+  "LibreChat-AI/LibreChat": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/LibreChat-AI/LibreChat/main/README.md",
+    "readme_len": 14759
+  },
+  "jeecgboot/JeecgBoot": {
+    "cmds": [
+      "git clone https://github.com/jeecgboot/JeecgBoot.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/jeecgboot/JeecgBoot/main/README.md",
+    "readme_len": 21926
+  },
+  "luongnv89/claude-howto": {
+    "cmds": [
+      "git clone https://github.com/luongnv89/claude-howto.git",
+      "# From the repo root (this repo ships no marketplace, so /plugin install does not apply)",
+      "uv pip install -r scripts/requirements-dev.txt"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/luongnv89/claude-howto/main/README.md",
+    "readme_len": 31708
+  },
+  "mksglu/context-mode": {
+    "cmds": [
+      "npm i -g context-mode"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md",
+    "readme_len": 50902
+  },
+  "zhaoxuya520/reverse-skill": {
+    "cmds": [
+      "git clone https://github.com/zhaoxuya520/reverse-skill.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/README.md",
+    "readme_len": 16490
+  },
+  "Donchitos/Claude-Code-Game-Studios": {
+    "cmds": [
+      "git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/main/README.md",
+    "readme_len": 29781
+  },
+  "reactive-resume/reactive-resume": {
+    "cmds": [
+      "git clone --depth=1 https://github.com/reactive-resume/reactive-resume.git reactive-resume"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/reactive-resume/reactive-resume/main/README.md",
+    "readme_len": 23984
+  },
+  "wshobson/agents": {
+    "cmds": [
+      "/plugin marketplace add wshobson/agents",
+      "/plugin install python-development@claude-code-workflows",
+      "npx skills add wshobson/agents --skill python-testing-patterns"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/wshobson/agents/main/README.md",
+    "readme_len": 11307
+  },
+  "volcengine/OpenViking": {
+    "cmds": [
+      "curl -fsSL https://openviking.ai/install | bash -s -- --yes --lang en --url <SERVER_URL> --api-key <API_KEY>",
+      "curl -fsSL https://openviking.ai/install | bash",
+      "pip install \"openviking[bot]\""
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/volcengine/OpenViking/main/README.md",
+    "readme_len": 32772
+  },
+  "chatboxai/chatbox": {
+    "cmds": [
+      "git clone https://github.com/chatboxai/chatbox.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/chatboxai/chatbox/main/README.md",
+    "readme_len": 12501
+  },
+  "alchaincyf/nuwa-skill": {
+    "cmds": [
+      "npx skills add alchaincyf/nuwa-skill",
+      "git clone --depth 1 https://github.com/alchaincyf/nuwa-skill <上面对应的路径>",
+      "npx skills add alchaincyf/darwin-skill"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/alchaincyf/nuwa-skill/main/README.md",
+    "readme_len": 14569
+  },
+  "herdrdev/herdr": {
+    "cmds": [
+      "curl -fsSL https://herdr.dev/install.sh | sh",
+      "git clone https://github.com/herdrdev/herdr"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/herdrdev/herdr/master/README.md",
+    "readme_len": 4943
+  },
+  "github/awesome-copilot": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/README.md",
+    "readme_len": 123405
+  },
+  "Yeachan-Heo/oh-my-claudecode": {
+    "cmds": [
+      "/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-claudecode",
+      "/plugin install oh-my-claudecode",
+      "npm i -g oh-my-claude-sisyphus@latest"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Yeachan-Heo/oh-my-claudecode/main/README.md",
+    "readme_len": 45704
+  },
+  "elementalsouls/Claude-BugHunter": {
+    "cmds": [
+      "/plugin marketplace add elementalsouls/Claude-BugHunter",
+      "/plugin install claude-bughunter@elementalsouls",
+      "git clone https://github.com/elementalsouls/Claude-BugHunter.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/README.md",
+    "readme_len": 23602
+  },
+  "langfuse/langfuse": {
+    "cmds": [
+      "git clone --depth=1 https://github.com/langfuse/langfuse.git",
+      "pip install langfuse openai"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/langfuse/langfuse/main/README.md",
+    "readme_len": 58771
+  },
+  "agentscope-ai/QwenPaw": {
+    "cmds": [
+      "pip install qwenpaw",
+      "curl -fsSL https://qwenpaw.agentscope.io/install.sh | bash",
+      "curl -fsSL https://qwenpaw.agentscope.io/install.bat -o install.bat && install.bat",
+      "git clone https://github.com/agentscope-ai/QwenPaw.git",
+      "pip install -e ."
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/agentscope-ai/QwenPaw/main/README.md",
+    "readme_len": 35366
+  },
+  "mukul975/Anthropic-Cybersecurity-Skills": {
+    "cmds": [
+      "npx skills add mukul975/Anthropic-Cybersecurity-Skills",
+      "# Option 2: Git clone",
+      "git clone https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/mukul975/Anthropic-Cybersecurity-Skills/main/README.md",
+    "readme_len": 30106
+  },
+  "zhayujie/CowAgent": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/zhayujie/CowAgent/master/README.md",
+    "readme_len": 22864
+  },
+  "DayuanJiang/next-ai-draw-io": {
+    "cmds": [
+      "/plugin install next-ai-drawio --marketplace anthropics/claude-plugins-community",
+      "git clone https://github.com/DayuanJiang/next-ai-draw-io"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/main/README.md",
+    "readme_len": 13685
+  },
+  "AgriciDaniel/claude-seo": {
+    "cmds": [
+      "/plugin marketplace add AgriciDaniel/claude-seo",
+      "/plugin install claude-seo@agricidaniel-claude-seo",
+      "git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git",
+      "curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/v3.0.1/install.sh > install.sh"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/README.md",
+    "readme_len": 27792
+  },
+  "VoltAgent/claude-code-skills": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/VoltAgent/claude-code-skills/main/README.md",
+    "readme_len": 276173
+  },
+  "davila7/claude-code-templates": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/README.md",
+    "readme_len": 12702
+  },
+  "zarazhangrui/frontend-slides": {
+    "cmds": [
+      "/plugin marketplace add https://github.com/zarazhangrui/frontend-slides",
+      "/plugin install frontend-slides@frontend-slides",
+      "git clone https://github.com/zarazhangrui/frontend-slides.git ~/.claude/skills/frontend-slides"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/zarazhangrui/frontend-slides/main/README.md",
+    "readme_len": 35284
+  },
+  "JCodesMore/ai-website-cloner-template": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/master/README.md",
+    "readme_len": 7972
+  },
+  "heydamir/unslop": {
+    "cmds": [
+      "git clone https://github.com/heydamir/unslop",
+      "npm install -D playwright"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/heydamir/unslop/main/README.md",
+    "readme_len": 4949
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "cmds": [
+      "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/main/README.md",
+    "readme_len": 99787
+  },
+  "iOfficeAI/OfficeCLI": {
+    "cmds": [
+      "# 1. Install (macOS / Linux) — or: brew install officecli / npm install -g @officecli/officecli",
+      "curl -fsSL https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/install.sh | bash",
+      "brew install officecli",
+      "npm install -g @officecli/officecli",
+      "curl -fsSL https://officecli.ai/SKILL.md -o ~/.claude/skills/officecli.md",
+      "# Python — `pip install officecli-sdk`",
+      "// Node.js — `npm install @officecli/sdk`"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/README.md",
+    "readme_len": 41154
+  },
+  "iOfficeAI/AionUi": {
+    "cmds": [
+      "brew install aionui"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/iOfficeAI/AionUi/main/readme.md",
+    "readme_len": 34785
+  },
+  "jackwener/OpenCLI": {
+    "cmds": [
+      "npm install -g @jackwener/opencli",
+      "npx skills add jackwener/opencli",
+      "npx skills add jackwener/opencli --skill opencli-adapter-author",
+      "npx skills add jackwener/opencli --skill opencli-autofix",
+      "npx skills add jackwener/opencli --skill opencli-browser",
+      "npx skills add jackwener/opencli --skill opencli-usage"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/README.md",
+    "readme_len": 26368
+  },
+  "topoteretes/cognee": {
+    "cmds": [
+      "uv pip install cognee",
+      "uv pip install \"cognee[gliner]\""
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/topoteretes/cognee/main/README.md",
+    "readme_len": 20303
+  },
+  "milind-soni/OpenMausBot": {
+    "cmds": [
+      "git clone https://github.com/milind-soni/OpenMausBot && cd OpenMausBot",
+      "npm install -g openmausbot"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/README.md",
+    "readme_len": 38640
+  },
+  "virgiliojr94/book-to-skill": {
+    "cmds": [
+      "npx skills add virgiliojr94/book-to-skill",
+      "git clone https://github.com/virgiliojr94/book-to-skill.git ~/.claude/skills/book-to-skill"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/virgiliojr94/book-to-skill/master/README.md",
+    "readme_len": 21310
+  },
+  "tirth8205/code-review-graph": {
+    "cmds": [
+      "uv tool install code-review-graph      # or: pipx install / pip install code-review-graph",
+      "pip install \"code-review-graph[embeddings]\"          # Local vector embeddings (sentence-transformers)",
+      "pip install \"code-review-graph[google-embeddings]\"   # Google Gemini embeddings",
+      "pip install \"code-review-graph[communities]\"         # Community detection (igraph)",
+      "pip install \"code-review-graph[enrichment]\"          # Python call resolution with Jedi (then build --enrich)",
+      "pip install \"code-review-graph[eval]\"                # Evaluation benchmarks and SVG export (matplotlib)",
+      "pip install \"code-review-graph[all]\"                 # All optional dependencies",
+      "git clone https://github.com/tirth8205/code-review-graph.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/tirth8205/code-review-graph/main/README.md",
+    "readme_len": 16495
+  },
+  "atuinsh/atuin": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/atuinsh/atuin/main/README.md",
+    "readme_len": 8994
+  },
+  "oraios/serena": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/oraios/serena/main/README.md",
+    "readme_len": 15450
+  },
+  "googleworkspace/cli": {
+    "cmds": [
+      "npm install -g @googleworkspace/cli",
+      "brew install googleworkspace-cli",
+      "npx skills add https://github.com/googleworkspace/cli",
+      "npx skills add https://github.com/googleworkspace/cli/tree/main/skills/gws-drive",
+      "npx skills add https://github.com/googleworkspace/cli/tree/main/skills/gws-gmail"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/googleworkspace/cli/main/README.md",
+    "readme_len": 24095
+  },
+  "op7418/guizang-ppt-skill": {
+    "cmds": [
+      "npx skills add https://github.com/op7418/guizang-ppt-skill --skill guizang-ppt-skill",
+      "git clone https://github.com/op7418/guizang-ppt-skill.git ~/.claude/skills/guizang-ppt-skill"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/op7418/guizang-ppt-skill/main/README.md",
+    "readme_len": 15199
+  },
+  "TencentCloud/TencentDB-Agent-Memory": {
+    "cmds": [
+      "npm install @tencentdb-agent-memory/memory-tencentdb@latest --omit=dev",
+      "npm install --omit=dev",
+      "npm install tsx"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/TencentCloud/TencentDB-Agent-Memory/main/README.md",
+    "readme_len": 27844
+  },
+  "alirezarezvani/claude-skills": {
+    "cmds": [
+      "/plugin marketplace add alirezarezvani/claude-skills",
+      "/plugin install engineering-skills@claude-code-skills",
+      "npx skills add alirezarezvani/claude-skills",
+      "/plugin install engineering-skills@claude-code-skills          # core engineering",
+      "/plugin install engineering-advanced-skills@claude-code-skills  # POWERFUL-tier",
+      "/plugin install product-skills@claude-code-skills               # product",
+      "/plugin install marketing-skills@claude-code-skills             # marketing",
+      "/plugin install ra-qm-skills@claude-code-skills                 # regulatory/quality"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/README.md",
+    "readme_len": 32318
+  },
+  "yikart/AiToEarn": {
+    "cmds": [
+      "git clone https://github.com/yikart/AiToEarn.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/yikart/AiToEarn/main/README.md",
+    "readme_len": 13664
+  },
+  "QwenLM/qwen-code": {
+    "cmds": [
+      "curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash",
+      "npm install -g @qwen-code/qwen-code@latest",
+      "brew install qwen-code"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/README.md",
+    "readme_len": 21203
+  },
+  "nanocoai/nanoclaw": {
+    "cmds": [
+      "git clone https://github.com/nanocoai/nanoclaw.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/nanocoai/nanoclaw/main/README.md",
+    "readme_len": 24808
+  },
+  "openai/skills": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/openai/skills/main/README.md",
+    "readme_len": 1840
+  },
+  "NVIDIA/SkillSpector": {
+    "cmds": [
+      "git clone https://github.com/NVIDIA/skillspector.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/NVIDIA/SkillSpector/main/README.md",
+    "readme_len": 86088
+  },
+  "citrolabs/ego-lite": {
+    "cmds": [
+      "npx skills add citrolabs/ego-lite"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/citrolabs/ego-lite/main/README.md",
+    "readme_len": 11281
+  },
+  "decolua/9router": {
+    "cmds": [
+      "npm install -g 9router",
+      "pip install \"headroom-ai[proxy]\"",
+      "git clone https://github.com/decolua/9router.git",
+      "npm install -g pm2"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/decolua/9router/master/README.md",
+    "readme_len": 58077
+  },
+  "alibaba/nacos": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/alibaba/nacos/master/README.md",
+    "readme_len": 16516
+  },
+  "Vincentwei1021/video-shotcraft": {
+    "cmds": [
+      "npx skills add Vincentwei1021/video-shotcraft",
+      "git clone https://github.com/Vincentwei1021/video-shotcraft.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/README.md",
+    "readme_len": 19803
+  },
+  "gastownhall/beads": {
+    "cmds": [
+      "brew install beads",
+      "brew install beads           # macOS / Linux (recommended)",
+      "npm install -g @beads/bd     # Node.js users",
+      "curl -fsSL https://raw.githubusercontent.com/gastownhall/beads/main/scripts/install.sh | bash"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/gastownhall/beads/main/README.md",
+    "readme_len": 33931
+  },
+  "jarrodwatts/claude-hud": {
+    "cmds": [
+      "/plugin marketplace add jarrodwatts/claude-hud",
+      "/plugin install claude-hud",
+      "git clone https://github.com/jarrodwatts/claude-hud"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/jarrodwatts/claude-hud/main/README.md",
+    "readme_len": 4079
+  },
+  "manaflow-ai/cmux": {
+    "cmds": [
+      "brew install --cask cmux"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/manaflow-ai/cmux/main/README.md",
+    "readme_len": 27936
+  },
+  "getpaseo/paseo": {
+    "cmds": [
+      "npm install -g @getpaseo/cli",
+      "npx skills add getpaseo/paseo"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/getpaseo/paseo/main/README.md",
+    "readme_len": 12586
+  },
+  "phuryn/pm-skills": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/phuryn/pm-skills/main/README.md",
+    "readme_len": 25918
+  },
+  "agentskills/agentskills": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/agentskills/agentskills/main/README.md",
+    "readme_len": 3315
+  },
+  "JimLiu/baoyu-skills": {
+    "cmds": [
+      "npx skills add jimliu/baoyu-skills",
+      "/plugin marketplace add JimLiu/baoyu-skills",
+      "/plugin install baoyu-skills@baoyu-skills",
+      "npx skills add JimLiu/baoyu-design"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/README.md",
+    "readme_len": 62330
+  },
+  "alchaincyf/huashu-design": {
+    "cmds": [
+      "npx skills add alchaincyf/huashu-design",
+      "> npm i -g skills@latest        # 或 npx skills@latest add alchaincyf/huashu-design",
+      "> git clone --depth 1 https://github.com/alchaincyf/huashu-design.git ~/.claude/skills/huashu-design"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/alchaincyf/huashu-design/master/README.md",
+    "readme_len": 24195
+  },
+  "onlook-dev/onlook": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/onlook-dev/onlook/main/README.md",
+    "readme_len": 10822
+  },
+  "google/elephant-goldfish-model": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/google/elephant-goldfish-model/main/README.md",
+    "readme_len": 13677
+  },
+  "titanwings/distilly": {
+    "cmds": [
+      "git clone https://github.com/titanwings/colleague-skill .claude/skills/create-colleague",
+      "git clone https://github.com/titanwings/colleague-skill ~/.claude/skills/create-colleague",
+      "git clone https://github.com/titanwings/colleague-skill ~/.openclaw/workspace/skills/create-colleague"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/titanwings/distilly/main/README.md",
+    "readme_len": 11322
+  },
+  "zhouxiaoka/autoclip": {
+    "cmds": [
+      "pip install autoclip-mcp",
+      "npx skills add zhouxiaoka/autoclip",
+      "python -m pip install -r requirements.txt",
+      "python -m pip install --force-reinstall --no-deps autoclip_mcp-*-py3-none-any.whl",
+      "python -m pip install --no-deps .",
+      "git clone https://github.com/zhouxiaoka/autoclip.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/README.md",
+    "readme_len": 35365
+  },
+  "slopus/happy": {
+    "cmds": [
+      "npm install -g happy"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/slopus/happy/main/README.md",
+    "readme_len": 4713
+  },
+  "op7418/Humanizer-zh": {
+    "cmds": [
+      "npx skills add https://github.com/op7418/Humanizer-zh.git",
+      "git clone https://github.com/op7418/Humanizer-zh.git ~/.claude/skills/humanizer-zh"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/op7418/Humanizer-zh/main/README.md",
+    "readme_len": 3081
+  },
+  "xerj-org/xerj": {
+    "cmds": [
+      "git clone https://github.com/xerj-org/xerj"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/xerj-org/xerj/main/README.md",
+    "readme_len": 65242
+  },
+  "pascalorg/editor": {
+    "cmds": [
+      "npm install --global @pascal-app/cli",
+      "/plugin marketplace add pascalorg/editor",
+      "/plugin install pascal-agent-skills@pascal",
+      "npx skills add pascalorg/editor \\",
+      "npm install @pascal-app/core @pascal-app/viewer @pascal-app/editor @pascal-app/nodes"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/pascalorg/editor/main/README.md",
+    "readme_len": 16295
+  },
+  "latent-spaces/brag": {
+    "cmds": [
+      "npx skills add https://github.com/latent-spaces/brag --skill brag-slim",
+      "/plugin marketplace add latent-spaces/brag",
+      "/plugin install brag@brag",
+      "npx skills add https://github.com/latent-spaces/brag --skill brag"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/latent-spaces/brag/main/README.md",
+    "readme_len": 6802
+  },
+  "KKKKhazix/khazix-skills": {
+    "cmds": [
+      "/plugin marketplace add KKKKhazix/khazix-skills",
+      "/plugin install khazix-skills@khazix-skills"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/KKKKhazix/khazix-skills/main/README.md",
+    "readme_len": 11686
+  },
+  "flipped-aurora/gin-vue-admin": {
+    "cmds": [
+      "git clone https://github.com/flipped-aurora/gin-vue-admin.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/flipped-aurora/gin-vue-admin/main/README.md",
+    "readme_len": 8519
+  },
+  "steipete/CodexBar": {
+    "cmds": [
+      "brew install --cask codexbar",
+      "brew install steipete/tap/codexbar"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/steipete/CodexBar/main/README.md",
+    "readme_len": 31801
+  },
+  "img2threejs/img2threejs": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/img2threejs/img2threejs/main/README.md",
+    "readme_len": 52596
+  },
+  "liyupi/ai-guide": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/liyupi/ai-guide/main/README.md",
+    "readme_len": 9257
+  },
+  "JuneYaooo/rea-video": {
+    "cmds": [
+      "npx skills add JuneYaooo/rea-video -g -a antigravity -y"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/JuneYaooo/rea-video/main/README.md",
+    "readme_len": 20250
+  },
+  "winfunc/opcode": {
+    "cmds": [
+      "curl -fsSL https://bun.sh/install | bash",
+      "# macOS: brew install git",
+      "brew install pkg-config",
+      "git clone https://github.com/getAsterisk/opcode.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/winfunc/opcode/main/README.md",
+    "readme_len": 12558
+  },
+  "jnMetaCode/agency-agents-zh": {
+    "cmds": [
+      "npm install -g agency-orchestrator",
+      "npm install agency-agents-zh"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/jnMetaCode/agency-agents-zh/main/README.md",
+    "readme_len": 57794
+  },
+  "nexu-io/openmotion": {
+    "cmds": [
+      "npx skills add nexu-io/openmotion --skill openmotion",
+      "npx skills add nexu-io/openmotion --list",
+      "npx skills add nexu-io/openmotion --skill openmotion-director openmotion-production openmotion-template-to-video openmotion-recreate openmotion-video-to-template"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/nexu-io/openmotion/main/README.md",
+    "readme_len": 64683
+  },
+  "kortix-ai/CompanyOS": {
+    "cmds": [
+      "curl -fsSL https://kortix.com/install | bash"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/kortix-ai/CompanyOS/main/README.md",
+    "readme_len": 16971
+  },
+  "wanshuiyin/Auto-claude-code-research-in-sleep": {
+    "cmds": [
+      "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git",
+      "npm install -g @openai/codex && codex login       # one-time ChatGPT login; the reviewer model comes from ~/.codex/config.toml",
+      "pip install deepxiv-sdk",
+      "pip install exa-py",
+      "npm install -g @openai/codex",
+      "brew install --cask mactex    # or: brew install basictex",
+      "brew install poppler          # provides pdfinfo",
+      "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git ~/aris_repo"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/wanshuiyin/Auto-claude-code-research-in-sleep/main/README.md",
+    "readme_len": 117698
+  },
+  "teng-lin/notebooklm-py": {
+    "cmds": [
+      "pip install \"notebooklm-py[android,browser]\"",
+      "pip install \"notebooklm-py[browser]\"",
+      "uv add notebooklm-py                    # or, inside a virtualenv: pip install notebooklm-py",
+      "npx skills add teng-lin/notebooklm-py"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/teng-lin/notebooklm-py/main/README.md",
+    "readme_len": 25025
+  },
+  "microsoft/SkillOpt": {
+    "cmds": [
+      "pip install -e \".[webui]\""
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/microsoft/SkillOpt/main/README.md",
+    "readme_len": 11924
+  },
+  "greensock/gsap-skills": {
+    "cmds": [
+      "npx skills add https://github.com/greensock/gsap-skills",
+      "npx skills add https://github.com/greensock/gsap-skills --agent antigravity"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/greensock/gsap-skills/main/README.md",
+    "readme_len": 7654
+  },
+  "google-labs-code/stitch-skills": {
+    "cmds": [
+      "npx skills add google-labs-code/stitch-skills --skill '*'",
+      "npx skills add google-labs-code/stitch-skills --skill '*' -a <agent> -g",
+      "npx skills add google-labs-code/stitch-skills",
+      "git clone https://github.com/google-labs-code/stitch-skills.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/main/README.md",
+    "readme_len": 17412
+  },
+  "OthmanAdi/planning-with-files": {
+    "cmds": [
+      "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
+      "npx skills add OthmanAdi/planning-with-files --skill planning-with-files-ar -g",
+      "npx skills add OthmanAdi/planning-with-files --skill planning-with-files-de -g",
+      "npx skills add OthmanAdi/planning-with-files --skill planning-with-files-es -g",
+      "npx skills add OthmanAdi/planning-with-files --skill planning-with-files-zh -g",
+      "npx skills add OthmanAdi/planning-with-files --skill planning-with-files-zht -g",
+      "/plugin marketplace add OthmanAdi/planning-with-files",
+      "/plugin install planning-with-files@planning-with-files"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/OthmanAdi/planning-with-files/master/README.md",
+    "readme_len": 128105
+  },
+  "kajisho5/ffmpeg-skill": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/README.md",
+    "readme_len": 18779
+  },
+  "tanweai/pua": {
+    "cmds": [
+      "npx skills add tanweai/pua --skill pua-en",
+      "git clone https://github.com/tanweai/pua ~/.claude/plugins/pua",
+      "curl -o ~/.codex/skills/pua/SKILL.md \\",
+      "curl -o .agents/skills/pua/SKILL.md \\",
+      "npx skills add tanweai/pua --skill pua-trae -a trae -y",
+      "curl -o .kiro/skills/pua/SKILL.md \\",
+      "curl -o ~/.codebuddy/skills/pua/SKILL.md \\",
+      "curl -o .codebuddy/skills/pua/SKILL.md \\"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/tanweai/pua/main/README.md",
+    "readme_len": 35280
+  },
+  "gamedev-skills/awesome-gamedev-agent-skills": {
+    "cmds": [
+      "npx skills add gamedev-skills/awesome-gamedev-agent-skills -y",
+      "Run `npx skills add gamedev-skills/awesome-gamedev-agent-skills -y` in this project. Then"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/README.md",
+    "readme_len": 31476
+  },
+  "erkamyaman/rust-anything": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/erkamyaman/rust-anything/main/README.md",
+    "readme_len": 28528
+  },
+  "larksuite/cli": {
+    "cmds": [
+      "git clone https://github.com/larksuite/cli.git",
+      "npx skills add larksuite/cli -y -g"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/larksuite/cli/main/README.md",
+    "readme_len": 19611
+  },
+  "dreammis/social-auto-upload": {
+    "cmds": [
+      "npx skills add dreammis/social-auto-upload --skill douyin-upload"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/dreammis/social-auto-upload/main/README.md",
+    "readme_len": 15567
+  },
+  "backnotprop/plannotator": {
+    "cmds": [
+      "curl -fsSL https://plannotator.ai/install.sh | bash",
+      "curl -fsSL https://plannotator.ai/install.sh | bash -s -- --minimal",
+      "curl -fsSL https://plannotator.ai/install.sh | bash -s -- --version vX.Y.Z",
+      "curl -fsSL https://plannotator.ai/install.sh | bash -s -- --verify-attestation"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/backnotprop/plannotator/main/README.md",
+    "readme_len": 30770
+  },
+  "nidhinjs/prompt-master": {
+    "cmds": [
+      "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/nidhinjs/prompt-master/main/README.md",
+    "readme_len": 22406
+  },
+  "AgriciDaniel/claude-obsidian": {
+    "cmds": [
+      "git clone https://github.com/AgriciDaniel/claude-obsidian.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/AgriciDaniel/claude-obsidian/main/README.md",
+    "readme_len": 23846
+  },
+  "ConardLi/garden-skills": {
+    "cmds": [
+      "npx skills add ConardLi/garden-skills",
+      "npx skills add ConardLi/garden-skills -s web-design-engineer",
+      "npx skills add ConardLi/garden-skills -s gpt-image-2 --global",
+      "npx skills add ConardLi/garden-skills -s kb-retriever -a claude-code",
+      "npx skills add ConardLi/garden-skills/tree/web-design-engineer-v1.0.0/skills/web-design-engineer",
+      "/plugin marketplace add ConardLi/garden-skills",
+      "/plugin install presentation-skills@garden-skills",
+      "/plugin install web-design-skills@garden-skills"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/ConardLi/garden-skills/main/README.md",
+    "readme_len": 48985
+  },
+  "eclipse-theia/theia": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/eclipse-theia/theia/master/README.md",
+    "readme_len": 7328
+  },
+  "wasp-lang/open-saas": {
+    "cmds": [
+      "npm i -g @wasp/cli"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/wasp-lang/open-saas/main/README.md",
+    "readme_len": 7201
+  },
+  "alibaba/zvec": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/alibaba/zvec/main/README.md",
+    "readme_len": 10219
+  },
+  "Imbad0202/academic-research-skills-codex": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Imbad0202/academic-research-skills-codex/main/README.md",
+    "readme_len": 34112
+  },
+  "OrchestratorInc/agent-orchestrator": {
+    "cmds": [
+      "brew install --cask agent-orchestrator"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/OrchestratorInc/agent-orchestrator/main/README.md",
+    "readme_len": 23855
+  },
+  "travisvn/awesome-claude-skills": {
+    "cmds": [
+      "/plugin marketplace add anthropics/skills"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/travisvn/awesome-claude-skills/main/README.md",
+    "readme_len": 21700
+  },
+  "NanmiCoder/cc-haha": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/NanmiCoder/cc-haha/main/README.md",
+    "readme_len": 13116
+  },
+  "genspark-ai/genoffice": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/genspark-ai/genoffice/main/README.md",
+    "readme_len": 59998
+  },
+  "eigent-ai/eigent": {
+    "cmds": [
+      "git clone https://github.com/eigent-ai/eigent.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/eigent-ai/eigent/main/README.md",
+    "readme_len": 20508
+  },
+  "Leonxlnx/cinetic": {
+    "cmds": [
+      "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+      "/plugin marketplace add Leonxlnx/cinetic",
+      "/plugin install cinetic@cinetic",
+      "python -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/README.md",
+    "readme_len": 10234
+  },
+  "yusufkaraaslan/Skill_Seekers": {
+    "cmds": [
+      "python -m pip install \"skill-seekers[ui]\"",
+      "git clone https://github.com/yusufkaraaslan/Skill_Seekers.git",
+      "python -m pip install -e \".[ui]\"",
+      "python -m pip install \"skill-seekers[mcp]\""
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/yusufkaraaslan/Skill_Seekers/main/README.md",
+    "readme_len": 14997
+  },
+  "Orchestra-Research/AI-Research-SKILLs": {
+    "cmds": [
+      "/plugin marketplace add orchestra-research/AI-research-SKILLs",
+      "/plugin install fine-tuning@ai-research-skills        # Axolotl, LLaMA-Factory, PEFT, Unsloth",
+      "/plugin install post-training@ai-research-skills      # TRL, GRPO, OpenRLHF, SimPO, verl, slime, miles, torchforge",
+      "/plugin install inference-serving@ai-research-skills  # vLLM, TensorRT-LLM, llama.cpp, SGLang",
+      "/plugin install distributed-training@ai-research-skills",
+      "/plugin install optimization@ai-research-skills"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/Orchestra-Research/AI-Research-SKILLs/main/README.md",
+    "readme_len": 45841
+  },
+  "doorlessai/stickman-video-director": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/doorlessai/stickman-video-director/main/README.md",
+    "readme_len": 68251
+  },
+  "krillinai/OpenCreator": {
+    "cmds": [
+      "git clone https://github.com/krillinai/OpenCreator.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/krillinai/OpenCreator/main/README.md",
+    "readme_len": 29849
+  },
+  "composio-community/awesome-codex-skills": {
+    "cmds": [
+      "git clone https://github.com/ComposioHQ/awesome-codex-skills.git"
+    ],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/composio-community/awesome-codex-skills/master/README.md",
+    "readme_len": 15487
+  },
+  "kubesphere/kubesphere": {
+    "cmds": [],
+    "snippet": "",
+    "readme_url": "https://raw.githubusercontent.com/kubesphere/kubesphere/master/README.md",
+    "readme_len": 11642
+  }
+}

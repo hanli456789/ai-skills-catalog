@@ -1,0 +1,34 @@
+{
+  "topic_claude_skills": {
+    "total": 26173,
+    "fetched": 100
+  },
+  "topic_agent_skills": {
+    "total": 73076,
+    "fetched": 100
+  },
+  "topic_claude_code": {
+    "total": 169381,
+    "fetched": 100
+  },
+  "claude_skill_name": {
+    "total": 151295,
+    "fetched": 100
+  },
+  "awesome_claude_skills": {
+    "total": 898,
+    "fetched": 100
+  },
+  "codex_skills": {
+    "total": 66187,
+    "fetched": 100
+  },
+  "ai_agent_skills": {
+    "total": 62974,
+    "fetched": 100
+  },
+  "skills_mcp": {
+    "total": 44485,
+    "fetched": 100
+  }
+}

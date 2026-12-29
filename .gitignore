@@ -1,0 +1,5 @@
+# 本地预览截图与临时脚本，不进入线上仓库
+preview/
+*.png
+shot.py
+__pycache__/
