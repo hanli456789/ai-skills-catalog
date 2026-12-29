@@ -8,7 +8,7 @@
 import json, os, sys, time, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CAT = os.path.join(HERE, "catalog.json")
+CAT = os.path.join(HERE, "data", "catalog.json")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 BATCH = 40
 
