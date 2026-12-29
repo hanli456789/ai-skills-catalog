@@ -1,0 +1,550 @@
+0	morluto/rea	工具/平台	Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
+1	affaan-m/ECC	合集/市场	The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+2	NousResearch/hermes-agent	工具/平台	The agent that grows with you
+3	multica-ai/andrej-karpathy-skills	合集/市场	A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
+4	stablyai/orca	工具/平台	Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+5	DietrichGebert/ponytail	合集/市场	Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+6	farion1231/cc-switch	工具/平台	A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+7	langgenius/dify	工具/平台	Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to pr
+8	Snailclimb/JavaGuide	教程/资源	从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。
+9	Shubhamsaboo/awesome-llm-apps	单个技能	100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+10	paperclipai/paperclip	工具/平台	The open-source app everyone uses to manage agents at work
+11	pingdotgg/t3code	工具/平台	The best way to control Claude Code, Codex and more from any computer or phone
+12	nexu-io/open-design	工具/平台	The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your tea
+13	ruvnet/RuView	工具/平台	π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+14	KnowifyLab/Understand-Anything	合集/市场	Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, 
+15	cheaper-inference/OmniRoute	工具/平台	~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, en
+16	lobehub/lobehub	工具/平台	🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
+17	shareAI-lab/learn-claude-code	工具/平台	Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1
+18	asgeirtj/system_prompts_leaks	工具/平台	Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, Ope
+19	code-yeongyu/oh-my-openagent	工具/平台	OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
+20	emilkowalski/skills	合集/市场	Skills for Designers and Engineers.
+21	ayghri/i-have-adhd	工具/平台	A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+22	Gathin23/cleanyourtv	工具/平台	Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+23	gsd-build/get-shit-done	工具/平台	A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.
+24	router-for-me/CLIProxyAPI	工具/平台	Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GP
+25	hesreallyhim/awesome-claude-code	合集/市场	A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropi
+26	zylon-ai/private-gpt	工具/平台	Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.
+27	herdrdev/herdr	工具/平台	the runtime your coding agents live on
+28	CherryHQ/cherry-studio	工具/平台	Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
+29	yetone/magpie	工具/平台	Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the 
+30	jeecgboot/JeecgBoot	工具/平台	一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型
+31	LibreChat-AI/LibreChat	工具/平台	The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpre
+32	zhayujie/CowAgent	工具/平台	Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight,
+33	Wei-Shaw/sub2api	工具/平台	Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
+34	luongnv89/claude-howto	工具/平台	A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
+35	Donchitos/Claude-Code-Game-Studios	工具/平台	Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
+36	volcengine/OpenViking	工具/平台	Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
+37	chatboxai/chatbox	工具/平台	Powerful AI Client
+38	JCodesMore/ai-website-cloner-template	工具/平台	Clone any website with one command using AI coding agents
+39	langfuse/langfuse	工具/平台	🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every ag
+40	agentscope-ai/QwenPaw	工具/平台	Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
+41	AgriciDaniel/claude-seo	合集/市场	Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt)
+42	iOfficeAI/AionUi	工具/平台	Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!
+43	topoteretes/cognee	工具/平台	Cognee: AI Memory for Agents
+44	decolua/9router	工具/平台	Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit lim
+45	alibaba/nacos	工具/平台	an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.
+46	milind-soni/OpenMausBot	工具/平台	Open-source Grok Bot alternative with a virtual machine that bots can use
+47	tirth8205/code-review-graph	工具/平台	Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on revi
+48	atuinsh/atuin	工具/平台	✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
+49	TencentCloud/TencentDB-Agent-Memory	工具/平台	TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) 
+50	alirezarezvani/claude-skills	合集/市场	410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more 
+51	QwenLM/qwen-code	工具/平台	Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
+52	yikart/AiToEarn	工具/平台	Let's use AI to Earn!
+53	nanocoai/nanoclaw	工具/平台	Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor,
+54	NVIDIA/SkillSpector	单个技能	Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex,
+55	gastownhall/beads	工具/平台	Beads - A memory upgrade for your coding agent
+56	jarrodwatts/claude-hud	合集/市场	A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress
+57	manaflow-ai/cmux	工具/平台	Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
+58	getpaseo/paseo	工具/平台	Orchestrate multiple coding agents from desktop and mobile
+59	onlook-dev/onlook	工具/平台	The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer t
+60	google/elephant-goldfish-model	工具/平台	Open-source plugin for designing and reviewing software with agents
+61	xerj-org/xerj	工具/平台	AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without 
+62	titanwings/distilly	单个技能	Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
+63	pascalorg/editor	工具/平台	Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
+64	slopus/happy	工具/平台	Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.
+65	flipped-aurora/gin-vue-admin	工具/平台	🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，企业级业务AI+开发解决方案，内置mcp辅助服务，内置skills管理，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显隐可控组件、分页封装、多点登录拦截、资源权限、上传下载、代码生成器、表单生成器和可配置的导入导出等开发必备功能。
+66	steipete/CodexBar	工具/平台	Show usage stats for OpenAI Codex and Claude Code, without having to login.
+67	jnMetaCode/agency-agents-zh	工具/平台	🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。
+68	winfunc/opcode	工具/平台	A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.
+69	eclipse-theia/theia	工具/平台	Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI
+70	nexu-io/openmotion	单个技能	The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Ree
+71	kortix-ai/CompanyOS	工具/平台	Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one gi
+72	teng-lin/notebooklm-py	工具/平台	Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Pyth
+73	greensock/gsap-skills	单个技能	Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and 
+74	microsoft/SkillOpt	工具/平台	SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best
+75	tanweai/pua	单个技能	你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。 一个agent使用的高能动性的skill。 Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (https://www.minwei.wan
+76	google-labs-code/stitch-skills	单个技能	A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, 
+77	gamedev-skills/awesome-gamedev-agent-skills	单个技能	Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router
+78	kajisho5/ffmpeg-skill	单个技能	Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, C
+79	erkamyaman/rust-anything	工具/平台	Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and 
+80	larksuite/cli	工具/平台	The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Ma
+81	dreammis/social-auto-upload	单个技能	自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
+82	backnotprop/plannotator	工具/平台	The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
+83	composio-community/awesome-codex-skills	单个技能	A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
+84	nidhinjs/prompt-master	单个技能	A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention
+85	AgriciDaniel/claude-obsidian	工具/平台	Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI n
+86	ConardLi/garden-skills	单个技能	ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
+87	kubesphere/kubesphere	工具/平台	The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️
+88	wasp-lang/open-saas	工具/平台	A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stri
+89	alibaba/zvec	工具/平台	A lightweight, lightning-fast, in-process vector database
+90	OrchestratorInc/agent-orchestrator	工具/平台	Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ coding agents.
+91	Imbad0202/academic-research-skills-codex	单个技能	Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows
+92	travisvn/awesome-claude-skills	合集/市场	A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
+93	genspark-ai/genoffice	工具/平台	Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and C
+94	eigent-ai/eigent	工具/平台	Eigent: The Open Source and Free Alternative to Claude Cowork
+95	NanmiCoder/cc-haha	合集/市场	本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi
+96	yusufkaraaslan/Skill_Seekers	工具/平台	Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
+97	Orchestra-Research/AI-Research-SKILLs	合集/市场	Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent wi
+98	Leonxlnx/cinetic	单个技能	Cinematic launch films and motion design from code, directed by your coding agent.
+99	doorlessai/stickman-video-director	工具/平台	AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & o
+100	krillinai/OpenCreator	工具/平台	Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create video
+101	Jakeschincariol/instagram-agent-skill	单个技能	Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
+102	NevaMind-AI/memU	工具/平台	Personal memory across agents
+103	lsdefine/GenericAgent	工具/平台	Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption
+104	MengTo/Skills	单个技能	Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+105	patch-gg/pixelfx	工具/平台	244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
+106	EverMind-AI/EverOS	工具/平台	Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.
+107	Jakeschincariol/day-trader-skill	单个技能	11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.
+108	SnailSploit/Claude-Red	单个技能	claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level me
+109	helloianneo/ian-xiaohei-illustrations	工具/平台	中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill
+110	Jakeschincariol/replica-skill	单个技能	Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
+111	Ryze-AI-Adgent/open-seo-mcp-claude-skills	单个技能	Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
+112	tw93/Kami	工具/平台	👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
+113	Jeffallan/claude-skills	合集/市场	71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.
+114	MemTensor/MemOS	工具/平台	Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.
+115	PopostAI/popost	工具/平台	Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 
+116	zubair-trabzada/geo-seo-claude	教程/资源	GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specif
+117	mjmirza/app-store-compliance	教程/资源	Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks,
+118	Jakeschincariol/youtube-agent-skill	单个技能	Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcr
+119	AgriciDaniel/claude-ads	工具/平台	Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X):
+120	chuspeeism/dashi-ppt-skill	单个技能	An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.
+121	miqdadbadjuber/anti-slop	工具/平台	Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+122	0x0funky/agent-sprite-forge	工具/平台	Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+123	mobile-next/mobile-mcp	工具/平台	Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.
+124	Agents365-ai/drawio-skill	单个技能	Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture 
+125	tradermonty/claude-trading-skills	单个技能	Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+126	aden-hive/hive	工具/平台	Multi-Agent Harness for Production AI
+127	mcp-use/mcp-use	工具/平台	The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.
+128	alchaincyf/zhangxuefeng-skill	单个技能	张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
+129	mutonby/openshorts	工具/平台	Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the
+130	x-hw/amazing-qr	工具/平台	💮 amazing QRCode generator (supporting animated gif) - amazing 二维码生成器（支持 gif 动态图片二维码）
+131	anbeime/skill	合集/市场	收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill libra
+132	numman-ali/openskills	单个技能	Universal skills loader for AI coding agents - npm i -g openskills
+133	BehiSecc/awesome-claude-skills	合集/市场	A curated list of Claude Skills.
+134	ykdojo/claude-code-tips	工具/平台	45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx
+135	rehan-remade/universal-modder	工具/平台	Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing
+136	qiye45/wechatDownload	合集/市场	微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用
+137	ScrapeCreators/social-media-research-skills	单个技能	AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more.
+138	Ryze-AI-Adgent/marketing-engineering-skills	单个技能	Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp 
+139	kaankiziltug/logo-design-skill	单个技能	A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
+140	arjun988/blender-skills	单个技能	94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+141	dickwu/apple-design-skill	单个技能	Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.
+142	unoplatform/uno	工具/平台	Open-source platform for building cross-platform native Mobile, Web, Desktop, and Embedded apps from a single C#/XAML codebase. Work from any IDE/CLI with Hot Reload, Visual Design
+143	Gentleman-Programming/gentle-ai	工具/平台	Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills,
+144	diet103/claude-code-infrastructure-showcase	工具/平台	Examples of my Claude Code infrastructure with skill auto-activation, hooks, and agents
+145	zenstory-ai/oh-story	合集/市场	网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels
+146	backnotprop/pstack	工具/平台	Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
+147	eze-is/web-access	工具/平台	给你的本机 Agent（如 Claude Code、Grok Bot 等）装上完整联网能力的 Skill：三层通道调度 + 浏览器 CDP + 并行分治，自动积累站点经验，不断优化联网效率
+148	WenyuChiou/awesome-agentic-ai-zh	合集/市场	A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。
+149	Master-cai/Research-Paper-Writing-Skills	单个技能	Skill package for ML/CV/NLP paper writing, curated and adapted from Prof. Peng Sida's open notes for Codex, Claude Code, and Gemini.
+150	alchaincyf/huashu-art-motion	工具/平台	艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。
+151	sergebulaev/linkedin-skills	合集/市场	Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cad
+152	trailofbits/skills	单个技能	Trail of Bits skills for security research, vulnerability detection, and audit workflows
+153	mvschwarz/openrig	工具/平台	Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
+154	Oldcircle/geo-sleuth	工具/平台	An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Code
+155	gosom/google-maps-scraper	工具/平台	Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or
+156	tryatlas/atlas	工具/平台	Source control for agents. Use multiple coding agents, track their changes and query them in one place
+157	SimoneAvogadro/android-reverse-engineering-skill	单个技能	Claude Code skill to support Android app's reverse engineering
+158	ningzimu/codex-ppt-skill	单个技能	GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents
+159	EvoMap/evolver	工具/平台	The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai
+160	op7418/guizang-social-card-skill	单个技能	🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 +
+161	JetBrains/thinkrail	工具/平台	ThinkRail is the agentic IDE that gets better every time you use it
+162	automazeio/ccpm	工具/平台	Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.
+163	deanpeters/Product-Manager-Skills	单个技能	Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
+164	EL4CTEO/fast-anything	工具/平台	Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
+165	YaoApp/yao	工具/平台	✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.
+166	osaurus-ai/osaurus	工具/平台	Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
+167	xingkongliang/skills-manager	单个技能	A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+168	GetStream/Agents	工具/平台	Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory
+169	xixu-me/xget	工具/平台	Ultra-high-performance, secure, all-in-one acceleration engine for developer resources
+170	AIScientists-Dev/academic-humanizer	工具/平台	Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.
+171	ZSeven-W/op-studio	工具/平台	OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GL
+172	Tencent/AI-Infra-Guard	工具/平台	A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
+173	eternityspring/shuohao-skills	单个技能	AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claud
+174	EL4CTEO/blender-skills	单个技能	Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+175	gepa-ai/gepa	工具/平台	Optimize prompts, code, and more with AI-powered Reflective Optimization
+176	nexu-io/opengame	工具/平台	The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam
+177	mromidev/claude-animated-shorts	工具/平台	Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion
+178	WorldFlowAI/everything-claude-code	工具/平台	Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development
+179	htdt/godogen	工具/平台	Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well
+180	xerrors/Yuxi	工具/平台	可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.
+181	PleasePrompto/notebooklm-skill	单个技能	Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers f
+182	Cocoon-AI/architecture-diagram-generator	工具/平台	Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG files. Works as a Claude AI skill.
+183	FlorianBruniaux/claude-code-ultimate-guide	教程/资源	The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
+184	tw93/Waza	工具/平台	🥷 Engineering habits you already know, turned into skills AI assistants like Claude Code, Codex and Cursor can run.
+185	danyuchn/asd-ste100-skill	单个技能	ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.
+186	LiamGvchi/gc-minimal-zine-poster	工具/平台	Codex skill for generating quiet minimal zine-style editorial poster prompts and images.
+187	Devin-AXIS/iPolloWork	工具/平台	An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and edi
+188	refly-ai/refly	工具/平台	The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot 🦞· APIs for Lovable · Bots for Slack & Lark/Fei
+189	doorlessai/explainer-video	工具/平台	Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Cl
+190	alchaincyf/darwin-skill	单个技能	达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.
+191	internet-court/internet-court-skill	单个技能	The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent 
+192	tech-leads-club/agent-skills	单个技能	The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.
+193	Jakeschincariol/founder-skill	单个技能	Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agen
+194	larashero3-dotcom/lieflat-charts	工具/平台	Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。
+195	QingYunA/answer-me-with-html	工具/平台	Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
+196	TokenRhythm/opensquilla	教程/资源	OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density
+197	conorbronsdon/avoid-ai-writing	工具/平台	Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.
+198	s1dashu/ip-as-logo-skill	单个技能	A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.
+199	anysearch-ai/anysearch-skill	单个技能	Unified real-time search engine skill for AI agents. Supports general web search, vertical domain search, parallel batch search, and full-page content extraction.
+200	rlaope/oh-my-hermes	工具/平台	⚚ The agentic coding framework built for hermes agent
+201	wiltodelta/remove-ai-watermarks	工具/平台	Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for Synth
+202	twostraws/SwiftUI-Agent-Skill	单个技能	SwiftUI agent skill for Claude Code, Codex, and other AI tools.
+203	jacob-bd/gemini-notebook-mcp-cli	工具/平台	Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.
+204	nateherkai/scroll-craft	工具/平台	An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.
+205	kucherenko/jscpd	工具/平台	Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.
+206	joeseesun/qiaomu-anything-to-notebooklm	工具/平台	Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.
+207	WUBING2023/PaperSpine	工具/平台	Open-source AI for Science Skill for research agents. Review literature, run analyses, make scientific figures, and deliver editable papers from chat.
+208	google/agents-cli	工具/平台	The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
+209	dotnet/skills	单个技能	Repository for skills to assist AI coding agents with .NET and C#
+210	op7418/CodePilot	工具/平台	A multi-model AI agent desktop client — connect any AI provider, extend with MCP & skills, control from your phone. Built with Electron + Next.js.
+211	heilcheng/awesome-agent-skills	合集/市场	Tutorials, Guides and Agent Skills Directories
+212	didilili/ai-agents-from-zero	教程/资源	🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径 + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 
+213	browser-act/skills	单个技能	Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session o
+214	ModelEngine-Group/nexent	工具/平台	Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in 
+215	Appllama/appllama-skills	单个技能	A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.
+216	ikaijua/Awesome-AITools	合集/市场	This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!
+217	Q00/ouroboros	工具/平台	Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Ge
+218	zenstory-ai/drama-skills	合集/市场	AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics
+219	Sylinko/Everywhere	工具/平台	On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps.
+220	0xNyk/awesome-hermes-agent	合集/市场	Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
+221	scenario-labs/skills	单个技能	Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the 
+222	michael-denyer/pstack-claude	工具/平台	Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigo
+223	brycewang-stanford/Auto-Empirical-Research-Skills	合集/市场	🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 79 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：79 
+224	aicodeking/leanrea	工具/平台	One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper.
+225	mcncarl/yichen-skills	单个技能	公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving, transcription and publishing. For Claude Code and Codex. P
+226	t3dotgg/tstack	工具/平台	The agent skills I use every day. Works with Claude Code and Codex.
+227	zenbu-labs/terminal-browser	工具/平台	A real browser inside your terminal
+228	erkamyaman/unslop-anything	工具/平台	Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+229	nickrunning/wechat-selkies	工具/平台	基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。
+230	liustack/modlens	工具/平台	The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 
+231	NVIDIA/SkillEvaluator	单个技能	Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluatio
+232	inkeep/openknowledge	工具/平台	Beautiful, AI-native markdown IDE and LLM wiki
+233	Jakeschincariol/linkedin-agent-skill	单个技能	Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips the AI fingerprint and
+234	oil-oil/oil-ui	工具/平台	UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
+235	aldegad/sprite-gen	工具/平台	Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill.
+236	IvanMurzak/Unity-MCP	工具/平台	AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a to
+237	benjitaylor/skills	单个技能	Skills for AI coding agents.
+238	google-antigravity/antigravity-sdk-python	工具/平台	A Python library for building AI agents that leverage the full power of Google Antigravity.
+239	Leonxlnx/unlazy	工具/平台	Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies 
+240	zebbern/claude-code-guide	教程/资源	Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!
+241	yynxxxxx/Codex-X	单个技能	OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。
+242	isjiamu/gzh-design-skill	单个技能	把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.
+243	NVIDIA/skills	单个技能	Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end
+244	wondelai/skills	合集/市场	Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilo
+245	expo/skills	合集/市场	A collection of AI agent skills for working with Expo projects and Expo Application Services
+246	NiazMorshed2007/reanimate	工具/平台	A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.
+247	nowork-studio/notfair-plugin	工具/平台	Open-source marketing skills for Claude, Codex and other AI agents. Manage Google Ads, Microsoft Ads, Meta Ads and more with NotFair MCP. Includes SEO, GEO and analytics.
+248	antvis/mcp-server-chart	工具/平台	🤖 A visualization mcp & skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis.
+249	artemnovitckii/claude-animation-skills	单个技能	Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and you
+250	rebelytics/one-skill-to-rule-them-all	合集/市场	The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflows of your sessions (autonomous or human-led) into small skil
+251	lennney/stop-that-shit	工具/平台	Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding agents in Codex/GPT workflows: 
+252	aipoch/open-science	工具/平台	The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/
+253	bergside/awesome-design-skills	合集/市场	List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools
+254	Nanako0129/sepia	工具/平台	De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture 
+255	Ar9av/obsidian-wiki	工具/平台	Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
+256	AgenticResourceRegistry/AgenticResourceRegistry	工具/平台	Share and discover coding agent resources across your team. Self-hosted, Apache 2.0, works with Claude Code, Kiro, Cursor, Codex, Pi and more.
+257	gadievron/raptor	工具/平台	Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security too
+258	Netw0rkNoob/VulnClaw	工具/平台	基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「信息收集 → 漏洞发现 → 漏洞利用 → 报告生成」全流程。
+259	majidmanzarpour/threejs-game-skills	单个技能	Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+260	AlephAITech/WorkBuddyGuide	教程/资源	A practical, open-source guide to mastering WorkBuddy through real-world workflows.开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。
+261	evalstate/fast-agent	单个技能	Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support
+262	HughYau/qiushi-skill	单个技能	Qiushi-Skill: Build agents that investigate first, focus on the main contradiction, validate in practice, and keep pushing until the work is actually done. 求是Skill——从经典唯物辩证法与实践哲学中提
+263	AvdLee/SwiftUI-Agent-Skill	单个技能	Add expert SwiftUI Best Practices guidance to your AI coding tool (Agent Skills open format).
+264	gnekt/My-Brain-Is-Full-Crew	工具/平台	Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Cl
+265	samugit83/redamon	工具/平台	Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens 
+266	parcadei/Continuous-Claude-v3	工具/平台	Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with isolated context windows.
+267	alchaincyf/huashu-motion	工具/平台	让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
+268	nanaism/yomiyasu	工具/平台	AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese
+269	davepoon/buildwithclaude	合集/市场	A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw
+270	foryourhealth111-pixel/Vibe-Skills	单个技能	Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.
+271	runkids/skillshare	单个技能	📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
+272	0xsline/OpenChatCut	工具/平台	Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.
+273	geekjourneyx/md2wechat-skill	单个技能	面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。
+274	iart-ai/motion-skills	单个技能	56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installa
+275	aws/agent-toolkit-for-aws	工具/平台	Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
+276	FireRedTeam/FireRed-OpenStoryline	工具/平台	FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and pr
+277	UnderleveledBuilder/awesome-short-drama-skills	合集/市场	AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdr
+278	glitternetwork/pinme	工具/平台	Deploy Your Frontend in a Single Command. Claude Code Skills supported.
+279	wzyn20051216/solidworks-automation-skill	单个技能	Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.
+280	Natively-AI-assistant/natively-cluely-ai-assistant	工具/平台	Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. 
+281	DozenTwelve/Papermorph	工具/平台	An AI skill that turns books into animated, narrated, interactive web experiences
+282	codeaashu/claude-code	工具/平台	Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and han
+283	taishi-i/awesome-ChatGPT-repositories	合集/市场	A curated list of open source GitHub repositories related to ChatGPT, the OpenAI API, and Codex. Searchable via Claude Code and Codex skills.
+284	oil-oil/oil-motion	工具/平台	Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。
+285	caru-ini/stack-diagram	工具/平台	Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
+286	snyk/agent-scan	工具/平台	Security scanner for AI agents, MCP servers and agent skills.
+287	giancarloerra/SocratiCode	工具/平台	Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impac
+288	openags/paper-search-mcp	工具/平台	MCP, CLI, Skills for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.
+289	microsoft/skills	单个技能	Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents
+290	plugin87/ux-ui-agent-skills	单个技能	Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that
+291	addyosmani/web-quality-skills	单个技能	Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
+292	signerlabs/ShipSwift	工具/平台	Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules your coding agent can build from.
+293	Aaryan1524/Visualize	教程/资源	An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts a
+294	jeremylongshore/tons-of-skills-marketplace	合集/市场	Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com.
+295	rohitg00/pro-workflow	教程/资源	Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills
+296	rohitg00/awesome-claude-code-toolkit	合集/市场	A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 compa
+297	Mahanaicoach/google-maps-scraper-kit	工具/平台	Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTub
+298	andrew-babo/muse4ai	工具/平台	Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MC
+299	Jakeschincariol/trader-skill	单个技能	11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes.
+300	EricJujianZou/rederive	教程/资源	Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design d
+301	yctimlin/mcp_excalidraw	工具/平台	MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
+302	fengyiqicoder/awesome-fable-5.2	合集/市场	Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator c
+303	video-db/call.md	工具/平台	Turn meetings into live agent loops. Record, transcribe, and analyze meetings with real-time AI intelligence — before, during, and after calls.
+304	Illyism/seo-skills	单个技能	32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.
+305	romainsimon/paperasse	工具/平台	🇫🇷 Skills pour agents IA spécialisés dans la bureaucratie française : Comptable, Notaire, ...
+306	cbrock84/headcount	合集/市场	An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in 
+307	sixtysevenlf/dsh-blender-plugin	工具/平台	DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /ble
+308	mankidev/antialgorithm	工具/平台	Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.
+309	apify/agent-skills	合集/市场	Collection of Apify agent skills
+310	andyhuo520/digital-human-koubo	工具/平台	AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenCl
+311	DenisSergeevitch/agents-best-practices	工具/平台	Provider-neutral Agent Skill for Codex, Claude Code, and agentic harness design.
+312	appeeky/aso-skills	单个技能	AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent Skills-co
+313	xu-xiang/everything-claude-code-zh	工具/平台	everything-claude-code 中文翻译项目：完整的 Claude Code 配置集合（agents, skills, hooks, commands, rules, MCPs）。源自 Anthropic 黑客松获胜者的实战配置，助力中文工程师高效理解与使用 Claude Code。
+314	Prat011/awesome-llm-skills	合集/市场	A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents
+315	dacnay816y62-hub/cinema-dna-21x9x3	工具/平台	梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示词 + HTML 工作台；实际生成依赖可
+316	brycewang-stanford/Awesome-Journal-Skills	合集/市场	Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification, writing, submissio
+317	datawhalechina/agent-skills-with-anthropic	单个技能	本项目围绕吴恩达老师在DeepLearning.AI出品的agent-skills-with-anthropic系列课程，为学习者打造中文翻译与知识整理教程。项目提供课程内容翻译、知识点梳理和示例代码解读等内容，欢迎大家Star!
+318	helloianneo/ian-handdrawn-ppt	工具/平台	中文手绘技术 PPT 整页图像生成 Skill | 21:9 封面 + 16:9 正文配图 | PNG 输出
+319	hashgraph-online/awesome-ai-plugins	合集/市场	A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and Mor
+320	Raymondhou0917/speak-human-tw	工具/平台	「說人話」：繁體中文的去 AI 味改寫 skill。抓 38 種 AI 寫作痕跡，順手校正中國用語與半形標點，給 Claude Code / Codex / Cursor 用。
+321	rohitg00/awesome-claude-design	合集/市场	Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes.
+322	LifelongLazyLearner/qu-ai-wei	单个技能	去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill
+323	Tomsawyerhu/Chinese-WebNovel-Skill	单个技能	中文网文小说写作skill
+324	maxbogo/awesome-ai-tools-for-ui	合集/市场	Curated list of awesome AI tools to build beautiful UI/UX.
+325	aicodedecode/awesome-muse-skills	合集/市场	3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by A
+326	taishi-i/awesome-japanese-nlp-resources	合集/市场	A curated list of resources for Japanese natural language processing (NLP): Python libraries, LLMs, dictionaries, corpora, and datasets. Includes Claude Code and Codex skills to se
+327	new-silvermoon/awesome-android-agent-skills	合集/市场	A collection of standardized Agent Skills to teach GitHub Copilot, Claude, Gemini and Cursor about modern Android development (Kotlin, Jetpack Compose, etc.).
+328	dualface/ste-zh	工具/平台	Agent skill: 按 ASD-STE100 (Simplified Technical English) 原则用中文向用户汇报结果
+329	JackyST0/awesome-agent-skills	合集/市场	🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具
+330	mikiarlo3/awesome-growth-hacking-skills	合集/市场	Find agentic growth hacking skills for Claude, ChatGPT, Manus | by enso.bot
+331	karanb192/awesome-claude-skills	合集/市场	🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, a
+332	LeastBit/Claude_skills_zh-CN	单个技能	Anthropics/skills中文学习版本 来自：https://github.com/anthropics/skills
+333	devcxl/mattpocock-skills-zh	单个技能	Matt Pocock 技能集的中文翻译版 — 地道中文，原汁原味的技术术语。基于 mattpocock/skills 复刻。每日中午12点钟同步
+334	liyupi/awesome-vibe-coding-websites	合集/市场	Vibe coding library: 1010+ AI website templates, 160+ shadcn React & Tailwind UI components, 140+ 60fps motion & video effects & 80 free DESIGN.md design systems by 17 AI models (C
+335	qdleader/Awesome-AI-Pedia	合集/市场	🔥🔥🔥 A Comprehensive Collection of AI/ML Knowledge, Papers, Courses, and Tools. (AI 知识大全，包含skills、claude code、cursor工具和学习路径)
+336	Akillll-DuoHe/fy-code-animation	工具/平台	把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色表演、四案音乐与音效、检查返修。
+337	chuspeeism/dashi-animationstyle	工具/平台	把一段中文知识口播做成 7 种画风的讲解动画（Claude Code skill）：画面由 Claude 写 HTML/Canvas 代码逐帧画出，不用生图模型
+338	hi-nikola/hand-drawn-explainer-video-nikola	工具/平台	中文手绘知识讲解视频 Codex Skill：逐笔故事、双语义岛、让怪诞小黑动起来与程序动画
+339	tizzy916/humanities-writing-companion	单个技能	End-to-end humanities writing assistant — an Agent Skill (open SKILL.md format). 11 modes from Socratic research-question sharpening through AI-use disclosure. Bilingual (EN/中文), d
+340	helloianneo/awesome-claude-code-skills	合集/市场	Claude Code 最实用的 Skills / Agents / Plugins 精选合集 | 50+ 精选 | 按场景分类 | 带推荐等级 | 复制即装
+341	Gostyan/docx-skill-4-cn-paper	单个技能	中文论文常用排版格式Skills，适用于课程论文、数模竞赛、毕业论文等场景，让llm agent写word论文或者将.md转.docx时可调用
+342	cclank/lanshu-awesome-ai-video-kit	合集/市场	做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论
+343	UnderleveledBuilder/awesome-social-media-skills	合集/市场	自媒体运营 Skill（技能包）精选：小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布和数据，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for social media: Xiaoho
+344	menkesu/awesome-pm-skills	合集/市场	Product management workflows grounded in Lenny's Podcast, for Claude Code, Codex, and Cursor.
+345	GresonKwan/JobOK	工具/平台	Job OK: 面向中文求职者的证据驱动求职 Agent Skill，支持优势挖掘、岗位匹配、简历优化、面试训练和投递跟踪。
+346	leter/zh-tech-writing	教程/资源	写中文技术文档的 Agent Skill，基于阮一峰《中文技术文档的写作规范》：短句、平实、没有 AI 腔
+347	vtroisWhite/andrej-karpathy-skills	单个技能	中文翻译: https://github.com/forrestchang/andrej-karpathy-skills
+348	jingtai123/Novel-Control-Station-Skill	单个技能	非常强大的中文长篇小说创作技能（支持马拉松模式），使用项目控制机制，文档驱动、动态状态更新、图式回忆辅助，总结名家经验的超级小说创作技能！它是在把 AI 从“会生成故事”升级成“能统筹、能控盘、能维持、能跑完整本中文小说”的创作系统。
+349	redbaronyyyyy-eng/humanizer-zh-academic	工具/平台	🎓 降低中文学术写作 AIGC 检测率的 Claude Code Skill | Reduce AIGC detection rate for Chinese academic writing
+350	kael-odin/awesome-academic-research-skills	合集/市场	面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库
+351	imraywang/rayskills	单个技能	Ray 制作的中文 AI Skills：写长文和口播稿、做封面和解说视频、存公众号和 X 草稿。支持 Claude Code、Codex、WorkBuddy。
+352	haiou-666/haiou-codex	工具/平台	海鸥 codeX 版 海鸥 codeX 版是一套面向 Codex 的本地增强配置包，通过自定义 AGENTS.md、模块化 Prompt 和专业 Skill，为 Codex 增加更直接的中文技术人格与安全研究工作流。
+353	Pluviobyte/claude-ban-clean	工具/平台	中文优先的 Claude 本机安全清理 Skill：只读审计、备份校验、定向清理，保护对话历史与工具配置
+354	w95/awesome-claude-corporate-skills	合集/市场	166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer suc
+355	Charliecl-Lau/HireReady	工具/平台	An AI agent skill for job seekers: benchmark your resume against documented peers, rewrite it from facts you confirm, and prepare applications you submit yourself. Works with Claud
+356	frankxai/awesome-motion-design-agent-skills	合集/市场	Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.
+357	tommyjepsen/awesome-ux-skills	合集/市场	UX & AI Product designs skills for Claude, Codex etc.
+358	gnipbao/minimax-h3-video-reverse-skill	单个技能	MiniMax H3 视频反推 Skill：真实镜头、首帧与动态提示词、AUTO/T2VA/I2V/DUAL，附中文教程与验证工具。
+359	zarockfat/zgg-find-ecommerce-skills	单个技能	张滚滚的电商 AI Skill 导航：按平台与需求发现开源技能，包含中文目录、可安装导航 Skill 和可视化网页。
+360	xiaomoBoy/pi-bluebook	教程/资源	Pi Coding Agent 中文学习蓝皮书：从安装与第一个可验收任务开始，逐步掌握 Session、Context、Skill、Extension、Subagent 与长期 Agent 工作流。
+361	naodeng/awesome-qa-skills	合集/市场	Bilingual Agent Skills for software testing and QA workflows from requirements through release. Independently installable for Codex, Claude Code, Cursor, and compatible coding agen
+362	lingxling/awesome-skills-cn	合集/市场	热门Skills中文cn学习版+教程，提供7000+Skills，集成claude skills (18w+Star) | ui-ux-pro-max-skill (13w+Star)等10余个热门Skill项目
+363	fleurytian/awesome-claude-skills	合集/市场	Claude Skills developed for brain-workers. Dev by Fleury, an Ex-McKinsey and now AI product manager. 小红书/RedNote@如宝｜AI&Anlalytics. Email me @fleurytian@gmail.com
+364	khang99kl/claude-skills-zh	合集/市场	claude skills 中文 — 中文 Claude Code / Codex / Cursor skills 合集
+365	The-Web-Scraping-Insider/awesome-web-scraping-skills	合集/市场	A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily.
+366	hexiaofeier/hehe-industry-research-skill-pack	合集/市场	盒盒原创中文行业与企业研究技能包：1 个总入口协同 13 个专项 Skill，支持完整行业研究或企业研究、以及市场格局、市场规模、企业画像等独立专项模块。
+367	hikari0511/awesome-amazon-ec-skills	合集/市场	亚马逊跨境电商场景下的 Claude / AI Agent Skills 合集（中文优先，聚焦 Amazon 出海 + 1688 供货上游）
+368	JSONbored/awesome-claude	合集/市场	HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds,
+369	AlephAITech/DoubaoWorkGuide	教程/资源	豆包工作系统化中文实践指南：教程、真实任务、Skills、连接器、自动化与多 Agent 工作流。
+370	aronhy/marketing-skill-hub	单个技能	海外营销 Agent Skills (EN + 中文) for Claude, Codex & Cursor: Meta / Google / TikTok ads, multi-angle ad copy, UGC video teardown, campaign reviews, cold email & 开发信, creators, email mar
+371	Hyacehila/humanizer-zh-next	工具/平台	去除中文文本中 AI 写作痕迹的 Agent Skill（基于 blader/humanizer 与 op7418/humanizer-zh）
+372	liangdabiao/glm-image-skills	单个技能	深度复刻图片风格：给 GLM 等视觉大模型的两个看图 Skill：照片视觉身份证（一张图 → 16:9 可视化分析板）+ 图片风格蒸馏（参考图 → 可复用的中文提示词清单板 + 风格档案）。模型看图，脚本画板。
+373	seb1n/awesome-ai-agent-skills	合集/市场	103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools. Complete SKILL.md workflows—n
+374	BlockRunAI/awesome-finance-mcp	合集/市场	A curated list of MCP servers for AI finance agents
+375	biTQ-m/awesome-antigravity-plugins	合集/市场	🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (English / 中文)
+376	Kianzzz/book-sales-video	工具/平台	中文图书带货视频 Agent Skill：飞书取稿、书籍核验、配音、配图、双语字幕与 OpenChatCut 自动剪辑
+377	Yezery/aigc-down-skill	单个技能	AIGC 一键降低，中文学术论文去 AIGC Skill.
+378	Mizoreww/awesome-agent-config	合集/市场	Agent-guided configuration for Claude Code and Codex: shared skills, native plugins, independent instructions and memory, with one conversational setup.
+379	BioTender-max/awesome-bio-agent-skills	合集/市场	A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analysis, clinical AI, and protein design.
+380	Lling0000/Vibe_coding_guide	教程/资源	中文优先的 Vibe Coding / AI coding engineering workflow guide: specs, agents, worktrees, skills, CI, and review.
+381	tomwong001/qingsheng-skill	单个技能	情圣 · Claude Code 中文恋爱教练技能 · 微信/探探/Soul/Bumble/青藤之恋聊天截图分析 · 高情商回复生成 · 7阶段关系推进
+382	houxin0010/distinctive-ai-design	工具/平台	中文 Codex skill：通过创意探索、独立截图评审与减法精修，建立有辨识度的界面设计。
+383	ToseaAI/awesome-html-slide-skills	合集/市场	A curated list of HTML slide generation skills and template libraries for Claude Code, Codex, Cursor, OpenClaw, and Hermes. 精选 HTML 演示文稿 Skill 与模板库。
+384	dacnay816y62-hub/fantasy-movie-poster-skill	单个技能	中文电影海报生成与设计指导 skill
+385	GetBindu/awesome-claude-code-and-skills	合集/市场	A collection of Claude Skills
+386	Ronnie2025/codex-ppt-skill	单个技能	面向中文 toB 商业汇报的 Codex PPT 生图、元素重组与 SVG 拆解工作流
+387	luoling8192/technical-writing	工具/平台	中文内部技术写作的 agent skill，约束设计文档 / 评审稿 / postmortem / 分享稿场景的语气、句法、结构
+388	xiuneng0-collab/-	工具/平台	中文核心期刊_skill
+389	yzfly/awesome-design-html	合集/市场	115 brand-themed HTML designs as a Claude Code skill (93 web + 22 iOS, incl. 20 China showcase). Install in one line, then talk: 'do a Linear-style page', '飞书风的页面', 'Spotify Now Pl
+390	theneoai/awesome-skills	合集/市场	🌟1000+ Expert AI Skills | CEO, Doctor, Engineer, Scientist & more | Transform AI into any professional | Powered by https://theneoai.github.io/skill-writer/
+391	littleben/awesomeAgentskills	合集/市场	A curated collection of skills for Claude Code and other AI agents | 精选的 Claude Code 和其他 AI 智能体技能集合
+392	makoMakoGo/fish-claude	合集/市场	Fish's custom settings and tools about claude code, codex, oh-my-pi etc
+393	Chat2AnyLLM/awesome-claude-skills	合集/市场	A curated list of awesome claude skills
+394	taskade/awesome-vibe-coding	合集/市场	Awesome vibe coding: a curated list of tools and resources, with AI app builders, AI coding agents, AI code editors, Claude Code and Codex skills, and MCP servers. Build software f
+395	O0000-code/awesome-academic-skills	合集/市场	An index of Claude and agent skills for academic work, from literature search to peer review. Organized by where each skill fits in the research lifecycle; each entry notes its lic
+396	GoekeLab/awesome-genomic-skills	合集/市场	A curated list of awesome genomics and bioinformatics agentic skills, MCPs and benchmarks for Claude Code, Copilot, Codex, Cursor, Gemini CLI, etc
+397	ithiria894/awesome-claude-code-workflows	合集/市场	Curated workflow recipes that combine hooks, MCP servers, skills, agents, and CLAUDE.md to automate real Claude Code tasks
+398	linny006/trending-claude-skills	合集/市场	Auto-updated leaderboard of trending claude-skills and AI agent repos, refreshed every 15 minutes
+399	AIPMAndy/awesome-openclaw-skills-CN	合集/市场	OpenClaw Skills 中文精选：2,868 个社区 Skills 分类整理 + 国产模型接入指南（DeepSeek/Qwen/GLM/Moonshot）｜Awesome OpenClaw skills in Chinese ｜ 微信 AIPMAndy · 官网 https://metaver.vip/
+400	subinium/awesome-claude-code	合集/市场	Curated list of tools, skills, plugins, and MCP servers for Claude Code
+401	kodustech/awesome-agent-skills	合集/市场	Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor.
+402	LinklyAI/awesome-ai-design-skills	合集/市场	Find design skills for Claude Code, Codex and Cursor. Try live demos before you install. 11 categories, updated weekly.
+403	Chat2AnyLLM/awesome-claude-plugins	合集/市场	A curated list of awesome claude marketplaces and plugins
+404	adriannoes/awesome-agentic-ai	合集/市场	Agentic AI knowledge hub: 412 Cursor/Claude/Codex skills, 110 papers, 201 ML notebooks, 9 textbooks, 142 curated repos, 5,380 OpenClaw skills. Vendored skills + link-only catalogs.
+405	ABLingss/awesome-agent-loops	合集/市场	A practical directory of agent loop skills, workflow automations, and cloud delivery recipes for DSH, Codex, Claude Code, and compatible agents.
+406	michielhdoteth/awesome-ai-agent-tools	合集/市场	AI agent tools for coding assistants: skills, MCP servers, agent loops, subagents, hooks, plugins, and CLI tools. Machine-readable catalogs. Works with Claude Code, Cursor, Codex, 
+407	gmh5225/awesome-skills	合集/市场	A curated list of Agent Skills, resources, and tools for AI coding agents like Claude Code, Codex, Gemini CLI, GitHub Copilot, and more.
+408	SpaceZephyr/awesome-design-for-agents	合集/市场	818 tagged UI & motion design inspirations with bilingual breakdowns, 50 open-source Design Agent Skills, and 97 Design Engineering Tools for Claude Code, Codex & Cursor.
+409	Sagargupta16/awesome-skills	合集/市场	A curated, CI-checked list of Agent Skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI and Copilot
+410	ai-for-developers/awesome-claude	合集/市场	A curated list of awesome cloud computing resources, services, frameworks, and tools.
+411	study8677/architecture-copilot	合集/市场	🧭 给 Claude Code / Cursor / Codex 用的『架构副驾』skill —— 开新项目时用持续深度提问引导你在写代码前想清楚架构(产出架构图 / ADR / 演进路线)。知识源自 awesome-architecture。中英双语。
+412	momozi1996/awesome-chinese-folk-game	合集/市场	Awesome Chinese folk game collection — Chinese folk-horror detective game. 9 playable cases, zero dependencies.
+413	yzfly/awesome-skills-zh	合集/市场	🚀 精选 Claude Skills、Agent Skills、LLM Skills 及 AI 智能体开发资源列表（中文）。A curated list of awesome Claude / Agent / LLM Skills.
+414	zerakii12/awesome-ai-creative-skills	合集/市场	Creative AI skills, prompts and effects for video, images, motion graphics and 3D. 中英双语创意资料库 · Claude/Opus · Codex · DeepSeek
+415	ZeroLu/awesome-openclaw	合集/市场	A curated collection of OpenClaw tutorials, skills, and use cases. Learn how to build your personal AI assistant with 5400+ skills, multi-agent routing, and chat app integration (W
+416	UnderleveledBuilder/awesome-seo-geo-skills	合集/市场	SEO 和 GEO Skill（技能包）精选：关键词、内容、技术审计、排名数据，以及让 ChatGPT、Perplexity、Google AI 概览、豆包、元宝、Kimi 引用你的 GEO，Claude Code、Codex、龙虾 OpenClaw 等智能体可用 | Curated agent skills for SEO and GEO (generat
+417	sparkfinderoven/r01-hesreallyhim-awesome-claude-code-security	合集/市场	🔒 Security & Compliance skill suite derived from hesreallyhim/awesome-claude-code.
+418	brycewang-stanford/lit-review-agent-tools	合集/市场	🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, syst
+419	arumwu/design-md-skill	合集/市场	A Claude/agent skill: 74 real-world brand design systems (Claude, Linear, Stripe, Apple, Tesla, Spotify…) as a pick-and-build DESIGN.md reference library. Built on voltagent/awesom
+420	ishwarjha/claude-marketing-research-skill	合集/市场	An awesome Claude skill for structured marketing research system. Covers competitor analysis, avatar profiling, positioning, value propositions, and mental models.
+421	anchildress1/awesome-ai	合集/市场	My ongoing WIP 🏗️ AI prompts, custom agents, skills & instructions - curated by me (and Copilot, ChatGPT, and Claude).
+422	zhuyansen/awesome-codex-ppt-skills	合集/市场	Open-source skills and tools that let Codex, Claude Code and other coding agents make slides. Sorted by type, each security-graded. English / 中文.
+423	liqianiiii/Awesome-ielts-claude-skills	合集/市场	
+424	kesslernity/awesome-copilot-cowork-skills	合集/市场	37 folder-drop skills for Microsoft 365 Copilot Cowork. 21 workflow skills plus a 16-persona executive review board. Drop a folder into OneDrive, no admin, no app package. The same
+425	J-nowcow/awesome-korean-agent-skills	合集/市场	🇰🇷 400+ Korean AI Coding Agent Skills — Claude Code, Gemini CLI, Codex, Cursor 스킬을 기능별로 모은 큐레이션
+426	shahshrey/awesome-claude-code-mastery	合集/市场	Curated Claude Code resources: official docs, skills, plugins, subagents, hooks, MCP servers, SDKs and tutorials. Every entry is official, has 40+ stars, or is well established. Op
+427	ArogyaReddy/ComposioHQ-awesome-claude-skills	合集/市场	
+428	lj22503/awesome-finai-tools-zn	合集/市场	中国金融 AI 工具全景图：Market Data MCP / 量化框架 / 券商 Skills / 金融 CLI / Python 金融库。覆盖 A股 港股 基金 期货 行情数据 量化回测 因子挖掘 舆情分析 投研。支持 OpenClaw / Claude / Cursor / Coze 等 AI Agent 平台。每周自动巡检更新。
+429	Winnershitram/r17-behisecc-awesome-claude-skills-datascience	合集/市场	🤖 Data Science & AI/ML skill suite derived from BehiSecc/awesome-claude-skills.
+430	komako-workshop/awesome-tested-design-skills	合集/市场	Awesome Tested Design Skills for Claude Code, Cursor & Codex — 807+ open-source UI, frontend, motion, 3D & video AI design Skills tested side-by-side (with vs. without on the same 
+431	zhuyansen/awesome-claude-design-skills	合集/市场	Design skills and tools for Claude Code, Codex and other coding agents: UI and frontend style, design systems, Figma MCP, design to code. By type, each security-graded. English / 中
+432	khasky/awesome-agent-skills	合集/市场	Skills for AI coding agents: code review, debugging, security audits, refactoring, cleaning up AI-written code and text, and more.
+433	regimentpebblehearth/r09-travisvn-awesome-claude-skills-security	合集/市场	🔒 Security & Compliance skill suite derived from travisvn/awesome-claude-skills.
+434	gokeshenzhen/awesome-formal-verification-skill	合集/市场	Open-source, agent-agnostic RTL formal verification skill library for AI coding agents: JasperGold FPV, SVA, proof optimization, and TCL workflows for Claude Code, Codex, Gemini CL
+435	ColonyShopkeeper/r08-composiohq-awesome-claude-skills-seo	合集/市场	📈 SEO & Content Marketing skill suite derived from ComposioHQ/awesome-claude-skills.
+436	OrdinaryChart/r08-composiohq-awesome-claude-skills-ecommerce	合集/市场	🛒 E-commerce & Retail skill suite derived from ComposioHQ/awesome-claude-skills.
+437	WireTarantulaKnife/r09-travisvn-awesome-claude-skills-datascience	合集/市场	🤖 Data Science & AI/ML skill suite derived from travisvn/awesome-claude-skills.
+438	Tameoltreasure34/r08-composiohq-awesome-claude-skills-datascience	合集/市场	🤖 Data Science & AI/ML skill suite derived from ComposioHQ/awesome-claude-skills.
+439	linny006/awesome-agent-skills	合集/市场	Curated, auto-updated awesome-list of vetted AI agent skills with quality ratings for Claude, GPT, a
+440	CraftsmanTuck/r08-composiohq-awesome-claude-skills-security	合集/市场	🔒 Security & Compliance skill suite derived from ComposioHQ/awesome-claude-skills.
+441	SoapmakerRepresent/r05-jqueryscript-awesome-claude-code-ecommerce	合集/市场	🛒 E-commerce & Retail skill suite derived from jqueryscript/awesome-claude-code.
+442	weiransoft/TraeMultiAgentSkill	单个技能	基于任务类型动态调度到合适的智能体角色（架构师、产品经理、测试专家、独立开发者）。支持多智能体协作、共识机制和完整项目生命周期管理。
+443	lin96008-maxlin/prototype-html-editor	工具/平台	面向产品经理的单 HTML 原型可视化编辑 Codex Skill，支持页面与交互面识别、本地会话和版本导出
+444	noahneancy-byte/ai-product-insight-writer	工具/平台	面向 AI 产品经理的观点驱动型中文写作 Skill
+445	huohuodong94-crypto/prd-copilot-skill	单个技能	帮助产品经理澄清模糊产品想法，分析需求、设计 AI 能力，并生成精简 Markdown PRD 的 Codex Skill。
+446	dayu-project/ai-pm-writing-artical	工具/平台	这是一个面向一线 AI 产品经理的中文专业写作 Skill，用于把零散想法、产品经验和 AI 技术知识整理成专业、好懂、有判断的文章
+447	mingdui/AI-Product-Skills	单个技能	面向产品经理的 AI 工作流：11 个 skill，把需求写成完整 PRD，再做成高保真可交互原型
+448	johnainana/product-manager-workflow	工具/平台	产品经理全流程 Codex Skill：访谈澄清、PRD、指标、Roadmap、验证、推进、评审、复盘和竞品分析。
+449	yanlin-cheng/skill-product-manager	单个技能	通用产品经理拷打技能
+450	Kun-0546/ai-pm-builder-skills	合集/市场	AI PM & Builder Skills | Skill 1: GitHub Trend Observer — tech trend observation engine | AI 产品经理/Builder 的技能包
+451	hope138/enterprise-ai-project-assessor	工具/平台	面向企业 AI 产品经理与业务评审团队的 Agent Skill：兼容 Codex、OpenClaw 与 Claude Code，评估 PRD、POC、试点和上线方案，输出立项结论、证据缺口与验证计划。
+452	hemoouren/-Skill	单个技能	把你的IP角色变成小红书风格治愈漫画。 自动生成大字标题、情绪文案、治愈系构图、手绘字体和高颜值封面图。 适用于IP运营、自媒体博主、情绪内容创作者和品牌营销。
+453	PM-lurenyi/ai-prototype-plan	工具/平台	面向产品经理的 AI 原型 Brief 规划 Skill，包含上下文检索、业务关联与 readiness 硬门禁。
+454	zlong6943-commits/samehuman-writing	工具/平台	AI 产品经理专业中文写作 Skill：观点共创、证据驱动、自然去 AI 味。
+455	Jaimo-so/publish-product-articles	工具/平台	Codex Skill for preparing Chinese product and AI articles for 人人都是产品经理 and WeChat.
+456	Starigen-x/pm-mode-dev-skill	单个技能	Claude Code 生产级新项目初始化 skill：产品经理模式，单会话事件驱动
+457	zhangchau/ai-pm-student-script-coach	工具/平台	面向 AI 产品经理学员的证据优先面试逐字稿教练 Skill
+458	yaowenhu-pm/ai-product-playbook	工具/平台	AI 产品经理的实践手册：产品判断、Prompt、Skill、Agent 和 AI 工作流沉淀
+459	kiki-lgtm-dot/one-click-competitive-analysis-skill	单个技能	一个针对产品经理、创业者和产品颠覆的Codex技能：输入一个网站、App或数字产品，即可完成证据核验、产品拆解、竞品、比较可视化和产品规划建议。 它既可以直接进行完整的竞品分析，也可以只生成一段符合“五条提示词原则”的高质量用户提示。
+460	wxj123-del/product-manager-skills	单个技能	产品经理skills
+461	Nick-lizhi/Lizhi-PM-Skills	合集/市场	Lizhi的产品经理工作流 Skill 合集，专为 AI 辅助产品判断与决策设计。
+462	turetegeblocfaun-star/peng-ai-product-manager-skill	单个技能	AI 产品经理全生命周期 Skill，覆盖产品发现、专业 PRD、RAG、Agent、Prompt、评测、安全与交付。
+463	Caspian98/ai-prd-skill	单个技能	一个专为 AI/LLM 产品经理设计的 Claude Skill，输入产品背景信息，自动生成一份工业级的完整 AI 产品需求文档（PRD）
+464	IMinnn/PRD-Make-SKILL	单个技能	一套面向产品经理的协作 Skill：先用 pm-make 将产品想法梳理成清晰的定型稿，再用 prd-make 逐步扩展为完整 PRD。通过分阶段梳理、确认和评审，让产品方案从想法走向落地。
+465	SpaceZephyr/SpaceZephyr	工具/平台	空格的键盘 · 产品经理 / AI Builder / 内容创作者 · 开源 Skill、插件与产品
+466	wsdlp46/PMCockpit	工具/平台	面向产品经理的 AI 工作台：把需求、规格、原型、评审、复盘与经验沉淀固化为可执行 Skill，支持 ZCode、Claude Code、WorkBuddy 和 Codex。
+467	chusimin/ai-pm-resume-writer	工具/平台	AI 产品经理简历全流程撰写与优化 Skill，基于 11 份真实优质简历提炼方法论，覆盖 15-45k 全薪资段、6 类公司画像、3 种工作模式。
+468	springhalu0319/pdt-skill	单个技能	PDT Skill - Product Development Team 产品经理全套工具箱
+469	turetegeblocfaun-star/turetegeblocfaun-star	工具/平台	司马简霖｜AI 产品经理 · 产品实践、开源 Skills 与写作
+470	nlamps99/product-manager-skills	单个技能	从经典书籍中提炼产品经理实战技能，每个 Skill 附带落地场景和文档模板
+471	Angel2518975237/agent-workflow-architect	工具/平台	面向非技术产品经理的 Codex Skill：设计、实现、调试和审查可靠的 Agent 工作流，主动识别架构风险。
+472	yeezy-wang/sdd-vibe-coding	工具/平台	规范驱动开发（SDD）Vibe Coding 工作流 Skill。四阶段流程 + Harness四层验证 + TDD强制 + Git分支保护 + Auto-Heal自愈。面向需要严格工程纪律的产品经理和非技术用户。
+473	wangsalin/salin-skills	单个技能	同城实体门店短视频营销 Claude Skill：脚本/黄金3秒钩子/选题爆款元素/拍摄分镜/BGM/抖音同城运营全链路 (Local Business Marketing Skill)
+474	Darrenpig/PM-Claw	工具/平台	专为产品经理打造的飞书 CLI Skill
+475	wubaijian/article-writing-skill	单个技能	面向 AI 产品经理的专业文章创作 Skill：从材料研究、观点讨论和大纲确认，到分章节写作与终稿审校。
+476	xariigmail-cell/openclaw-AiNative	工具/平台	🛠️ AI-Native 产品经理工具套装 — 46 个 Skills 覆盖 PRD/落地页/数据分析/UI 设计/代码生成全流程
+477	cyongping66-svg/resume-section-optimizer	工具/平台	这个是我在用 Claude 接入其他模型后，针对 AI 产品经理岗位去重写、改写、撰写我的简历时，总结出来的一套有效的 skill。建议大家在利用其他agent找工作的时候，导入这个 Skill 功能，让Agent合理地帮你去修改简历。
+478	zhoucanzong/ding-literature	工具/平台	致谢幽素——如果没有这篇文字，"许多事情就会乘着轻飘飘的词汇飞走消失" 读《置身钉内》时，那些雨燕、迦密山、金色飞贼与米其林三星后厨 交织成的文字，让一个产品经理三百天的旅程免于被遗忘。 这个 skill 是对那篇文字的敬意——不是复制，是让这种将产品思维与 文学表达熔于一炉的写法，能被更多人使用。 谢谢幽素。这大概是我们能做的最好的事了：把别人留下的光， 
+479	y38501148-max/math-modeling-skill	单个技能	本科国赛与 MCM/ICM 数学建模 Skill：14 篇论文案例、评阅要点、模型选择、验证与论文写作，附去重来源索引和检查工具。
+480	yakultyum/ai-pm-retro-skill	单个技能	面向 AI 产品经理的项目复盘 Skill · 让 Claude 扮演资深面试官从产品/AI 技术/工程成本/协作 4 维度深挖你的项目 · 底料来自 100+ 篇高分 AI PM 面经 + 一手项目复盘框架
+481	samipiippo850-coder/-Universal-Product-Manager-Skill	单个技能	一个通用产品经理 Skill，用于帮助使用者从模糊需求出发，完成领域理解、需求拆解、产品方案设计、用户增长规划、数据库结构设计、DDD 分析、容器化部署评估、服务器管理方案、产品原型设计、自动化测试方案、项目归档与产品拆解图输出。
+482	atdy/maoxuan-product-agent	工具/平台	从《矛盾论》《实践论》完整方法论蒸馏的中文 AI 产品经理（AI Product Manager）/ Product Decision Agent Skill：解决需求、增长、运营、数据与项目协作；支持 Codex、Claude Code、Cursor
+483	SmileLiuuuu/ai-pm	工具/平台	An AI Product Manager skill that turns abstract and fuzzy ideas into rigorous specs for Coding Agents. Enable silicon-based collaboration for complex software delivery. （希望人类更加专注在好
+484	moleratus/PM-Agent	工具/平台	PM-Agent 是一款面向产品经理的协作智能体，基于 MetaGPT框架构建，支持Windows系统本地运行。PM-Agent 将 AI 能力深度融入产品设计和产品迭代工作流——输入一句需求，自动完成需求分析、PRD 输出和可交互原型生成。内置 Kano 模型、用户旅程图、5 Whys、Jobs Scoping 等专业 PM 方法论作为可插拔 Skills
+485	MetaBrain-Labs/meta-product-manager	工具/平台	AI 产品经理 Skill——辅助Agent以专业产品经理方法论协助用户从零设计或完善产品，输出标准化产品文档。
+486	teastar3/3C-AI-skills	单个技能	根据成熟的产品方法论和3C产品经理的实际场景特化的Skills。
+487	mayuemarsha-del/pm-skills	单个技能	B 端产品经理的 Claude Code skill suite — PRD 写作、竞品调研、HTML 原型、功能验收、UI 走查。For B2B / enterprise SaaS PMs.
+488	a15242408085-bot/pm-prd-skills	单个技能	面向中文产品经理的 11 个 PRD Skills：用户反馈、需求撰写、自检、指标、风险、AI 评测与上线建议。MIT 开源。
+489	zuo1999/prd-to-manual	工具/平台	用户操作手册生成Skill（面向产品经理的 AI Skill）：将 PRD 结构化转换为用户操作手册，模板不适用时支持自行修改。
+490	Kz-Aven/Tigerose	工具/平台	Tigerose 是面向 macOS 的本地优先 AI Agent 协作应用。你可以创建不同角色的 AI 助理，为每位助理配置模型、Skills、MCP 与 Plugins，再通过项目群派发工作，或授权助理之间开展 A2A（Agent-to-Agent）协作。 从调研、分析到撰写与复核，Tigerose 把**人的目标、多角色分工、工具执行和结果验收**放进
+491	phoiex/deslop-zh	工具/平台	用于中文写作与 AI 使用过程，去除文稿、说明文档、代码注释和界面文案中的 AI 味道。基于 ninehills/public-skills 的 deslop-zh 优化。
+492	cyj4578/pm-agent	工具/平台	产品经理标准流程及产品经理skills流程编排。
+493	rouroukristen/Skills	单个技能	AI 产品经理的 Claude Skills 集合 · PRD 写作 / 项目脚手架 / SaaS 架构图 / 高保真原型 / 对话归档（5 个自创 skill，蒸馏自wdy Claw、JMaaS、SCRM 等实战项目）
+494	LuuShine/personal-ai-pm-coach	工具/平台	AI 产品经理与 AIGC 产品经理面试教练 Skill：知识辅导、模拟面试、面试复盘和项目梳理。
+495	ddtntt/emotion-narrative-writer	工具/平台	情感叙事创作 WorkBuddy Skill：情感赛道自媒体文案写作规范
+496	tengkongJS-MC/AI_SA-AI_OD-NAU	工具/平台	面向南京农业大学智慧农业学院（人工智能学院）团委组织部的一体化写作前端/后端工程。它把四个既有 skill（`plan_skill` 策划案、`QQ_push_skill_v2` QQ 空间推送、`push_pic_skill` 配图提示词、`wechat_push_skill` 微信公众号推送）的提示词工程固化为后端系统提示词，通过大模型 API 完成文案
+497	gayice/write-skills	单个技能	公众号写作/文案/润色/AI写作工具
+498	SSRYLJRSS/finance-video-copywriting	工具/平台	泛财经新闻视频口播文案 AI 写作 Skill（S0-S7 七步流水线，爽文打脸型）| AI copywriting skill for viral Chinese finance short-video voiceover scripts
+499	rookiefishs/yu-article-skill	单个技能	yu-article-skill 是一个面向内容策划和图文写作的个人写作 Skill。 它不只处理语气，还会同时约束标题习惯、正文节奏、禁用句式、目录命名、文件结构，以及 README、长文、纯正文、发布文案、封面提示词的产出格式。 这个项目的目标，是把“风格像不像”“结构稳不稳”“目录齐不齐”从感觉变成规则，让一整套内容能更稳定地批量产出。
+500	Delicious-Cao/Delicious-Writer	工具/平台	写作 Skill：只调查作者身份与表达对象，以抽象规则和具体词句限制空泛表达、模板句式及过度完美的文案。
+501	zhuchenyan212/wecom-finance-compliance	工具/平台	面向企业微信（WeCom，英文检索词 wecom）/企微金融业务与合规的金融展业合规自查 Skill。覆盖企业微信运营中的金融营销话术合规、信息披露、双录留痕、监管对照检查、客户投诉预警、理财保险展业边界等高频问题；输出合规话术库、检查表、双录提示与监管对照要点。适用于银行保险证券财富管理的私域运营与合规团队；合规结论由法务与合规确认，不构成法律意见。统计为
+502	vegetable6308/wps-office-edit-skill	单个技能	对于公司内部加密的文档，只能通过本地wps打开，不能通过codex等ai方式打开，本skill利用本地wps白名单方式，通过wps接口来编辑文档，包括ppt，doc，Excel文档，后续开发者可以自行新增不同文档的编辑方式，本skill上根本上是通过wps完成编辑，对于办公室加密，但是需要ai编辑加密文档的人群有些帮助
+503	mtldxwz/cyberchou-shortvideo-v3	工具/平台	AI科技短视频文案写作 Skill v3 - 工业化写作引擎
+504	mtldxwz/cyberchouskill-v2	单个技能	AI科技短视频文案写作Skill - 专为短视频快节奏特点设计的写作方法
+505	mtldxwz/cyberchouskills	单个技能	AI科技短视频文案写作Skill - 专为短视频快节奏特点设计的写作方法
+506	ehomekevin/zimeiti-baokuan-changwen-skill	单个技能	自媒体爆款长文写作skill：小互AI × 数字生命卡兹克风格的文案/生图/排版三件套 Cursor Agent Skills
+507	kengkenghansome/prompt-master-skill	单个技能	description: 根据用户提供的创意、主题或任务，自动生成适用于视频生成、图片生成或文本生成的高质量结构化 Prompt。适用于 AI 视频、AI 图片、文本写作、报告、文案、PPT 内容、邮件、脚本等场景。 --- # Prompt Master Skill ## Overview This skill helps the agent transf
+508	Ylsssq926/fuck-slop	工具/平台	去你妈的 AI 文案。一个专杀 AI 写作废话的 Agent Skill：六个症状、四条铁律，删掉套话、免责、排比和总结癖，只留能站住的人话。去 AI 味 / 说人话 / deslop / humanize。
+509	kirie123/TasteQuay	工具/平台	大模型品味层（AI Taste Layer）｜让 Codex 和 Claude Code 记住你为什么选这版海报或文案，按项目复用你确认的设计审美和写作偏好。Local-first MCP server and Agent Skill for comparing drafts and remembering your style.
+510	tiana9888/haoban-gzh-writer	工具/平台	好伴AI机构健康公众号写作Skill：选题加权评分、五版标题、循证成稿、热点结构SOP、R1-R8去AI味质检、成稿后输出头条/小红书/投流配套文案。个人整理，非企业官方。
+511	WarrenW12/peking-prodigy	工具/平台	北大才子文体写作（江南 × 孙宇晨）。当用户要写作文、散文、随笔、小作文、情感文、朋友圈或公众号文案，或提到「北大才子」「江南文风」「龙族文体」「孙宇晨」「我的女友景甜」「白月光」「女神」「卑微文学」「意难平」「她以为他不想去」等字眼时，务必使用本 skill，即使用户没有点名。它复刻江南（《龙族》《此间的少年》《上海堡垒》等全部作品）与孙宇晨《我的女友景甜
+512	zk-2025/consulting-skill	单个技能	企业商业咨询 AI 系统 (Enterprise Business Consulting AI System) - 基于系统化商业方法论构建，覆盖战略、运营、组织、营销等全链路诊断，兼容 CodeArts 和 Hermes，提供专业的 AI 商业咨询能力。
+513	lexielin99-code/biz-agent-discovery	工具/平台	面向市场营销和电商运营从业者的 Claude Code skill，通过问询和现场 HTML demo 帮你发现 AI agent 与业务的结合点
+514	kool18/kool-skill-Hub	单个技能	面向地产行业数字化营销与运营的 AI Skill 集合。在通用能力基础上，针对地产策略线条工作者的真实工作场景（用户洞察、活动策划、内容生产、客户运营、数据复盘等）做适配性打磨。每个 Skill 聚焦一个具体任务，可独立加载使用。
+515	howtimeschange/vipshop-hot-strategy-agent	工具/平台	唯品会运营报表采集与分析 CLI + Skill：只读采集销售、广告与营销报表，导出 Excel，生成爆款策略复盘和结构化分析结果。
+516	mjie159357-svg/car-poster-studio	工具/平台	汽车海报模板工坊｜首个面向汽车营销海报的开源 Agent Skill：30 张去重风格卡 × 车型准确性守则 × 100 分质检表，一句话让 AI 批量产出 10–30 张风格各异、可直接上架的汽车海报模板（模板多样性 / 素材质检 / AIGC 产品运营）。Car Poster Studio — an open-source Agent Skill for
+517	anilelamurugan376-ship-it/energy-ai-newsletter	工具/平台	生成面向加油站、充电站、能源行业决策者和运营/营销人员的每日AI简报。当用户提到"能源简报"、"AI简报"、"加油站新闻"、"充电站简报"、"下一期"、"生成简报"、"选题方向"时，立即使用本 skill。每期包含：选题方向推荐（3个方向）→ 用户选择 → 搜索素材 → 生成完整带视觉的邮件简报。
+518	12lai12/dsh-plugin-doc-work	工具/平台	doc-work 办公文档作业技能（Word/PPT/Excel/PDF）的 DSH 插件封装：装完自动把技能材料化到用户技能根，零环境变量。
+519	NmouZh/hydwind-promo	工具/平台	氢风 Hydwind 生存服宣传文案：按 mattpocock/skills 写作方法维护
+520	MindField14/gaoxiao-houqin-xhs	工具/平台	高校后勤小红书投稿 Skill：一组 6 图 + 文案，从选片、图像手法、文案写作到自审闸门与撞车检查（MIT）
+521	wxie0815-arch/copywriting	工具/平台	📝 专业文案撰写 Skill - 三阶段专业写作流程第二阶段
+522	FooFishes/zh-dev-writing	工具/平台	中文代码注释与界面文案的写作规范（Agent Skill / Claude Code 插件）
+523	greenlv345-tech/manshifu-skills	单个技能	满师傅的 8 个中文新媒体 Agent Skills：公众号结构、朋友圈文案、小红书图文策划、写作诊断与封面创意。
+524	MeiChangsu145/Paton-soft-GEO-SEO-article	工具/平台	杭州巴顿品牌设计咨询：品牌软文、案例文章与GEO/SEO文章写作 Skill
+525	xiongqiqi1994/codex-skills-public-pack	合集/市场	一套便携的 Codex 技能包，内含 22 项可复用的技能，涵盖规划、调试、测试、代码审查、产品判断、文案写作以及视频工作流。
+526	chenguang-jiang/dawn-speech	工具/平台	自然、清楚、有事实依据的中文与英文写作 Skill，适用于文章、口播、演讲和产品文案。
+527	jsksjosk199-lang/voiceprint-to-skill	单个技能	将有权使用的字幕、文案和文章蒸馏为 AI 写作 Skill。Writing style analysis & reusable Agent Skills. Apache-2.0：个人与企业可免费商用、修改、销售和交付，分发须保留适用声明。微信 ysy985221｜邮箱 2354724714@qq.com
+528	liqing443/PPT-master	工具/平台	PPT 内容写作技能（WorkBuddy Skill）：受众分析、大纲结构、逐页文案与演讲备注，内置教师高频场景模板
+529	anarff/modern-russia-realism	工具/平台	历史现实主义写作与档案研究 · 史料证据、文案对读、中文俄文检索与对照评测 | Agent Skill, offline Python toolkit
+530	fei259/natural-writing	工具/平台	用于中文写作和润色的 Codex Skill。理顺论述，保留技术细节，适用于报告、讲义、答辩稿、界面文案与代码注释。
+531	wmc837911722-del/humanizer-zh	工具/平台	Humanizer-zh 小红书专用版：开源 AI 图文写作与润色 Skill，支持标题、正文、封面和配图文案，保留作者语气和事实。
+532	171717Kevin/kevin-tone	工具/平台	让 AI 把中英文文案写得自然、易读、不编造事实的写作 Skill，支持文章、口播、演讲稿、面试稿等。基于 oil-oil/oil-tone 修改。
+533	q2056223095/science-spoken-writer	工具/平台	中文文案写作 Agent Skill，支持从主题、素材或草稿起稿、润色、拟标题，以及公众号、社交图文和视频口播的跨平台改写。
+534	volsifly/wanxiang-bianzheng-skill	单个技能	当用户想要以中医式辨证思路分析复杂的非医疗类问题时，可启用本功能；适用场景涵盖项目、团队、产品、智能代理、知识库、文案写作、学习提升、组织机构、软件系统等。本功能依托望闻问切、八纲辨证、标本缓急、君臣佐使组方逻辑，把各类表象问题梳理为体系化的诊断结论。
+535	dirty1234dirty-dev/calliope-press	工具/平台	Content creation Agent Skill: topic research, long-form drafts, de-AI editing, cross-platform rewrites, social posts. 內容創作 / 内容创作、自媒體寫作 / 自媒体写作、去 AI 味、小紅書 / 小红书、公眾號 / 公众号、文案。Claude
+536	dstmg/taobao-search-image-guide	教程/资源	运营之旅 · 淘宝搜索主图规范 Skill，辅助检查构图、营销字号、遮挡和边框
+537	aimerfeng/omniboard-marketing-content	工具/平台	OmniBoard AI 营销内容画布：面向市场团队、内容运营、代理公司、增长团队的AI 营销内容画布指南与 OmniBoard AI Skill 模板。
+538	graceluo107-ai/skill-community-marketing	单个技能	社群营销与运营：规划社群定位；设计参与活动；建立成员反馈和增长机制。含中文说明、示例和单独安装器。
+539	wanglin1111111/enterprise-ai-skills-collection	单个技能	企业 AI 应用技能集合统一仓库 - 10 个技能（已脱敏）：AI 创业方法论、投资人评估、创业生态运营、政策产业趋势、多视角元技能、CTO 架构、营销 GTM、运营财务、实战评估、AI 经济学研究
+540	aimerfeng/omniboard-retail-campaigns	工具/平台	OmniBoard 零售活动内容工作流：面向零售品牌、商场运营、商品团队、活动策划的零售营销活动指南与 OmniBoard AI Skill 模板。
+541	aimerfeng/omniboard-copywriting	工具/平台	OmniBoard AI 文案创作工作流：面向文案、创意总监、品牌团队、营销运营的AI 文案创作工作流指南与 OmniBoard AI Skill 模板。
+542	wenyupapa-sys/jy-starter	工具/平台	嘉银/有道财富数据分析+运营投放 Claude Code skill — NL→SQL 查数/QA/建客群/营销投放一站式包 (starter: 空白资产, 向导带你接入自己的 SQL)
+543	qianniandoger/SUPtool	工具/平台	面向地产行业数字化营销与运营的 AI Skill 集合。在通用能力基础上，针对地产策略线条工作者的真实工作场景（用户洞察、活动策划、内容生产、客户运营、数据复盘等）做适配性打磨。每个 Skill 聚焦一个具体任务，可独立加载使用。
+544	Jameswuuu/-	工具/平台	基于原有“聚探”拼团营销与交易系统，设计并搭建面向运营支持与业务排障的智能助手原型。系统围绕活动规则解 释、用户资格排查、营销试算分析、订单状态追踪和退款流程定位等高频场景，构建 RAG 业务知识库，并通过轻量级 Agent 编排 层实现意图识别、Skill 路由、MCP 工具调用和结构化结果生成，辅助运营/客服完成规则解释、实时数据查询和排障分析。
+545	lxsxyxjh/xunfa_file_reader	工具/平台	通用办公文档读取 Skill（PDF/Word/Excel/PPT分流提取）
+546	lizhemin15/skillforge	单个技能	技能驱动的 AI 办公文档工作台 — 单二进制 Go 服务，技能即插件，离线生成 Word/Excel/PPT/PDF
+547	fangzhouxiaohai/seal-office-skill	单个技能	海豹办公本机技能，支持 Word、Excel、PPT、PDF 文件处理、兼容性检查和 Windows GUI 自动化。提供 Codex 技能、命令行与 JSON 工作流。
+548	080115l/office-trio-skill	单个技能	办公三件套（Office Trio）是 Word、Excel、PowerPoint 三端能力的统一编排层，横跨 WPS 与 Microsoft Office 双引擎。当用户需要在同一工作流中协同处理文字、表格、演示，或进行跨格式数据同步（Excel 数据自动写入 Word 表格 / PPT 图表）、按场景套用智能模板、执行格式转换与批量处理、批注同步等日常办
+549	zhengendong/project-directory-organizer	合集/市场	办公文档类项目的目录整理 Agent Skill：五区结构 + 交付物版本命名 + 索引/日志留痕，让多个 Agent 共用同一套文件规矩（Word/Excel/PPT/PDF/思维导图）
