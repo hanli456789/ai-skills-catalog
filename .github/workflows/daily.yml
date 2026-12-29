@@ -1,0 +1,39 @@
+name: 每日更新技能数据
+
+on:
+  schedule:
+    - cron: "0 2 * * *"      # UTC 02:00 = 北京时间 10:00
+  workflow_dispatch:          # 也可以在 Actions 页面手动点一次
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 刷新 Star、更新时间与仓库状态
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 refresh_stats.py
+
+      - name: 重新生成单文件页面
+        run: python3 build_site.py
+
+      - name: 有变化才提交
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "今天没有变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "skills-catalog-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html data/catalog.json
+          git commit -m "每日数据刷新：$(date -u +%F)"
+          git push
