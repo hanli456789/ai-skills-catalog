@@ -3,3 +3,8 @@ preview/
 *.png
 shot.py
 __pycache__/
+
+# 授权与设备码等敏感文件，严禁提交
+.token
+.device.json
+poll_auth.sh
