@@ -9,13 +9,11 @@
 
 ## 在线访问
 
-部署到 GitHub Pages 后，地址形如：
+已部署到 GitHub Pages，直接打开：
 
-```
-https://<你的GitHub用户名>.github.io/<仓库名>/
-```
+**https://hanli456789.github.io/ai-skills-catalog/**
 
-> 具体地址在开启 Pages 后回填到这里。
+仓库地址：https://github.com/hanli456789/ai-skills-catalog
 
 ## 怎么用
 
