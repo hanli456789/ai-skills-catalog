@@ -57,12 +57,6 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(244,245,250,.82);bac
 .hero h1 .grad{background:linear-gradient(115deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.lead{margin-top:15px;color:var(--sub);font-size:16px;max-width:780px;line-height:1.75}
 .hero p.lead b{color:var(--ink);font-weight:700}
-.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:24px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:13px 16px;box-shadow:var(--shadow);
-  transition:transform .18s,box-shadow .18s}
-.stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
-.stat b{display:block;font-size:23px;font-weight:800;color:var(--brand);line-height:1.2;font-variant-numeric:tabular-nums;letter-spacing:-.3px}
-.stat span{font-size:12.5px;color:var(--faint);white-space:nowrap}
 .searchbox{margin-top:26px;position:relative;max-width:740px}
 .searchbox input{width:100%;height:56px;border:1px solid var(--line-strong);border-radius:17px;background:var(--card);
   padding:0 74px 0 52px;font-size:16px;box-shadow:var(--shadow);outline:none;transition:border-color .15s,box-shadow .15s}
@@ -235,9 +229,6 @@ footer a{color:var(--brand)}
 .cmd code::-webkit-scrollbar-thumb,.gstep pre::-webkit-scrollbar-thumb{background:#2c3149;border-radius:6px}
 
 /* ===== 响应式 ===== */
-@media(max-width:1024px){
-  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
-}
 @media(max-width:900px){
   .wrap{padding:0 18px}
   .grid{grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
@@ -246,9 +237,6 @@ footer a{color:var(--brand)}
   .wrap{padding:0 15px}
   .hero{padding:38px 0 20px}
   .hero p.lead{font-size:15px;line-height:1.7}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
-  .stat{padding:12px 14px}
-  .stat b{font-size:21px}
   .searchbox{margin-top:22px}
   .searchbox input{height:52px;font-size:15px;padding-left:48px}
   .hero-actions{gap:9px}
@@ -304,7 +292,6 @@ footer a{color:var(--brand)}
   <div class="wrap">
     <h1>给小白的 <span class="grad">AI Agent 技能库</span> 分类导航</h1>
     <p class="lead">把 GitHub 近一年仍在更新的热门技能整理成中文清单：<b>657 条全部配中文名、中文一句话说明和「怎么用」</b>，107 条人工精选另附小白备注；每条标注类型、收藏数与安装方式，默认按 Star 排序，先看精选、再按分类找。</p>
-    <div class="stats" id="stats"></div>
     <div class="searchbox">
       <span class="ic">🔍</span>
       <input id="q" type="text" aria-label="搜索技能" placeholder="搜技能名 / 中文用途 / 标签，例如：小红书、简历、PPT、社群、代码审查…" autocomplete="off">
@@ -541,18 +528,6 @@ function daysSince(dateStr){
   return Math.round((today - created)/86400000);
 }
 
-function renderStats(){
-  const items = CATALOG.items;
-  const total = items.length, picked = CATALOG.curated_count;
-  const withCmd = items.filter(i=>i.install).length;
-  const cnName = items.filter(i=>i.cn).length;
-  const cnCount = items.filter(i=>i.desc_cn).length;
-  const cats = Object.keys(CATALOG.cats).length;
-  $("#stats").innerHTML = [
-    [total,"收录仓库"],[picked,"人工精选"],[cnName,"中文名"],[cnCount,"中文说明"],[withCmd,"可复制命令"],[cats,"分类"]
-  ].map(([a,b])=>`<div class="stat"><b>${a}</b><span>${b}</span></div>`).join("");
-}
-
 function renderCats(){
   const counts = {};
   CATALOG.items.forEach(i=>counts[i.cat]=(counts[i.cat]||0)+1);
@@ -726,7 +701,7 @@ $("#grid").addEventListener("click",e=>{
   track("click/"+kind+"/"+repo, (kind==="readme"?"看安装说明":"看 GitHub 仓库")+" · "+cn);
 });
 
-renderStats();renderCats();renderItypes();render();
+renderCats();renderItypes();render();
 </script>
 </body>
 </html>
