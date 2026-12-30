@@ -351,6 +351,7 @@ for r in merged:
         "stars": r["stars"],
         "forks": r["forks"],
         "updated": r["pushed_at"][:10],
+        "created": r["created_at"][:10],
         "lang": r.get("language") or "",
         "license": r.get("license") or "",
         "url": r["html_url"],
