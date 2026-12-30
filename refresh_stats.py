@@ -43,7 +43,7 @@ def main():
             owner, name = it["repo"].split("/", 1)
             parts.append(
                 'r%d: repository(owner:"%s", name:"%s"){'
-                " stargazerCount forkCount pushedAt isArchived"
+                " stargazerCount forkCount createdAt pushedAt isArchived"
                 " primaryLanguage{name} licenseInfo{spdxId}}" % (n, owner, name)
             )
         try:
@@ -64,6 +64,9 @@ def main():
             pushed = (r.get("pushedAt") or "")[:10]
             if pushed:
                 it["updated"] = pushed
+            created = (r.get("createdAt") or "")[:10]
+            if created:
+                it["created"] = created
             lang = ((r.get("primaryLanguage") or {}).get("name")) or ""
             if lang:
                 it["lang"] = lang
